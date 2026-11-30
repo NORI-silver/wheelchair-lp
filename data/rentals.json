@@ -150,6 +150,90 @@
    "website": "https://babycal-jre.com/wheelchair_rental/",
    "source": "https://babycal-jre.com/wheelchair_rental/",
    "checked": "2026-11-30"
+  },
+  {
+   "slug": "rentio-wheelchair",
+   "name": "レンティオ（Rentio）",
+   "company": "Rentio株式会社",
+   "kind": "delivery",
+   "area": "全国に宅配（北海道・九州・四国・中国地方は最短で翌々日）",
+   "types": [
+    "自走式"
+   ],
+   "min_period": "14泊15日から（以降1日800円）",
+   "price": "自走用 ふわりすg 14泊15日 12,980円〜、月額プラン 10,000円/月〜（税表記なし）",
+   "delivery_fee": "配送 480円（全国一律）、返却送料無料",
+   "same_day": "在庫があれば最短当日出荷",
+   "website": "https://www.rentio.jp/products/kfg22-40sb?type=r",
+   "source": "https://www.rentio.jp/products/kfg22-40sb?type=r",
+   "checked": "2026-11-30"
+  },
+  {
+   "slug": "mova-kix",
+   "name": "MoVA 車いすレンタル（関西国際空港）",
+   "kind": "travel",
+   "area": "関西国際空港 第1ターミナル2階 ANA国内線出発カウンター（6:00〜21:00）",
+   "types": [
+    "自走式"
+   ],
+   "min_period": "1日から（予約制）",
+   "price": "1日1,500円（2日3,000円。税表記なし）",
+   "delivery_fee": "借りたカウンターか、予約時に選んだ場所に返す",
+   "website": "https://www.veltra.com/jp/japan/osaka/a/202587",
+   "source": "https://www.veltra.com/jp/japan/osaka/a/202587",
+   "checked": "2026-11-30"
+  },
+  {
+   "slug": "fukuoka-airport-ud",
+   "name": "福岡空港 しょうがい者・こうれい者観光案内所",
+   "company": "福岡・九州UD情報センター",
+   "kind": "travel",
+   "area": "福岡空港 国内線ターミナル 到着口北すぐ横（10:00〜18:00）",
+   "types": [
+    "介助式・手動"
+   ],
+   "min_period": "1日から",
+   "price": "1日1,000円（税込）",
+   "delivery_fee": "博多・天神などのホテルへの配達は片道1,000円・往復2,000円（要予約）",
+   "phone": "092-624-0888",
+   "website": "https://www.crossroadfukuoka.jp/spot/15515",
+   "source": "https://www.crossroadfukuoka.jp/spot/15515",
+   "checked": "2026-11-30"
+  },
+  {
+   "slug": "kyoto-raku-raku",
+   "name": "洛ラク あんしん車いすレンタル（京都市）",
+   "company": "京都市（運営：近畿日本ツーリスト京都支店）",
+   "kind": "travel",
+   "area": "嵐山・西陣・三条・御池の拠点、京都駅ビル2階「京なび」など",
+   "types": [
+    "手動"
+   ],
+   "min_period": "その日のうちに借りた拠点へ返す",
+   "price": "公式資料に料金の記載なし（各拠点に確認）",
+   "same_day": "予約不可。空きがあれば当日利用",
+   "phone": "075-221-7401",
+   "website": "https://kyoto-universal.jp/pdf/chair_rental.pdf",
+   "source": "https://kyoto-universal.jp/pdf/chair_rental.pdf",
+   "checked": "2026-11-30"
+  },
+  {
+   "slug": "kobe-dokodemo",
+   "name": "KOBEどこでも車いす",
+   "company": "神戸ユニバーサルツーリズムセンター",
+   "kind": "travel",
+   "area": "三宮・新神戸駅・神戸空港・ハーバーランド・メリケンパークなど12か所",
+   "types": [
+    "手動"
+   ],
+   "min_period": "当日（10:00〜17:30ごろ、拠点で違う）",
+   "price": "無料（時間を過ぎると延長料金）",
+   "delivery_fee": "平日は別の拠点に返却できる",
+   "same_day": "予約不要。窓口で借りる（本人確認書類が必要）",
+   "phone": "078-381-6470",
+   "website": "https://www.city.kobe.lg.jp/a64051/kanko/leisure/universal.html",
+   "source": "https://www.city.kobe.lg.jp/a64051/kanko/leisure/universal.html",
+   "checked": "2026-11-30"
   }
  ]
 }
