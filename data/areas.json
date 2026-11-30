@@ -558,7 +558,7 @@
     {
      "slug": "jinsai",
      "name": "株式会社仁済",
-     "website": "https://anzen-seibishi.org/information/list",
+     "website": null,
      "phone": "047-363-0651",
      "form_url": null,
      "line_url": null,
@@ -1800,7 +1800,7 @@
     {
      "slug": "ohden-nagareyama",
      "name": "オーデン株式会社 流山センター",
-     "website": "https://anzen-seibishi.org/information/list",
+     "website": null,
      "phone": "090-4835-5630",
      "form_url": null,
      "line_url": null,
@@ -2994,7 +2994,7 @@
     {
      "slug": "cycleq9",
      "name": "サイクルQ9",
-     "website": "https://anzen-seibishi.org/information/list",
+     "website": null,
      "phone": "090-1287-7891",
      "form_url": null,
      "line_url": null,
@@ -5815,7 +5815,272 @@
       "武蔵野市",
       "府中市",
       "小金井市"
-     ]
+     ],
+     "address_text": "東京都三鷹市周辺（番地記載なし）"
+    },
+    {
+     "slug": "crowncycle",
+     "name": "CROWN CYCLE（クラウンサイクル）",
+     "website": "https://crowncycle.jp/kurumaisu.html",
+     "phone": "03-6453-4101",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "web_form",
+      "email",
+      "fax"
+     ],
+     "hours_text": "9:00-20:00（月曜定休）",
+     "area_text": "近隣（範囲記載なし）",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "carry_in",
+       "label": "持ち込み",
+       "level": "yes",
+       "evidence": "inferred"
+      },
+      {
+       "code": "corporate",
+       "label": "法人（施設・病院）対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://crowncycle.jp/kurumaisu.html",
+       "retrieved_at": "2026-11-02"
+      },
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "cities": [],
+     "address_text": "東京都世田谷区駒沢4-29-11 ヴェリテ駒沢1F"
+    },
+    {
+     "slug": "cycleq9",
+     "name": "サイクルQ9",
+     "website": null,
+     "phone": "090-1287-7891",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "cities": [],
+     "address_text": "東京都中野区（市区まで）"
+    },
+    {
+     "slug": "colors-ota",
+     "name": "株式会社カラーズ",
+     "website": null,
+     "phone": "03-5767-5219",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "cities": [],
+     "address_text": "東京都大田区（市区まで）"
+    },
+    {
+     "slug": "tsururinya",
+     "name": "自転車出張修理 鶴輪屋",
+     "website": null,
+     "phone": "080-3690-2660",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "cities": [],
+     "address_text": "東京都昭島市（市区まで）"
+    },
+    {
+     "slug": "jworkout",
+     "name": "ジェイ・ワークアウト株式会社",
+     "website": null,
+     "phone": "03-5809-9390",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "cities": [],
+     "address_text": "東京都江東区（市区まで）"
+    },
+    {
+     "slug": "cocowa",
+     "name": "車いすの心輪(ココワ)",
+     "website": null,
+     "phone": "090-6485-4306",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "cities": [],
+     "address_text": "東京都町田市（市区まで）"
     },
     {
      "slug": "usami-nerima",
@@ -5867,7 +6132,59 @@
      "cities": [
       "練馬区",
       "板橋区"
-     ]
+     ],
+     "address_text": "東京都練馬区高松6-12-5"
+    },
+    {
+     "slug": "foryou",
+     "name": "フォーユーサービス",
+     "website": "http://www.jitensha-repair.com/gyousha/tokyo.html",
+     "phone": "03-3693-4577",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "http://www.jitensha-repair.com/gyousha/tokyo.html",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "cities": [],
+     "address_text": "東京都葛飾区奥戸6-22-12"
     },
     {
      "slug": "cycle-ai-chofu",
@@ -5966,7 +6283,87 @@
       "武蔵野市",
       "小金井市",
       "稲城市"
-     ]
+     ],
+     "address_text": "東京都調布市緑ケ丘1-39-2 KMハウス1-108"
+    },
+    {
+     "slug": "sinanen-cycle",
+     "name": "シナネンサイクル株式会社",
+     "website": null,
+     "phone": "080-9562-1236",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "cities": [],
+     "address_text": "東京都調布市（市区まで）"
+    },
+    {
+     "slug": "marco-adachi",
+     "name": "marco自転車タイヤショップ",
+     "website": null,
+     "phone": "03-5809-5590",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "cities": [],
+     "address_text": "東京都足立区（市区まで）"
     },
     {
      "slug": "dcart",
@@ -6064,7 +6461,8 @@
        "retrieved_at": "2026-11-02"
       }
      ],
-     "cities": []
+     "cities": [],
+     "address_text": null
     }
    ]
   },
@@ -6367,6 +6765,145 @@
    ],
    "to_confirm": [
     {
+     "slug": "genki-chiba",
+     "name": "げんき工房 千葉店（運営: 株式会社シンエンスとみられる）",
+     "website": "https://www.genki-kobo.com/contact",
+     "phone": "0120-41-2943",
+     "form_url": "https://www.genki-kobo.com/contact",
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "web_form"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "mobility_scooter",
+       "label": "電動カート（シニアカー）",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": "inferred"
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "メーカー認定・正規代理店"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://www.genki-kobo.com/",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "cities": [],
+     "address_text": "千葉県千葉市稲毛区長沼町216-1"
+    },
+    {
+     "slug": "sylvan",
+     "name": "シルバン介護センター・福祉用具",
+     "website": null,
+     "phone": "047-710-3830",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "cities": [],
+     "address_text": "千葉県市川市（市区まで）"
+    },
+    {
+     "slug": "marico-ichikawa",
+     "name": "マリコサイクル 市川若宮店",
+     "website": null,
+     "phone": "080-8815-2571",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "cities": [],
+     "address_text": "千葉県市川市（市区まで）"
+    },
+    {
      "slug": "koganehara",
      "name": "小金原サイクル（有限会社相馬）",
      "website": "https://kac-matsudo.net/",
@@ -6425,7 +6962,175 @@
       "松戸市",
       "流山市",
       "柏市"
-     ]
+     ],
+     "address_text": "千葉県松戸市小金原4-1-23"
+    },
+    {
+     "slug": "jinsai",
+     "name": "株式会社仁済",
+     "website": null,
+     "phone": "047-363-0651",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "cities": [],
+     "address_text": "千葉県松戸市（市区まで）"
+    },
+    {
+     "slug": "hasirin",
+     "name": "有限会社 橋本輪業",
+     "website": "https://hasirin.com/repair.html",
+     "phone": "04-7164-2255",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": "当店が定めた地域（要問合せ）",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [
+      {
+       "code": "frame",
+       "label": "フレーム（溶接・歪み）",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "tire",
+       "label": "タイヤ交換",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "any_maker",
+       "label": "メーカー不問",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "carry_in",
+       "label": "持ち込み",
+       "level": "yes",
+       "evidence": "inferred"
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": "inferred"
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "other_store",
+       "label": "他店購入品対応",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://hasirin.com/repair.html",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "cities": [],
+     "address_text": "千葉県柏市（番地はページ未記載）"
+    },
+    {
+     "slug": "ohden-nagareyama",
+     "name": "オーデン株式会社 流山センター",
+     "website": null,
+     "phone": "090-4835-5630",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "cities": [],
+     "address_text": "千葉県流山市（市区まで）"
     },
     {
      "slug": "dcart",
@@ -6523,7 +7228,8 @@
        "retrieved_at": "2026-11-02"
       }
      ],
-     "cities": []
+     "cities": [],
+     "address_text": null
     }
    ]
   },
@@ -7002,7 +7708,69 @@
        "retrieved_at": "2026-11-02"
       }
      ],
-     "cities": []
+     "cities": [],
+     "address_text": null
+    },
+    {
+     "slug": "wc-repairer",
+     "name": "車イスの修理屋さん",
+     "website": "https://wheelchair-repairer.com/home/",
+     "phone": "046-813-0202",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "web_form",
+      "email"
+     ],
+     "hours_text": "10:00-17:00（日祝休）",
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "corporate",
+       "label": "法人（施設・病院）対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士",
+      "福祉用具専門相談員"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://wheelchair-repairer.com/home/",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "cities": [],
+     "address_text": null
     },
     {
      "slug": "nakazawa-kawasaki",
@@ -7070,7 +7838,8 @@
      ],
      "cities": [
       "川崎市幸区"
-     ]
+     ],
+     "address_text": "神奈川県川崎市幸区中幸町3丁目13番地"
     },
     {
      "slug": "okano-yokohama",
@@ -7162,7 +7931,156 @@
       "横浜市鶴見区",
       "横浜市金沢区",
       "茅ヶ崎市"
-     ]
+     ],
+     "address_text": "神奈川県横浜市泉区白百合"
+    },
+    {
+     "slug": "matsuya",
+     "name": "株式会社マツヤ",
+     "website": "https://matsuya-inc.co.jp/kurumaisu/",
+     "phone": "0120-33-8537",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "web_form"
+     ],
+     "hours_text": "受付 7:00-20:50（年中無休）",
+     "area_text": null,
+     "tax_basis": "税込",
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [
+      {
+       "code": "brake",
+       "label": "ブレーキ",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "caster",
+       "label": "キャスター",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "seat",
+       "label": "座面・背もたれ",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "tire",
+       "label": "タイヤ交換",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "corporate",
+       "label": "法人（施設・病院）対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "weekend",
+       "label": "土日対応",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "点検は出張費込み / 個別修理のみ出張料2,160円〜"
+     ],
+     "price_items": [
+      {
+       "item": "37項目点検(出張費込み)",
+       "repair": "adjustment",
+       "product": null,
+       "price_jpy": 3240,
+       "unit": null,
+       "size": null,
+       "tax": "incl",
+       "includes_travel": null,
+       "note": "〜6,480円"
+      },
+      {
+       "item": "タイヤ(チューブ付) 1本",
+       "repair": "tire",
+       "product": null,
+       "price_jpy": 5724,
+       "unit": "1本",
+       "size": null,
+       "tax": "incl",
+       "includes_travel": null,
+       "note": "〜"
+      },
+      {
+       "item": "チューブ 1本",
+       "repair": "puncture",
+       "product": null,
+       "price_jpy": 4104,
+       "unit": "1本",
+       "size": null,
+       "tax": "incl",
+       "includes_travel": null,
+       "note": "〜"
+      },
+      {
+       "item": "キャスター 1本",
+       "repair": "caster",
+       "product": null,
+       "price_jpy": 5724,
+       "unit": "1本",
+       "size": null,
+       "tax": "incl",
+       "includes_travel": null,
+       "note": "〜"
+      },
+      {
+       "item": "駐車用ブレーキ 1台",
+       "repair": "brake",
+       "product": null,
+       "price_jpy": 9504,
+       "unit": "1台",
+       "size": null,
+       "tax": "incl",
+       "includes_travel": null,
+       "note": "〜"
+      }
+     ],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://matsuya-inc.co.jp/kurumaisu/",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "cities": [],
+     "address_text": "神奈川県鎌倉市由比ヶ浜2-1-20"
     }
    ]
   },
@@ -7511,6 +8429,175 @@
    "cities": [],
    "to_confirm": [
     {
+     "slug": "salad-matsubushi",
+     "name": "福祉のサラダ館",
+     "website": null,
+     "phone": "048-947-2084",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [],
+     "address_text": "埼玉県北葛飾郡松伏町"
+    },
+    {
+     "slug": "entruster-shiki",
+     "name": "エントラスターパートナーズ合同会社",
+     "website": null,
+     "phone": "090-8423-9108",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [],
+     "address_text": "埼玉県志木市"
+    },
+    {
+     "slug": "largo-kumagaya",
+     "name": "largo garage シロクラ",
+     "website": null,
+     "phone": "090-2906-0117",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "carry_in",
+       "label": "持ち込み",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [],
+     "address_text": "埼玉県熊谷市"
+    },
+    {
+     "slug": "happiness-chichibu",
+     "name": "NPO法人はぴねす 自立支援工房はぴねす秩父",
+     "website": null,
+     "phone": "0494-26-6967",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [],
+     "address_text": "埼玉県秩父市"
+    },
+    {
      "slug": "usami-nerima",
      "name": "出張・自転車修理ミニ工場「うさみ」",
      "website": "http://nerimausami.web.fc2.com/",
@@ -7561,7 +8648,8 @@
       "和光市",
       "新座市",
       "朝霞市"
-     ]
+     ],
+     "address_text": "東京都練馬区高松6-12-5"
     },
     {
      "slug": "dcart",
@@ -7659,7 +8747,8 @@
        "retrieved_at": "2026-11-02"
       }
      ],
-     "cities": []
+     "cities": [],
+     "address_text": null
     }
    ]
   },
@@ -7980,16 +9069,484 @@
      ],
      "cities": [],
      "whole_prefecture": true
+    },
+    {
+     "slug": "ya-nose",
+     "name": "自転車Y-A！",
+     "website": null,
+     "phone": "072-743-0562",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": "大阪府能勢町 / 大阪府豊能町 / 兵庫県川西市 / 兵庫県猪名川町",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [
+      "能勢町",
+      "豊能町"
+     ],
+     "whole_prefecture": false
     }
    ],
    "cities": [],
-   "to_confirm": []
+   "to_confirm": [
+    {
+     "slug": "kuwahara-suita",
+     "name": "くわはら自転車",
+     "website": null,
+     "phone": "06-6384-3633",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "carry_in",
+       "label": "持ち込み",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府吹田市"
+    },
+    {
+     "slug": "haseba-izumi",
+     "name": "株式会社長谷場商事",
+     "website": null,
+     "phone": "072-555-3166",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府和泉市"
+    },
+    {
+     "slug": "hannan-medical-sakai",
+     "name": "有限会社阪南メディカル",
+     "website": null,
+     "phone": "072-278-5602",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "carry_in",
+       "label": "持ち込み",
+       "level": "no",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府堺市"
+    },
+    {
+     "slug": "astep-hirano",
+     "name": "シニアライフ株式会社 アステップ",
+     "website": null,
+     "phone": "06-6760-7780",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府大阪市平野区"
+    },
+    {
+     "slug": "holiday-osaka",
+     "name": "株式会社ホリデー",
+     "website": null,
+     "phone": "06-6568-0013",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府大阪市"
+    },
+    {
+     "slug": "yurinkan-hanazono",
+     "name": "自転車専門店 遊輪館 花園店",
+     "website": null,
+     "phone": "072-964-1179",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "carry_in",
+       "label": "持ち込み",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府東大阪市"
+    },
+    {
+     "slug": "smile-kawachinagano",
+     "name": "株式会社スマイル工房",
+     "website": null,
+     "phone": "072-155-3086",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府河内長野市"
+    }
+   ]
   }
  ],
  "other_regions": [
   {
    "prefecture": "北海道",
    "providers": [
+    {
+     "slug": "kawamura-hakodate",
+     "name": "介護タクシー川村",
+     "website": "https://wtaxi.jimdofree.com/",
+     "phone": "080-3295-6110",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": "北海道函館市（名簿では渡島・檜山地域が対象）",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://wtaxi.jimdofree.com/",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": true,
+     "address_text": "北海道函館市",
+     "cities": [
+      "函館市"
+     ]
+    },
+    {
+     "slug": "korate-sapporo",
+     "name": "ヘルパーステーションこらて",
+     "website": "https://hps-korate.com/",
+     "phone": "011-774-7722",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://hps-korate.com/",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "北海道札幌市",
+     "cities": []
+    },
     {
      "slug": "sapporo-bicycle",
      "name": "札幌じてんしゃ修理 出張センター",
@@ -8045,6 +9602,55 @@
       "石狩市",
       "北広島市",
       "江別市"
+     ]
+    },
+    {
+     "slug": "shiroyagi-sapporo",
+     "name": "白ヤギ工房",
+     "website": null,
+     "phone": "090-3396-0653",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": "北海道札幌市",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": true,
+     "address_text": "北海道札幌市",
+     "cities": [
+      "札幌市"
      ]
     }
    ]
@@ -8412,12 +10018,179 @@
      "cities": [
       "名古屋市"
      ]
+    },
+    {
+     "slug": "arinko-nagoya",
+     "name": "合同会社アリンコカンパニー 福祉用具事業部",
+     "website": null,
+     "phone": "052-325-2007",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "愛知県名古屋市",
+     "cities": []
+    },
+    {
+     "slug": "kireiya-nagoya",
+     "name": "株式会社きれいや",
+     "website": null,
+     "phone": "080-0600-0880",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "愛知県名古屋市",
+     "cities": []
+    },
+    {
+     "slug": "wc-rescue-anjo",
+     "name": "車いすレスキュー",
+     "website": null,
+     "phone": "070-1610-5963",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": true,
+     "address_text": "愛知県安城市",
+     "cities": []
     }
    ]
   },
   {
    "prefecture": "京都府",
    "providers": [
+    {
+     "slug": "rico-enmachi",
+     "name": "まちの自転車店リコ 円町店",
+     "website": null,
+     "phone": "090-3923-8163",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "京都府京都市",
+     "cities": []
+    },
     {
      "slug": "daibutsu-nara",
      "name": "大仏サイクル",
@@ -8651,6 +10424,100 @@
      ]
     },
     {
+     "slug": "tamura-kobe",
+     "name": "タムラサイクル",
+     "website": null,
+     "phone": "090-9274-1779",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": "兵庫県神戸市 / 兵庫県明石市",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県神戸市",
+     "cities": [
+      "神戸市",
+      "明石市"
+     ]
+    },
+    {
+     "slug": "port-rs-kobe",
+     "name": "株式会社ポート・リハビリサービス",
+     "website": "http://www.port-rs.co.jp",
+     "phone": "078-392-1101",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "http://www.port-rs.co.jp",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県神戸市",
+     "cities": []
+    },
+    {
      "slug": "shimada-nishinomiya",
      "name": "しまださいくる",
      "website": "https://shimada-cycle.com/",
@@ -8801,6 +10668,53 @@
   {
    "prefecture": "奈良県",
    "providers": [
+    {
+     "slug": "yufuran-koriyama",
+     "name": "サイクルSHOP優風らん",
+     "website": null,
+     "phone": "050-1048-9015",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": true,
+     "address_text": "奈良県大和郡山市",
+     "cities": []
+    },
     {
      "slug": "daibutsu-nara",
      "name": "大仏サイクル",
@@ -8970,6 +10884,46 @@
       "精華町",
       "大和郡山市"
      ]
+    },
+    {
+     "slug": "ankuru-kashihara",
+     "name": "あんくる工房",
+     "website": null,
+     "phone": "090-2382-0838",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "奈良県橿原市",
+     "cities": []
     }
    ]
   },
@@ -9244,6 +11198,93 @@
       "北九州市八幡西区",
       "水巻町"
      ]
+    },
+    {
+     "slug": "muratomo-kitakyushu",
+     "name": "ムラトモサイクル",
+     "website": null,
+     "phone": "093-482-6927",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "carry_in",
+       "label": "持ち込み",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "福岡県北九州市",
+     "cities": []
+    },
+    {
+     "slug": "kite-fukuoka",
+     "name": "サイクルショップ カイト",
+     "website": null,
+     "phone": "092-407-1870",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "福岡県福岡市",
+     "cities": []
     }
    ]
   },
