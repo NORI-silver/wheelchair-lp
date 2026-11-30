@@ -7662,6 +7662,328 @@
      "cities": []
     }
    ]
+  },
+  {
+   "prefecture": "大阪府",
+   "pref_slug": "osaka",
+   "providers": [
+    {
+     "slug": "jitensha-doctor-osaka",
+     "name": "自転車ドクター（charinko.blue）",
+     "website": "http://charinko.blue/",
+     "phone": "090-8986-5444",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "line"
+     ],
+     "hours_text": "9:00-20:00（年中無休）",
+     "area_text": "大阪府全域 / 兵庫県尼崎市 / 兵庫県伊丹市",
+     "tax_basis": "消費税込み",
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "same_day",
+       "label": "当日対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "weekend",
+       "label": "土日対応",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "大阪市内と一部の近隣地区は出張費0円。出張修理は地域ごとの最低基本修理代金（大阪市5,000円〜千早赤阪村・阪南市・岬町20,000円）"
+     ],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "http://charinko.blue/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "http://charinko.blue/eria.html",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [],
+     "whole_prefecture": true
+    },
+    {
+     "slug": "aozora-cycle-yao",
+     "name": "あおぞらサイクル",
+     "website": "http://aozoracycle.com/",
+     "phone": "090-8570-8074",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": "出張修理 9:00-12:00・16:30-19:00（電話受付 8:00-21:00）、日曜定休（祝日は営業）",
+     "area_text": "大阪府八尾市 / 大阪府東大阪市（一部地域） / 大阪府柏原市（一部地域） / 大阪府大阪市平野区（一部地域）",
+     "tax_basis": "表示額（＋消費税0円）",
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "no",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [
+      {
+       "code": "brake",
+       "label": "ブレーキ",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "caster",
+       "label": "キャスター",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "tire",
+       "label": "タイヤ交換",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "carry_in",
+       "label": "持ち込み",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "weekend",
+       "label": "土日対応",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "八尾市の一部地域は出張料無料（ほかは公式サイトの出張料金の詳細ページ）"
+     ],
+     "price_items": [
+      {
+       "item": "パンク修理（検査）",
+       "repair": "puncture",
+       "product": null,
+       "price_jpy": 1800,
+       "unit": null,
+       "size": null,
+       "tax": null,
+       "includes_travel": null,
+       "note": "〜"
+      },
+      {
+       "item": "タイヤ・チューブ交換 片側",
+       "repair": "tire",
+       "product": null,
+       "price_jpy": 5200,
+       "unit": "片側",
+       "size": null,
+       "tax": null,
+       "includes_travel": null,
+       "note": "〜"
+      },
+      {
+       "item": "チューブ交換",
+       "repair": "puncture",
+       "product": null,
+       "price_jpy": 3600,
+       "unit": null,
+       "size": null,
+       "tax": null,
+       "includes_travel": null,
+       "note": "〜"
+      },
+      {
+       "item": "ブレーキ調整",
+       "repair": "brake",
+       "product": null,
+       "price_jpy": 1500,
+       "unit": null,
+       "size": null,
+       "tax": null,
+       "includes_travel": null,
+       "note": "〜"
+      },
+      {
+       "item": "キャスター交換 片側（目安）",
+       "repair": "caster",
+       "product": null,
+       "price_jpy": 6000,
+       "unit": "片側",
+       "size": null,
+       "tax": null,
+       "includes_travel": null,
+       "note": "〜。出張ではパンク・タイヤ・チューブのみ"
+      }
+     ],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "http://aozoracycle.com/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "http://aozoracycle.com/%E8%BB%8A%E3%81%84%E3%81%99%E4%BF%AE%E7%90%86%E6%96%99%E9%87%91/",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [
+      "八尾市",
+      "東大阪市",
+      "柏原市",
+      "大阪市平野区"
+     ],
+     "whole_prefecture": false
+    },
+    {
+     "slug": "cycleworks-osaka",
+     "name": "サイクルワークス",
+     "website": "https://cycleworksrepair.net/visiting-repair/",
+     "phone": "080-3844-6306",
+     "form_url": "https://cycleworksrepair.net/visiting-repair/",
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "web_form"
+     ],
+     "hours_text": "谷町店 12:00-20:00（土曜定休ほか）／千里丘店 10:00-19:00（土曜定休ほか）",
+     "area_text": "大阪府",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [
+      {
+       "code": "caster",
+       "label": "キャスター",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "corporate",
+       "label": "法人（施設・病院）対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "大阪府 2,000円〜（距離と時間で変動。片道15分で3,000円、20分で4,000円の例）"
+     ],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://cycleworksrepair.net/%E8%BB%8A%E3%81%84%E3%81%99%E3%81%AE%E4%BD%9C%E6%A5%AD%E3%80%81%E3%83%91%E3%83%B3%E3%82%AF%E4%BB%A5%E5%A4%96%E3%81%A7%E3%82%82%E3%81%82%E3%82%8B%E7%A8%8B%E5%BA%A6%E5%AF%BE%E5%BF%9C%E5%8F%AF%E8%83%BD/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://cycleworksrepair.net/visiting-repair/",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [],
+     "whole_prefecture": true
+    }
+   ],
+   "cities": [],
+   "to_confirm": []
   }
  ],
  "other_regions": [
@@ -8263,189 +8585,6 @@
       "木津川市",
       "京田辺市",
       "井手町"
-     ]
-    }
-   ]
-  },
-  {
-   "prefecture": "大阪府",
-   "providers": [
-    {
-     "slug": "aozora-yao",
-     "name": "自転車・車いす出張修理 あおぞらサイクル",
-     "website": "http://aozoracycle.com/%E8%BB%8A%E3%81%84%E3%81%99%E4%BF%AE%E7%90%86%E6%96%99%E9%87%91/",
-     "phone": "090-8570-8074",
-     "form_url": null,
-     "line_url": null,
-     "contact_methods": [
-      "phone"
-     ],
-     "hours_text": "AM9:00~PM7:00（日曜定休）",
-     "area_text": "大阪府八尾市 / 大阪府東大阪市 / 大阪府柏原市 / 大阪府大阪市平野区 / 大阪府藤井寺市",
-     "tax_basis": "税表記は（＋消費税￥０）",
-     "products": [
-      {
-       "code": "electric_wheelchair",
-       "label": "電動車いす",
-       "level": "no",
-       "evidence": null
-      },
-      {
-       "code": "manual_wheelchair",
-       "label": "手動車いす",
-       "level": "yes",
-       "evidence": null
-      }
-     ],
-     "repairs": [
-      {
-       "code": "brake",
-       "label": "ブレーキ",
-       "level": "yes",
-       "evidence": null
-      },
-      {
-       "code": "caster",
-       "label": "キャスター",
-       "level": "yes",
-       "evidence": null
-      },
-      {
-       "code": "puncture",
-       "label": "パンク修理",
-       "level": "yes",
-       "evidence": null
-      },
-      {
-       "code": "tire",
-       "label": "タイヤ交換",
-       "level": "yes",
-       "evidence": null
-      }
-     ],
-     "conditions": [
-      {
-       "code": "onsite",
-       "label": "出張修理",
-       "level": "yes",
-       "evidence": null
-      },
-      {
-       "code": "same_day",
-       "label": "当日対応",
-       "level": "yes",
-       "evidence": null
-      }
-     ],
-     "area_travel_fee": null,
-     "travel_fee_notes": [
-      "出張料 無料〜1,200円（町名ごと）"
-     ],
-     "price_items": [
-      {
-       "item": "パンク修理（検査）",
-       "repair": "puncture",
-       "product": null,
-       "price_jpy": 1800,
-       "unit": null,
-       "size": null,
-       "tax": null,
-       "includes_travel": null,
-       "note": "〜。穴がなくても検査代1,500円"
-      },
-      {
-       "item": "タイヤ・チューブ交換 片側（グレータイヤ）",
-       "repair": "tire",
-       "product": null,
-       "price_jpy": 5200,
-       "unit": "片側",
-       "size": null,
-       "tax": null,
-       "includes_travel": null,
-       "note": "〜"
-      },
-      {
-       "item": "チューブ交換",
-       "repair": "puncture",
-       "product": null,
-       "price_jpy": 3600,
-       "unit": null,
-       "size": null,
-       "tax": null,
-       "includes_travel": null,
-       "note": "〜"
-      },
-      {
-       "item": "ブレーキ調整",
-       "repair": "brake",
-       "product": null,
-       "price_jpy": 1500,
-       "unit": null,
-       "size": null,
-       "tax": null,
-       "includes_travel": null,
-       "note": "〜"
-      },
-      {
-       "item": "ブレーキワイヤー交換",
-       "repair": "brake",
-       "product": null,
-       "price_jpy": 2500,
-       "unit": null,
-       "size": null,
-       "tax": null,
-       "includes_travel": null,
-       "note": "〜"
-      },
-      {
-       "item": "キャスター 片側",
-       "repair": "caster",
-       "product": null,
-       "price_jpy": 6000,
-       "unit": "片側",
-       "size": null,
-       "tax": null,
-       "includes_travel": null,
-       "note": "〜・目安"
-      },
-      {
-       "item": "全体点検・調整",
-       "repair": "adjustment",
-       "product": null,
-       "price_jpy": 3800,
-       "unit": null,
-       "size": null,
-       "tax": null,
-       "includes_travel": null,
-       "note": "〜"
-      }
-     ],
-     "credentials": [
-      "車いす安全整備士"
-     ],
-     "last_verified_at": "2026-11-30",
-     "sources": [
-      {
-       "url": "http://aozoracycle.com/%E8%BB%8A%E3%81%84%E3%81%99%E4%BF%AE%E7%90%86%E6%96%99%E9%87%91/",
-       "retrieved_at": "2026-11-30"
-      },
-      {
-       "url": "http://aozoracycle.com/%e4%bf%ae%e7%90%86%e6%96%99%e9%87%91/",
-       "retrieved_at": "2026-11-30"
-      },
-      {
-       "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
-      }
-     ],
-     "onsite_confirmed": true,
-     "address_text": "大阪府八尾市（番地記載なし）",
-     "cities": [
-      "八尾市",
-      "東大阪市",
-      "柏原市",
-      "大阪市平野区",
-      "藤井寺市"
      ]
     }
    ]

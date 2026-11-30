@@ -227,6 +227,7 @@ def other_page(data):
     if not groups:
         return None
     names = {p["slug"] for g in groups for p in g["providers"]}
+    covered = "・".join(pf["prefecture"] for pf in data["prefectures"])
     n_pref = sum(1 for g in groups if g["prefecture"] != "全国")
     toc = "".join(f'<li><a href="#r-{i}">{E(g["prefecture"])}</a>（{len(g["providers"])}社）</li>' for i, g in enumerate(groups))
     secs = ""
@@ -242,7 +243,7 @@ def other_page(data):
             cards += card(dict(p, area_reason=area + note), local=False)
         secs += f'<h2 id="r-{i}">{E(g["prefecture"])}の車いす修理</h2>{cards}'
     body = f'''<div class="answer">
-<p><strong>東京・千葉・神奈川・埼玉以外で、車いすの修理をしている業者を{len(names)}社のせています（{n_pref}道府県）。</strong></p>
+<p><strong>{E(covered)}以外で、車いすの修理をしている業者を{len(names)}社のせています（{n_pref}道府県）。</strong></p>
 <p>まだ調べ始めたばかりの地域です。出張できるかが確かめきれていない業者には「要確認」と書いています。お近くに業者がない場合は<a href="/guide/broken-wheelchair/">車いすが壊れたときの依頼先</a>や<a href="/guide/bicycle-shop/">自転車屋さんに頼むとき</a>もご覧ください。</p>
 </div>
 <ul class="tiles">{toc}</ul>
@@ -254,11 +255,11 @@ def other_page(data):
 '''
     prefs = "・".join(g["prefecture"] for g in groups if g["prefecture"] != "全国")
     meta = {"path": OTHER_PATH,
-            "title": "首都圏以外の車いす修理｜北海道・東海・関西・九州の業者",
-            "desc": f"東京・千葉・神奈川・埼玉以外（{prefs}）で車いす（車椅子）の修理をしている業者{len(names)}社。出張の可否・料金・営業時間を公式サイトで確認した日付つきでまとめました。",
-            "h1": "首都圏以外の車いす修理（出張修理の業者）",
+            "title": "その他の地域の車いす修理｜北海道・東海・関西・九州の業者",
+            "desc": f"{covered}以外（{prefs}）で車いす（車椅子）の修理をしている業者{len(names)}社。出張の可否・料金・営業時間を公式サイトで確認した日付つきでまとめました。",
+            "h1": "その他の地域の車いす修理（出張修理の業者）",
             "updated": max(p.get("last_verified_at") or "" for g in groups for p in g["providers"]),
-            "crumbs": [["地域から探す", "/repair/"], ["首都圏以外", OTHER_PATH]], "dock": True}
+            "crumbs": [["地域から探す", "/repair/"], ["その他の地域", OTHER_PATH]], "dock": True}
     return meta, body
 
 
@@ -267,12 +268,12 @@ def index_page(data):
     city_tiles = "".join(f'<li><a href="/repair/{c["pref_slug"]}/{c["city_slug"]}/">{E(c["city"])}<span>{E(c["prefecture"])}・{len(c["providers"])}社</span></a></li>' for c in data["cities"])
     if data.get("other_regions"):
         n_other = len({p["slug"] for g in data["other_regions"] for p in g["providers"]})
-        tiles += f'<li><a href="{OTHER_PATH}">首都圏以外<span>{n_other}社</span></a></li>'
+        tiles += f'<li><a href="{OTHER_PATH}">その他の地域<span>{n_other}社</span></a></li>'
     pl = f'<ul class="tiles">{tiles}</ul><h3>市区町村のページ</h3><ul class="tiles">{city_tiles}</ul>'
     areas_text = "・".join(E(pf["prefecture"]) for pf in data["prefectures"])
     body = f'''<div class="answer"><p><strong>近くで車いす（車椅子）の修理先を探すなら、まずお住まいの都道府県・市区町村を選んでください。</strong></p>
 <p>自宅への出張対応地域・出張費・対応する車いすを比べ、各社の電話・公式サイトから問い合わせできます。掲載地域は{areas_text}です。</p></div>
-<p class="note">現在地からの距離順や、当日の空き状況を表示する一覧ではありません。近くに拠点があるかだけでなく、自宅が出張対応地域に入るかを確認してください。首都圏以外の方は<a href="/repair/other-areas/">首都圏以外の車いす修理</a>、掲載地域に業者がない方は<a href="/guide/broken-wheelchair/">車いすが壊れたときの依頼先</a>をご覧ください。</p>
+<p class="note">現在地からの距離順や、当日の空き状況を表示する一覧ではありません。近くに拠点があるかだけでなく、自宅が出張対応地域に入るかを確認してください。その他の地域の方は<a href="/repair/other-areas/">その他の地域の車いす修理</a>、掲載地域に業者がない方は<a href="/guide/broken-wheelchair/">車いすが壊れたときの依頼先</a>をご覧ください。</p>
 <a class="cta" href="#areas">近くの出張修理業者を地域から探す</a>
 <h2 id="areas">お住まいの都道府県・市区町村を選ぶ</h2>{pl}
 <h2>修理を問い合わせるまでの3ステップ</h2>
@@ -285,8 +286,8 @@ def index_page(data):
 <p>依頼先に迷う場合は<a href="/guide/broken-wheelchair/">入手方法別の最初の連絡先</a>、費用を確認したい場合は<a href="/guide/repair-cost/">車いすの修理費用</a>をご覧ください。</p>
 <h2>症状から探す</h2><ul class="tiles two"><li><a href="/repair/puncture/">パンク修理・タイヤ交換</a></li><li><a href="/repair/caster/">キャスター（前輪）交換</a></li><li><a href="/guide/maintenance/">点検・メンテナンス</a></li><li><a href="/repair/electric/">電動車いすの修理</a></li><li><a href="/repair/brake/">ブレーキが効かない</a></li><li><a href="/guide/broken-wheelchair/">どこに頼めばいいか分からない</a></li></ul>
 '''
-    meta = {"path": "/repair/", "title": "近くの車いす修理・出張修理を探す｜東京・千葉・神奈川・埼玉",
-            "desc": "近くの車いす（車椅子）修理先を探す方へ。東京・千葉・神奈川・埼玉の出張修理業者を地域から選び、対応する車いす・修理内容・出張費・個人宅対応を確認。各社の電話・公式サイトから問い合わせできます。",
+    meta = {"path": "/repair/", "title": "近くの車いす修理・出張修理を探す｜東京・千葉・神奈川・埼玉・大阪",
+            "desc": "近くの車いす（車椅子）修理先を探す方へ。東京・千葉・神奈川・埼玉・大阪の出張修理業者を地域から選び、対応する車いす・修理内容・出張費・個人宅対応を確認。各社の電話・公式サイトから問い合わせできます。",
             "h1": "近くの車いす修理・出張修理を地域から探す", "updated": max(data["generated_at"], "2026-11-03"), "crumbs": [["地域から探す", "/repair/"]]}
     return meta, body
 
