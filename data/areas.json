@@ -6701,6 +6701,109 @@
      "whole_prefecture": true
     },
     {
+     "slug": "tsururinya",
+     "name": "自転車出張修理 鶴輪屋",
+     "website": "https://www.tsururinya.com/",
+     "phone": "080-3690-2660",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": "出張 AM9:00～PM7:00（受付 AM8:00～PM8:00、日・月曜と雨天は休み）",
+     "area_text": "東京都昭島市 / 東京都福生市 / 東京都立川市 / 東京都あきる野市 / 東京都日の出町 / 東京都武蔵村山市 / 東京都羽村市 / 東京都八王子市 / 東京都日野市 / 東京都青梅市",
+     "tax_basis": "税込",
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "tire",
+       "label": "タイヤ交換",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": "inferred"
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "昭島・福生・立川・あきる野・日の出町は無料、隣接地域600〜1,000円"
+     ],
+     "price_items": [
+      {
+       "item": "車いすタイヤ・チューブ交換 片側（工賃）",
+       "repair": "tire",
+       "product": null,
+       "price_jpy": 2200,
+       "unit": "片側",
+       "size": null,
+       "tax": "incl",
+       "includes_travel": null,
+       "note": "部品別（チューブ1,200円〜・タイヤ1,800円〜）"
+      }
+     ],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://www.tsururinya.com/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://www.tsururinya.com/area.html",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://www.tsururinya.com/price.html",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [
+      "昭島市",
+      "福生市",
+      "立川市",
+      "あきる野市",
+      "日の出町",
+      "武蔵村山市",
+      "羽村市",
+      "八王子市",
+      "日野市",
+      "青梅市"
+     ],
+     "whole_prefecture": false
+    },
+    {
      "slug": "minikojo",
      "name": "出張修理ミニ工場",
      "website": "https://www.me-factory.com/bic001a.html",
@@ -6930,6 +7033,12 @@
        "evidence": null
       },
       {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
        "code": "onsite",
        "label": "出張修理",
        "level": "yes",
@@ -6942,15 +7051,15 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-02",
+     "last_verified_at": "2026-11-30",
      "sources": [
       {
        "url": "https://crowncycle.jp/kurumaisu.html",
-       "retrieved_at": "2026-11-02"
+       "retrieved_at": "2026-11-30"
       },
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-02"
+       "retrieved_at": "2026-11-30"
       }
      ],
      "cities": [],
@@ -7035,46 +7144,6 @@
      ],
      "cities": [],
      "address_text": "東京都大田区（市区まで）"
-    },
-    {
-     "slug": "tsururinya",
-     "name": "自転車出張修理 鶴輪屋",
-     "website": null,
-     "phone": "080-3690-2660",
-     "form_url": null,
-     "line_url": null,
-     "contact_methods": [
-      "phone",
-      "email"
-     ],
-     "hours_text": null,
-     "area_text": null,
-     "tax_basis": null,
-     "products": [
-      {
-       "code": "manual_wheelchair",
-       "label": "手動車いす",
-       "level": "yes",
-       "evidence": "inferred"
-      }
-     ],
-     "repairs": [],
-     "conditions": [],
-     "area_travel_fee": null,
-     "travel_fee_notes": [],
-     "price_items": [],
-     "credentials": [
-      "車いす安全整備士"
-     ],
-     "last_verified_at": "2026-11-02",
-     "sources": [
-      {
-       "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-02"
-      }
-     ],
-     "cities": [],
-     "address_text": "東京都昭島市（市区まで）"
     },
     {
      "slug": "jworkout",
@@ -7877,7 +7946,7 @@
        "code": "onsite",
        "label": "出張修理",
        "level": "yes",
-       "evidence": null
+       "evidence": "inferred"
       }
      ],
      "area_travel_fee": null,
@@ -7886,11 +7955,11 @@
      "credentials": [
       "メーカー認定・正規代理店"
      ],
-     "last_verified_at": "2026-11-02",
+     "last_verified_at": "2026-11-30",
      "sources": [
       {
        "url": "https://www.genki-kobo.com/",
-       "retrieved_at": "2026-11-02"
+       "retrieved_at": "2026-11-30"
       }
      ],
      "cities": [],
@@ -8977,7 +9046,7 @@
     {
      "slug": "wc-repairer",
      "name": "車イスの修理屋さん",
-     "website": "https://wheelchair-repairer.com/home/",
+     "website": "https://wheelchair-repairer.com/support/",
      "phone": "046-813-0202",
      "form_url": null,
      "line_url": null,
@@ -8986,7 +9055,7 @@
       "web_form",
       "email"
      ],
-     "hours_text": "10:00-17:00（日祝休）",
+     "hours_text": "受付 10:00-17:00（日・祝除く）",
      "area_text": null,
      "tax_basis": null,
      "products": [
@@ -9025,20 +9094,24 @@
       "車いす安全整備士",
       "福祉用具専門相談員"
      ],
-     "last_verified_at": "2026-11-02",
+     "last_verified_at": "2026-11-30",
      "sources": [
       {
+       "url": "https://wheelchair-repairer.com/support/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
        "url": "https://wheelchair-repairer.com/home/",
-       "retrieved_at": "2026-11-02"
+       "retrieved_at": "2026-11-30"
       }
      ],
      "cities": [],
-     "address_text": null
+     "address_text": "神奈川県横須賀市池上1-2-7"
     },
     {
      "slug": "matsuya",
      "name": "株式会社マツヤ",
-     "website": "https://matsuya-inc.co.jp/kurumaisu/",
+     "website": "https://matsuya-inc.co.jp/deliver/",
      "phone": "0120-33-8537",
      "form_url": null,
      "line_url": null,
@@ -9111,7 +9184,7 @@
      ],
      "area_travel_fee": null,
      "travel_fee_notes": [
-      "点検は出張費込み / 個別修理のみ出張料2,160円〜"
+      "個別修理は別途出張料2,160円〜（37項目点検プランは出張費込み3,240〜6,480円）"
      ],
      "price_items": [
       {
@@ -9173,11 +9246,15 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-02",
+     "last_verified_at": "2026-11-30",
      "sources": [
       {
+       "url": "https://matsuya-inc.co.jp/deliver/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
        "url": "https://matsuya-inc.co.jp/kurumaisu/",
-       "retrieved_at": "2026-11-02"
+       "retrieved_at": "2026-11-30"
       }
      ],
      "cities": [],
@@ -10538,11 +10615,10 @@
      "address_text": "大阪府河内長野市"
     }
    ]
-  }
- ],
- "other_regions": [
+  },
   {
    "prefecture": "北海道",
+   "pref_slug": "hokkaido",
    "providers": [
     {
      "slug": "kawamura-hakodate",
@@ -10554,8 +10630,168 @@
      "contact_methods": [
       "phone"
      ],
-     "hours_text": null,
+     "hours_text": "24時間365日（不定休）。車いす整備は日曜祝日・夜間も可",
      "area_text": "北海道函館市（名簿では渡島・檜山地域が対象）",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "carry_in",
+       "label": "持ち込み",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "出張料無料"
+     ],
+     "price_items": [
+      {
+       "item": "点検 30分",
+       "repair": "adjustment",
+       "product": null,
+       "price_jpy": 1000,
+       "unit": null,
+       "size": null,
+       "tax": null,
+       "includes_travel": null,
+       "note": "目安"
+      }
+     ],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://wtaxi.jimdofree.com/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [
+      "函館市"
+     ],
+     "whole_prefecture": false
+    },
+    {
+     "slug": "korate-sapporo",
+     "name": "ヘルパーステーションこらて",
+     "website": "https://korate-co.com/",
+     "phone": "011-774-7722",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": "北海道札幌市",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "corporate",
+       "label": "法人（施設・病院）対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://korate-co.com/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://hps-korate.com/",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [
+      "札幌市"
+     ],
+     "whole_prefecture": false
+    },
+    {
+     "slug": "shiroyagi-sapporo",
+     "name": "白ヤギ工房",
+     "website": null,
+     "phone": "090-3396-0653",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": "北海道札幌市",
      "tax_basis": null,
      "products": [
       {
@@ -10585,69 +10821,16 @@
       {
        "url": "https://anzen-seibishi.org/information/list",
        "retrieved_at": "2026-11-30"
-      },
-      {
-       "url": "https://wtaxi.jimdofree.com/",
-       "retrieved_at": "2026-11-30"
       }
      ],
-     "onsite_confirmed": true,
-     "address_text": "北海道函館市",
      "cities": [
-      "函館市"
-     ]
-    },
-    {
-     "slug": "korate-sapporo",
-     "name": "ヘルパーステーションこらて",
-     "website": "https://hps-korate.com/",
-     "phone": "011-774-7722",
-     "form_url": null,
-     "line_url": null,
-     "contact_methods": [
-      "phone"
+      "札幌市"
      ],
-     "hours_text": null,
-     "area_text": null,
-     "tax_basis": null,
-     "products": [
-      {
-       "code": "manual_wheelchair",
-       "label": "手動車いす",
-       "level": "yes",
-       "evidence": "inferred"
-      }
-     ],
-     "repairs": [
-      {
-       "code": "puncture",
-       "label": "パンク修理",
-       "level": "yes",
-       "evidence": null
-      }
-     ],
-     "conditions": [],
-     "area_travel_fee": null,
-     "travel_fee_notes": [],
-     "price_items": [],
-     "credentials": [
-      "車いす安全整備士"
-     ],
-     "last_verified_at": "2026-11-30",
-     "sources": [
-      {
-       "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
-      },
-      {
-       "url": "https://hps-korate.com/",
-       "retrieved_at": "2026-11-30"
-      }
-     ],
-     "onsite_confirmed": false,
-     "address_text": "北海道札幌市",
-     "cities": []
-    },
+     "whole_prefecture": false
+    }
+   ],
+   "cities": [],
+   "to_confirm": [
     {
      "slug": "sapporo-bicycle",
      "name": "札幌じてんしゃ修理 出張センター",
@@ -10696,66 +10879,18 @@
        "retrieved_at": "2026-11-30"
       }
      ],
-     "onsite_confirmed": false,
-     "address_text": "北海道札幌市中央区南13条西7丁目2-40",
      "cities": [
       "札幌市",
       "石狩市",
       "北広島市",
       "江別市"
-     ]
-    },
-    {
-     "slug": "shiroyagi-sapporo",
-     "name": "白ヤギ工房",
-     "website": null,
-     "phone": "090-3396-0653",
-     "form_url": null,
-     "line_url": null,
-     "contact_methods": [
-      "phone"
      ],
-     "hours_text": null,
-     "area_text": "北海道札幌市",
-     "tax_basis": null,
-     "products": [
-      {
-       "code": "manual_wheelchair",
-       "label": "手動車いす",
-       "level": "yes",
-       "evidence": "inferred"
-      }
-     ],
-     "repairs": [],
-     "conditions": [
-      {
-       "code": "onsite",
-       "label": "出張修理",
-       "level": "yes",
-       "evidence": null
-      }
-     ],
-     "area_travel_fee": null,
-     "travel_fee_notes": [],
-     "price_items": [],
-     "credentials": [
-      "車いす安全整備士"
-     ],
-     "last_verified_at": "2026-11-30",
-     "sources": [
-      {
-       "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
-      }
-     ],
-     "onsite_confirmed": true,
-     "address_text": "北海道札幌市",
-     "cities": [
-      "札幌市"
-     ]
+     "address_text": "北海道札幌市中央区南13条西7丁目2-40"
     }
    ]
-  },
+  }
+ ],
+ "other_regions": [
   {
    "prefecture": "静岡県",
    "providers": [
@@ -10926,6 +11061,154 @@
      "onsite_confirmed": true,
      "address_text": "静岡県富士市（番地記載なし）",
      "cities": []
+    },
+    {
+     "slug": "sakamoto-shizuoka",
+     "name": "サカモト・サイクルサービス",
+     "website": "https://sakamotocycle.com/menu_post/bicycle-repair08/",
+     "phone": "090-9915-3196",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": "10:00～20:00（不定休）",
+     "area_text": "静岡県静岡市",
+     "tax_basis": "税込",
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [
+      {
+       "code": "brake",
+       "label": "ブレーキ",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "tire",
+       "label": "タイヤ交換",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "carry_in",
+       "label": "持ち込み",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "corporate",
+       "label": "法人（施設・病院）対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "出張費（基本サービスエリア）100円〜"
+     ],
+     "price_items": [
+      {
+       "item": "パンク修理",
+       "repair": "puncture",
+       "product": null,
+       "price_jpy": 1500,
+       "unit": null,
+       "size": null,
+       "tax": "incl",
+       "includes_travel": null,
+       "note": "〜"
+      },
+      {
+       "item": "タイヤチューブ交換 1本",
+       "repair": "tire",
+       "product": null,
+       "price_jpy": 5000,
+       "unit": "1本",
+       "size": null,
+       "tax": "incl",
+       "includes_travel": null,
+       "note": "〜"
+      },
+      {
+       "item": "ハンドブレーキ調整",
+       "repair": "brake",
+       "product": null,
+       "price_jpy": 1000,
+       "unit": null,
+       "size": null,
+       "tax": "incl",
+       "includes_travel": null,
+       "note": "〜"
+      },
+      {
+       "item": "ブレーキワイヤ交換 1本",
+       "repair": "brake",
+       "product": null,
+       "price_jpy": 3000,
+       "unit": "1本",
+       "size": null,
+       "tax": "incl",
+       "includes_travel": null,
+       "note": "〜"
+      },
+      {
+       "item": "点検・調整",
+       "repair": "adjustment",
+       "product": null,
+       "price_jpy": 1000,
+       "unit": null,
+       "size": null,
+       "tax": "incl",
+       "includes_travel": null,
+       "note": "〜"
+      }
+     ],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://sakamotocycle.com/menu_post/bicycle-repair08/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://sakamotocycle.com/",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "静岡県静岡市駿河区西中原1丁目7-34",
+     "cities": [
+      "静岡市"
+     ]
     }
    ]
   },
@@ -11163,16 +11446,16 @@
     {
      "slug": "kireiya-nagoya",
      "name": "株式会社きれいや",
-     "website": null,
-     "phone": "080-0600-0880",
+     "website": "https://www.kireiya.co.jp/",
+     "phone": "0800-600-0880",
      "form_url": null,
      "line_url": null,
      "contact_methods": [
       "phone"
      ],
-     "hours_text": null,
-     "area_text": null,
-     "tax_basis": null,
+     "hours_text": "年中無休",
+     "area_text": "愛知県",
+     "tax_basis": "税抜",
      "products": [
       {
        "code": "manual_wheelchair",
@@ -11181,23 +11464,112 @@
        "evidence": "inferred"
       }
      ],
-     "repairs": [],
-     "conditions": [],
+     "repairs": [
+      {
+       "code": "brake",
+       "label": "ブレーキ",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "seat",
+       "label": "座面・背もたれ",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "tire",
+       "label": "タイヤ交換",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "corporate",
+       "label": "法人（施設・病院）対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
      "area_travel_fee": null,
-     "travel_fee_notes": [],
-     "price_items": [],
+     "travel_fee_notes": [
+      "修理の出張費 +5,000円"
+     ],
+     "price_items": [
+      {
+       "item": "タイヤ交換 1本",
+       "repair": "tire",
+       "product": null,
+       "price_jpy": 5000,
+       "unit": "1本",
+       "size": null,
+       "tax": null,
+       "includes_travel": null,
+       "note": "〜"
+      },
+      {
+       "item": "チューブ交換 1本",
+       "repair": "puncture",
+       "product": null,
+       "price_jpy": 3000,
+       "unit": "1本",
+       "size": null,
+       "tax": null,
+       "includes_travel": null,
+       "note": "〜"
+      },
+      {
+       "item": "ブレーキワイヤー交換 1本",
+       "repair": "brake",
+       "product": null,
+       "price_jpy": 2500,
+       "unit": "1本",
+       "size": null,
+       "tax": null,
+       "includes_travel": null,
+       "note": "〜"
+      },
+      {
+       "item": "車いす定期点検 1台",
+       "repair": "adjustment",
+       "product": null,
+       "price_jpy": 2000,
+       "unit": "1台",
+       "size": null,
+       "tax": null,
+       "includes_travel": null,
+       "note": null
+      }
+     ],
      "credentials": [
       "車いす安全整備士"
      ],
      "last_verified_at": "2026-11-30",
      "sources": [
       {
+       "url": "https://www.kireiya.co.jp/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
        "url": "https://anzen-seibishi.org/information/list",
        "retrieved_at": "2026-11-30"
       }
      ],
-     "onsite_confirmed": false,
-     "address_text": "愛知県名古屋市",
+     "onsite_confirmed": true,
+     "address_text": "愛知県名古屋市千種区春岡通6-20-4",
      "cities": []
     },
     {
@@ -11291,6 +11663,89 @@
      "onsite_confirmed": false,
      "address_text": "京都府京都市",
      "cities": []
+    },
+    {
+     "slug": "takenoko-nagaokakyo",
+     "name": "たけのこサイクル",
+     "website": "https://www.takenokocycle.com/blank-3",
+     "phone": "090-9251-1861",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": "受付 8:30〜19:00（日曜・祝日休み）",
+     "area_text": "京都府長岡京市 / 京都府向日市 / 京都府大山崎町 / 京都府京都市西京区 / 京都府京都市南区 / 京都府京都市伏見区",
+     "tax_basis": "税別（修理代＋出張料＋消費税）",
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "出張料300〜800円（エリア外1,000円〜）。70歳以上・障害者手帳で半額"
+     ],
+     "price_items": [
+      {
+       "item": "パンク修理",
+       "repair": "puncture",
+       "product": null,
+       "price_jpy": 1000,
+       "unit": null,
+       "size": null,
+       "tax": "excl",
+       "includes_travel": null,
+       "note": "〜・自転車・車いす共通"
+      }
+     ],
+     "credentials": [],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://www.takenokocycle.com/blank-3",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://www.takenokocycle.com/blank-2",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": true,
+     "address_text": "京都府長岡京市（番地記載なし）",
+     "cities": [
+      "長岡京市",
+      "向日市",
+      "大山崎町",
+      "京都市西京区",
+      "京都市南区",
+      "京都市伏見区"
+     ]
     },
     {
      "slug": "daibutsu-nara",
@@ -11527,16 +11982,16 @@
     {
      "slug": "tamura-kobe",
      "name": "タムラサイクル",
-     "website": null,
+     "website": "https://www.tamuracycle.com/",
      "phone": "090-9274-1779",
      "form_url": null,
      "line_url": null,
      "contact_methods": [
       "phone"
      ],
-     "hours_text": null,
-     "area_text": "兵庫県神戸市 / 兵庫県明石市",
-     "tax_basis": null,
+     "hours_text": "平日9:00〜17:00（修理受付15時まで）、土日祝休み",
+     "area_text": "兵庫県神戸市垂水区 / 兵庫県神戸市 / 兵庫県明石市",
+     "tax_basis": "車椅子は非課税",
      "products": [
       {
        "code": "manual_wheelchair",
@@ -11548,14 +12003,22 @@
      "repairs": [],
      "conditions": [
       {
+       "code": "corporate",
+       "label": "法人（施設・病院）対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
        "code": "onsite",
        "label": "出張修理",
        "level": "yes",
-       "evidence": "inferred"
+       "evidence": null
       }
      ],
      "area_travel_fee": null,
-     "travel_fee_notes": [],
+     "travel_fee_notes": [
+      "垂水区内無料、その他3,000円〜"
+     ],
      "price_items": [],
      "credentials": [
       "車いす安全整備士"
@@ -11563,13 +12026,22 @@
      "last_verified_at": "2026-11-30",
      "sources": [
       {
+       "url": "https://www.tamuracycle.com/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://www.tamuracycle.com/area",
+       "retrieved_at": "2026-11-30"
+      },
+      {
        "url": "https://anzen-seibishi.org/information/list",
        "retrieved_at": "2026-11-30"
       }
      ],
-     "onsite_confirmed": false,
-     "address_text": "兵庫県神戸市",
+     "onsite_confirmed": true,
+     "address_text": "兵庫県神戸市垂水区平磯3丁目4-8",
      "cities": [
+      "神戸市垂水区",
       "神戸市",
       "明石市"
      ]
@@ -12202,6 +12674,149 @@
    ]
   },
   {
+   "prefecture": "岡山県",
+   "providers": [
+    {
+     "slug": "orange-okayama",
+     "name": "オレンジサイクル",
+     "website": "https://okayama.keizai.biz/release/501342/",
+     "phone": "086-363-0850",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": "月〜金 11:00〜19:00、土日 10:00〜18:00（火曜定休）",
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [
+      {
+       "code": "brake",
+       "label": "ブレーキ",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "tire",
+       "label": "タイヤ交換",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "carry_in",
+       "label": "持ち込み",
+       "level": "yes",
+       "evidence": "inferred"
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://okayama.keizai.biz/release/501342/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://www.orangecyclejp.com/",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "岡山県岡山市北区野田町2丁目6-2",
+     "cities": []
+    },
+    {
+     "slug": "sharin-okayama",
+     "name": "自転車出張修理専門店 しゃりん",
+     "website": "https://repair-sharin.com/",
+     "phone": "090-8064-1291",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": "受付 平日9:30〜19:00・日祝9:30〜18:00（土曜定休）",
+     "area_text": "岡山県岡山市 / 岡山県倉敷市・玉野市・瀬戸内市・備前市・赤磐市",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "岡山市中区は無料、ほか200〜550円〜"
+     ],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://repair-sharin.com/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://repair-sharin.com/free/area2000112456",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "岡山県岡山市（番地記載なし）",
+     "cities": [
+      "岡山市",
+      "倉敷市",
+      "玉野市",
+      "瀬戸内市",
+      "備前市",
+      "赤磐市"
+     ]
+    }
+   ]
+  },
+  {
    "prefecture": "福岡県",
    "providers": [
     {
@@ -12386,6 +13001,210 @@
      "onsite_confirmed": false,
      "address_text": "福岡県福岡市",
      "cities": []
+    },
+    {
+     "slug": "tops-fukuoka",
+     "name": "バイクショップ Top's",
+     "website": "https://www.no1-motorcycleshop.com/%E8%87%AA%E8%BB%A2%E8%BB%8A%E4%BF%AE%E7%90%86/",
+     "phone": "092-405-7793",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": "10〜21時（年中無休、年3回程度休み）",
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "tire",
+       "label": "タイヤ交換",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "carry_in",
+       "label": "持ち込み",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://www.no1-motorcycleshop.com/%E8%87%AA%E8%BB%A2%E8%BB%8A%E4%BF%AE%E7%90%86/",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "福岡県福岡市東区香椎駅東3-24-16",
+     "cities": []
+    },
+    {
+     "slug": "magoya-fukuoka",
+     "name": "孫屋（まごや）福岡本店",
+     "website": "https://magoya.org/service/%E8%87%AA%E8%BB%A2%E8%BB%8A%E3%83%BB%E8%BB%8A%E3%81%84%E3%81%99%E3%83%BB%E3%82%B7%E3%83%8B%E3%82%A2%E3%82%AB%E3%83%BC%E3%81%AE%E4%BF%AE%E7%90%86/",
+     "phone": "0120-623-765",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": "AM9:00～PM6:00（日曜定休、予約・緊急時は対応）",
+     "area_text": "福岡県福岡市 / 福岡県那珂川市 / 福岡県糸島市",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://magoya.org/service/%E8%87%AA%E8%BB%A2%E8%BB%8A%E3%83%BB%E8%BB%8A%E3%81%84%E3%81%99%E3%83%BB%E3%82%B7%E3%83%8B%E3%82%A2%E3%82%AB%E3%83%BC%E3%81%AE%E4%BF%AE%E7%90%86/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://magoya.org/area/",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "福岡県福岡市西区室見が丘2丁目18-6 2F",
+     "cities": [
+      "福岡市",
+      "那珂川市",
+      "糸島市"
+     ]
+    }
+   ]
+  },
+  {
+   "prefecture": "熊本県",
+   "providers": [
+    {
+     "slug": "kandk-kumamoto",
+     "name": "サイクルハウスK&K",
+     "website": "https://www.cyclehousekandk.com/",
+     "phone": "090-2519-3196",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": "出張受付 AM8:00〜PM7:00（店舗は平日10-18時・土曜10-17時、日祝は出張のみ）",
+     "area_text": "熊本県熊本市 / 熊本県合志市 / 熊本県菊陽町",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "tire",
+       "label": "タイヤ交換",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "corporate",
+       "label": "法人（施設・病院）対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "出張費無料（地域限定）"
+     ],
+     "price_items": [
+      {
+       "item": "自転車＆車いすパンク修理",
+       "repair": "puncture",
+       "product": null,
+       "price_jpy": 1800,
+       "unit": null,
+       "size": null,
+       "tax": null,
+       "includes_travel": null,
+       "note": "〜・2カ所目以降+200円"
+      }
+     ],
+     "credentials": [],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://www.cyclehousekandk.com/",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "onsite_confirmed": true,
+     "address_text": "熊本県熊本市西区池田1丁目15-81",
+     "cities": [
+      "熊本市",
+      "合志市",
+      "菊陽町"
+     ]
     }
    ]
   },
