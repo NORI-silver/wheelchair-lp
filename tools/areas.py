@@ -225,8 +225,8 @@ def index_page(data):
 <p>依頼先に迷う場合は<a href="/guide/broken-wheelchair/">入手方法別の最初の連絡先</a>、費用を確認したい場合は<a href="/guide/repair-cost/">車いすの修理費用</a>をご覧ください。</p>
 <h2>症状から探す</h2><ul class="tiles two"><li><a href="/repair/puncture/">パンク修理・タイヤ交換</a></li><li><a href="/repair/caster/">キャスター（前輪）交換</a></li><li><a href="/guide/maintenance/">点検・メンテナンス</a></li><li><a href="/repair/electric/">電動車いすの修理</a></li><li><a href="/repair/brake/">ブレーキが効かない</a></li><li><a href="/guide/broken-wheelchair/">どこに頼めばいいか分からない</a></li></ul>
 '''
-    meta = {"path": "/repair/", "title": "近くの車いす修理・出張修理を探す｜東京・千葉・神奈川・埼玉",
-            "desc": "近くの車いす（車椅子）修理先を探す方へ。東京・千葉・神奈川・埼玉の出張修理業者を地域から選び、対応する車いす・修理内容・出張費・個人宅対応を確認。各社の電話・公式サイトから問い合わせできます。",
+    meta = {"path": "/repair/", "title": "近くの車いす修理・出張修理を探す｜東京・千葉・神奈川・埼玉・大阪",
+            "desc": "近くの車いす（車椅子）修理先を探す方へ。東京・千葉・神奈川・埼玉・大阪の出張修理業者を地域から選び、対応する車いす・修理内容・出張費・個人宅対応を確認。各社の電話・公式サイトから問い合わせできます。",
             "h1": "近くの車いす修理・出張修理を地域から探す", "updated": max(data["generated_at"], "2026-11-03"), "crumbs": [["地域から探す", "/repair/"]]}
     return meta, body
 
