@@ -3,6 +3,7 @@
 どのAI（Claude・ChatGPT・Codex・Gemini・Muse）も、作業の終わりにいちばん上へ1行足します。新しいものが上。
 形：`日付 / AI / やったこと / PR / 残り・次の人へ`
 
+- 2026-11-30 / Claude / [B] レンタル強化：/guide/rental/free/（社協・市区町村の無料貸出13か所、東京・千葉・神奈川・大阪・愛知）と /guide/rental/travel/（JAL・ANA、関空・福岡空港、京都・神戸の観光用）を追加。レンティオを追加し rentals.json は13件（kind travel を新設） / このPR・db同名ブランチ / 次：福岡市・横浜市・大阪市の社協は WebFetch 不可、内蔵ブラウザで確認できれば追加
 - 2026-11-30 / Claude / [B] /guide/rental/ に自費レンタル事業者8社（宅配6・駅1・電動1）と枚方市の無料貸出を掲載。正本は wheelchair-db data/rentals.json → export_rentals.py → data/rentals.json → tools/rentals.py / このPR・db #10 / 次：大阪の社協ページは WebFetch 不可（内蔵ブラウザなら読める）
 - 2026-11-30 / Claude / 修理費用ページのタイトル・説明を「タイヤ交換 費用/料金/いくら」（28日で約110表示・0クリック）に合わせ、冒頭に答えと地域検索ボタンを追加 / [B] 修理費用ページ / 14日後に change_impact
 - 2026-11-30 / Claude / [D] 車いす安全整備士の名簿から25社を追加（46→71社）。名簿だけの業者は「要確認」枠・その他の地域に所在地つきで表示 / このPR・wheelchair-db 同名ブランチ / 名簿の残り（施設・病院・個人）は対象外にした
