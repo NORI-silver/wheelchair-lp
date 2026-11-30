@@ -120,3 +120,6 @@ td .actions .btn{flex:none;min-height:38px;padding:7px 10px;font-size:.82rem}
 ul.confirm{list-style:none;padding:0}
 ul.confirm li{border-top:1px solid #e5e7eb;padding:.75em 0}
 ul.confirm .actions{margin-top:.4em}
+.endcta{margin:48px 0 0;border:1px solid var(--accent-soft);background:var(--accent-bg);border-radius:var(--radius);padding:4px 20px 6px}
+.endcta h2{border:0;padding:0;margin:18px 0 4px;font-size:1.15rem}
+.endcta p{margin:4px 0}

@@ -11,6 +11,7 @@ def jdate(d):
 
 MARK='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="15" r="6"/><circle cx="10" cy="15" r="1.4" fill="#fff"/><path d="M10 9V4h3M13 9h5l1.5 6"/><circle cx="19.5" cy="19" r="1.5"/></svg>'
 BRAND=f'<a class="brand" href="/"><span class="brand-mark">{MARK}</span><span class="brand-name">車いす修理ナビ<small>車いすの出張修理を地域から探す</small></span></a>'
+ENDCTA='<section class="endcta"><h2>自宅まで来てくれる修理業者を探す</h2><p>東京・千葉・神奈川・埼玉・大阪の出張修理業者を、出張費・対応する車いす・営業時間で比べて、そのまま電話や公式サイトで相談できます。</p><a class="cta" href="/repair/">地域から出張修理業者を探す</a></section>'
 DOCK='<div class="dock"><a class="cta" href="#list">この地域の業者に電話・相談する</a></div>'
 
 def HEAD(m):
@@ -50,12 +51,13 @@ def wrap(m,body):
 {f'<nav class="crumbs" aria-label="パンくず">{bc_html}</nav>' if len(crumbs)>1 else ""}
 {HEAD(m)}
 {body}
+{ENDCTA if not m.get("dock") and m["path"] not in ("/", "/about/", "/partner/", "/repair/") and not m["path"].startswith("/guide/rental") else ""}
 </main>
 <nav class="wrap sitenav" aria-label="サイト内のページ">
 <h2>症状・地域から探す</h2>
 <ul>
-<li><a href="/repair/">近くの出張修理を地域から探す</a>（<a href="/repair/tokyo/">東京</a>・<a href="/repair/chiba/">千葉</a>・<a href="/repair/kanagawa/">神奈川</a>・<a href="/repair/saitama/">埼玉</a>・<a href="/repair/osaka/">大阪</a>）</li>
-<li><a href="/repair/puncture/">パンク修理・タイヤ交換</a> ／ <a href="/repair/caster/">キャスター（前輪）</a> ／ <a href="/repair/brake/">ブレーキ</a> ／ <a href="/repair/electric/">電動車いす</a></li>
+<li><a href="/repair/">近くの出張修理を地域から探す</a>（<a href="/repair/tokyo/">東京</a>・<a href="/repair/chiba/">千葉</a>・<a href="/repair/kanagawa/">神奈川</a>・<a href="/repair/saitama/">埼玉</a>・<a href="/repair/osaka/">大阪</a>・<a href="/repair/hokkaido/">北海道</a>・<a href="/repair/other-areas/">その他の地域</a>）</li>
+<li><a href="/repair/puncture/">パンク修理</a> ／ <a href="/repair/tire/">タイヤ交換・ノーパンク</a> ／ <a href="/repair/caster/">キャスター（前輪）</a> ／ <a href="/repair/brake/">ブレーキ</a> ／ <a href="/repair/electric/">電動車いす</a></li>
 <li><a href="/guide/broken-wheelchair/">どこに頼む？</a> ／ <a href="/guide/repair-cost/">修理費用</a> ／ <a href="/guide/maintenance/">点検・メンテナンス</a> ／ <a href="/guide/hosogu-repair/">補装具の修理</a> ／ <a href="/guide/bicycle-shop/">自転車屋さん</a> ／ <a href="/guide/rental/">車いすのレンタル</a>（<a href="/guide/rental/free/">無料の貸出</a>・<a href="/guide/rental/travel/">旅行</a>）</li>
 </ul>
 </nav>
