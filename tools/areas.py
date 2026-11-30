@@ -182,7 +182,7 @@ def pref_page(pf, all_cities):
         return E("、".join(cs[:12])) + (f" ほか{len(cs) - 12}市区町村" if len(cs) > 12 else "")
     cards = "".join(card(dict(p, area_reason="対応地域：" + cov(p)), local=False) for p in ps)
     whole_line = (f"うち{E(pref)}全域を対応地域にしているのは{len(whole)}社です。ほかの業者は対応する市区町村が決まっています。" if whole
-                  else "どの業者も対応する市区町村が決まっています（県内全域ではありません）。")
+                  else f"どの業者も対応する市区町村が決まっています（{E(pref)}全域ではありません）。")
     body = f'''<div class="answer">
 <p><strong>{E(pref)}で車いすの出張修理をしている業者は、確認できた範囲で{len(ps)}社です。</strong></p>
 <p>{whole_line}ご自宅が対応地域に入っているか、各社の「対応地域」で確かめてください。</p>
@@ -289,7 +289,7 @@ def index_page(data):
 <h2>症状から探す</h2><ul class="tiles two"><li><a href="/repair/puncture/">パンク修理</a></li><li><a href="/repair/tire/">タイヤ交換・ノーパンクタイヤ</a></li><li><a href="/repair/caster/">キャスター（前輪）交換</a></li><li><a href="/guide/maintenance/">点検・メンテナンス</a></li><li><a href="/repair/electric/">電動車いすの修理</a></li><li><a href="/repair/brake/">ブレーキが効かない</a></li><li><a href="/guide/broken-wheelchair/">どこに頼めばいいか分からない</a></li></ul>
 '''
     meta = {"path": "/repair/", "title": "近くの車いす修理・出張修理を探す｜東京・千葉・神奈川・埼玉・大阪",
-            "desc": "近くの車いす（車椅子）修理先を探す方へ。東京・千葉・神奈川・埼玉・大阪の出張修理業者を地域から選び、対応する車いす・修理内容・出張費・個人宅対応を確認。各社の電話・公式サイトから問い合わせできます。",
+            "desc": "近くの車いす（車椅子）修理先を探す方へ。東京・千葉・神奈川・埼玉・大阪・北海道などの出張修理業者を地域から選び、対応する車いす・修理内容・出張費・個人宅対応を確認。各社の電話・公式サイトから問い合わせできます。",
             "h1": "近くの車いす修理・出張修理を地域から探す", "updated": max(data["generated_at"], "2026-11-03"), "crumbs": [["地域から探す", "/repair/"]]}
     return meta, body
 
