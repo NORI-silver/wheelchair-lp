@@ -69,8 +69,9 @@ def wrap(m,body):
 </body>
 </html>
 '''
-import re,areas
+import re,areas,rentals
 PROV=re.compile(r"<!--providers:([a-z_,]+)-->")
+RENT=re.compile(r"<!--rentals:([a-z_,]+)-->")
 def build():
     root=pathlib.Path(__file__).resolve().parent.parent
     urls=[]
@@ -78,6 +79,7 @@ def build():
         head,body=src.read_text().split("\n---\n",1)
         m=json.loads(head)
         body=PROV.sub(lambda x: areas.providers_for(root,x.group(1).split(",")),body)
+        body=RENT.sub(lambda x: rentals.rentals_for(root,x.group(1).split(",")),body)
         out=root/m["path"].strip("/")/"index.html" if m["path"]!="/" else root/"index.html"
         out.parent.mkdir(parents=True,exist_ok=True)
         out.write_text(wrap(m,body))
