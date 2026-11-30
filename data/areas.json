@@ -5102,6 +5102,1079 @@
    ],
    "municipal_offices": [],
    "rule": "対応地域に明記（市区町村 or 都道府県全域。一部・所在地のみは除く）・車いす対応・出張対応(明記/確認済、推定は除く)・個人宅可・最終確認90日以内が3社以上で index。うち2社以上が市区町村を名指し"
+  },
+  {
+   "prefecture": "神奈川県",
+   "city": "川崎市",
+   "pref_slug": "kanagawa",
+   "city_slug": "kawasaki",
+   "providers": [
+    {
+     "slug": "cyclelab",
+     "name": "CYCLE Lab（サイクルラボ）",
+     "website": "https://cyclelab-repair.com/#contact",
+     "phone": null,
+     "form_url": "https://cyclelab-repair.com/#contact",
+     "line_url": "https://page.line.me/zmr8843a",
+     "contact_methods": [
+      "web_form",
+      "line"
+     ],
+     "hours_text": "9:00-19:00",
+     "area_text": "東京都中野区 / 東京都墨田区 / 神奈川県横浜市・川崎市 / その他全国出張所",
+     "tax_basis": "税込",
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": "inferred"
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "same_day",
+       "label": "当日対応",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "1kmあたり220円(税込)"
+     ],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://www.cyclelab-repair.com/tokyo-pref",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "area_reason": "対応地域に神奈川県川崎市を明記"
+    },
+    {
+     "slug": "bfs",
+     "name": "バイシクルフィールドサービス株式会社",
+     "website": "https://bfserv.co.jp/",
+     "phone": "03-6321-9997",
+     "form_url": "https://bfserv.co.jp/",
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "web_form"
+     ],
+     "hours_text": "10:00-19:00（定休日記載なし）",
+     "area_text": "東京都(品川・港・渋谷・目黒・大田・世田谷・千代田・中央・江東区ほか) / 神奈川県川崎市 / 神奈川県横浜市 / 近隣",
+     "tax_basis": "税込・出張費込み",
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [
+      {
+       "code": "brake",
+       "label": "ブレーキ",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "caster",
+       "label": "キャスター",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "tire",
+       "label": "タイヤ交換",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "corporate",
+       "label": "法人（施設・病院）対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": "inferred"
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "料金に込み"
+     ],
+     "price_items": [
+      {
+       "item": "パンク修理 片側1本",
+       "repair": "puncture",
+       "product": null,
+       "price_jpy": 5900,
+       "unit": "片側",
+       "size": null,
+       "tax": "incl",
+       "includes_travel": true,
+       "note": "2カ所目以降+300円"
+      },
+      {
+       "item": "パンク修理 両側2本",
+       "repair": "puncture",
+       "product": null,
+       "price_jpy": 7900,
+       "unit": "両側",
+       "size": null,
+       "tax": "incl",
+       "includes_travel": true,
+       "note": null
+      },
+      {
+       "item": "チューブ交換 片側1本(英式)",
+       "repair": "puncture",
+       "product": null,
+       "price_jpy": 6800,
+       "unit": "片側",
+       "size": null,
+       "tax": "incl",
+       "includes_travel": true,
+       "note": null
+      },
+      {
+       "item": "タイヤ・チューブ交換 1台分(一般サイズ英式)",
+       "repair": "tire",
+       "product": null,
+       "price_jpy": 14800,
+       "unit": "1台",
+       "size": null,
+       "tax": "incl",
+       "includes_travel": true,
+       "note": null
+      },
+      {
+       "item": "ノーパンクチューブ2本",
+       "repair": "tire",
+       "product": null,
+       "price_jpy": 22800,
+       "unit": "2本",
+       "size": null,
+       "tax": "incl",
+       "includes_travel": true,
+       "note": null
+      },
+      {
+       "item": "メンテナンス",
+       "repair": "adjustment",
+       "product": null,
+       "price_jpy": 2200,
+       "unit": null,
+       "size": null,
+       "tax": "incl",
+       "includes_travel": true,
+       "note": "〜8,800円"
+      }
+     ],
+     "credentials": [],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://bfserv.co.jp/area_prices/wheelchair/",
+       "retrieved_at": "2026-11-02"
+      },
+      {
+       "url": "https://www.bfserv.com/wheelchair.html",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "area_reason": "対応地域に神奈川県川崎市を明記"
+    },
+    {
+     "slug": "cycland-nakazawa",
+     "name": "サイクランドナカザワ（有限会社中沢サイクル商会）",
+     "website": "https://cycland-nakazawa.com/services-repair/",
+     "phone": "044-555-0732",
+     "form_url": "https://cycland-nakazawa.com/services-repair/",
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "web_form"
+     ],
+     "hours_text": "9:00-19:00（水曜・木曜定休）",
+     "area_text": "神奈川県川崎市（幸区を中心に近隣。範囲は要問い合わせ）",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [
+      {
+       "code": "brake",
+       "label": "ブレーキ",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "tire",
+       "label": "タイヤ交換",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "carry_in",
+       "label": "持ち込み",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "corporate",
+       "label": "法人（施設・病院）対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "出張の対応エリア・料金は問い合わせ（公式サイトに記載なし）"
+     ],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://cycland-nakazawa.com/services-repair/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://cycland-nakazawa.com/delivery-repair/20240904/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://cycland-nakazawa.com/category/delivery-repair/",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "area_reason": "対応地域に神奈川県川崎市を明記"
+    }
+   ],
+   "to_confirm": [
+    {
+     "slug": "dcart",
+     "name": "D-CART",
+     "website": "https://www.d-cart.jp/cart_repair/index.html",
+     "phone": "045-623-4680",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "web_form",
+      "line"
+     ],
+     "hours_text": null,
+     "area_text": "関東全域 / 静岡・山梨(一部相談)",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "mobility_scooter",
+       "label": "電動カート（シニアカー）",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "other_aids",
+       "label": "その他福祉用具",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [
+      {
+       "code": "battery",
+       "label": "バッテリー",
+       "level": "yes",
+       "evidence": "inferred"
+      },
+      {
+       "code": "electrical",
+       "label": "電装（コントローラ・配線）",
+       "level": "yes",
+       "evidence": "inferred"
+      },
+      {
+       "code": "motor",
+       "label": "モーター",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "conditions": [
+      {
+       "code": "any_maker",
+       "label": "メーカー不問",
+       "level": "no",
+       "evidence": null
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": "inferred"
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "other_store",
+       "label": "他店購入品対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "pickup",
+       "label": "引き取り",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "引上げ・返却込み 神奈川17,000/東京18,000/千葉・埼玉20,000/茨城22,000/栃木・群馬24,000円"
+     ],
+     "price_items": [],
+     "credentials": [
+      "メーカー認定・正規代理店"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://www.d-cart.jp/cart_repair/index.html",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "area_reason": "神奈川県全域が対応地域"
+    },
+    {
+     "slug": "whill",
+     "name": "WHILL株式会社",
+     "website": "https://whill.inc/jp/support/repair",
+     "phone": "0120-696-527",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "web_form"
+     ],
+     "hours_text": "電話 平日9:00-18:00",
+     "area_text": "全国",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "no",
+       "evidence": null
+      },
+      {
+       "code": "mobility_scooter",
+       "label": "電動カート（シニアカー）",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [
+      {
+       "code": "battery",
+       "label": "バッテリー",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "electrical",
+       "label": "電装（コントローラ・配線）",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "motor",
+       "label": "モーター",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "tire",
+       "label": "タイヤ交換",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "any_maker",
+       "label": "メーカー不問",
+       "level": "no",
+       "evidence": null
+      },
+      {
+       "code": "carry_in",
+       "label": "持ち込み",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "pickup",
+       "label": "引き取り",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "weekend",
+       "label": "土日対応",
+       "level": "no",
+       "evidence": "inferred"
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "送料は配送距離に応じる"
+     ],
+     "price_items": [
+      {
+       "item": "診断見積",
+       "repair": null,
+       "product": null,
+       "price_jpy": 16500,
+       "unit": null,
+       "size": null,
+       "tax": null,
+       "includes_travel": null,
+       "note": "本体保証サービス加入者の場合"
+      }
+     ],
+     "credentials": [
+      "製品補償・代替機サービス",
+      "メーカー認定・正規代理店"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://whill.inc/jp/support/repair",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "area_reason": "全国対応（拠点からの距離は要確認）"
+    }
+   ],
+   "municipal_offices": [],
+   "rule": "対応地域に明記（市区町村 or 都道府県全域。一部・所在地のみは除く）・車いす対応・出張対応(明記/確認済、推定は除く)・個人宅可・最終確認90日以内が3社以上で index。うち2社以上が市区町村を名指し"
+  },
+  {
+   "prefecture": "神奈川県",
+   "city": "横浜市",
+   "pref_slug": "kanagawa",
+   "city_slug": "yokohama",
+   "providers": [
+    {
+     "slug": "cyclelab",
+     "name": "CYCLE Lab（サイクルラボ）",
+     "website": "https://cyclelab-repair.com/#contact",
+     "phone": null,
+     "form_url": "https://cyclelab-repair.com/#contact",
+     "line_url": "https://page.line.me/zmr8843a",
+     "contact_methods": [
+      "web_form",
+      "line"
+     ],
+     "hours_text": "9:00-19:00",
+     "area_text": "東京都中野区 / 東京都墨田区 / 神奈川県横浜市・川崎市 / その他全国出張所",
+     "tax_basis": "税込",
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": "inferred"
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "same_day",
+       "label": "当日対応",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "1kmあたり220円(税込)"
+     ],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://www.cyclelab-repair.com/tokyo-pref",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "area_reason": "対応地域に神奈川県横浜市を明記"
+    },
+    {
+     "slug": "bfs",
+     "name": "バイシクルフィールドサービス株式会社",
+     "website": "https://bfserv.co.jp/",
+     "phone": "03-6321-9997",
+     "form_url": "https://bfserv.co.jp/",
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "web_form"
+     ],
+     "hours_text": "10:00-19:00（定休日記載なし）",
+     "area_text": "東京都(品川・港・渋谷・目黒・大田・世田谷・千代田・中央・江東区ほか) / 神奈川県川崎市 / 神奈川県横浜市 / 近隣",
+     "tax_basis": "税込・出張費込み",
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [
+      {
+       "code": "brake",
+       "label": "ブレーキ",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "caster",
+       "label": "キャスター",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "tire",
+       "label": "タイヤ交換",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "corporate",
+       "label": "法人（施設・病院）対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": "inferred"
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "料金に込み"
+     ],
+     "price_items": [
+      {
+       "item": "パンク修理 片側1本",
+       "repair": "puncture",
+       "product": null,
+       "price_jpy": 5900,
+       "unit": "片側",
+       "size": null,
+       "tax": "incl",
+       "includes_travel": true,
+       "note": "2カ所目以降+300円"
+      },
+      {
+       "item": "パンク修理 両側2本",
+       "repair": "puncture",
+       "product": null,
+       "price_jpy": 7900,
+       "unit": "両側",
+       "size": null,
+       "tax": "incl",
+       "includes_travel": true,
+       "note": null
+      },
+      {
+       "item": "チューブ交換 片側1本(英式)",
+       "repair": "puncture",
+       "product": null,
+       "price_jpy": 6800,
+       "unit": "片側",
+       "size": null,
+       "tax": "incl",
+       "includes_travel": true,
+       "note": null
+      },
+      {
+       "item": "タイヤ・チューブ交換 1台分(一般サイズ英式)",
+       "repair": "tire",
+       "product": null,
+       "price_jpy": 14800,
+       "unit": "1台",
+       "size": null,
+       "tax": "incl",
+       "includes_travel": true,
+       "note": null
+      },
+      {
+       "item": "ノーパンクチューブ2本",
+       "repair": "tire",
+       "product": null,
+       "price_jpy": 22800,
+       "unit": "2本",
+       "size": null,
+       "tax": "incl",
+       "includes_travel": true,
+       "note": null
+      },
+      {
+       "item": "メンテナンス",
+       "repair": "adjustment",
+       "product": null,
+       "price_jpy": 2200,
+       "unit": null,
+       "size": null,
+       "tax": "incl",
+       "includes_travel": true,
+       "note": "〜8,800円"
+      }
+     ],
+     "credentials": [],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://bfserv.co.jp/area_prices/wheelchair/",
+       "retrieved_at": "2026-11-02"
+      },
+      {
+       "url": "https://www.bfserv.com/wheelchair.html",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "area_reason": "対応地域に神奈川県横浜市を明記"
+    },
+    {
+     "slug": "okano-jitensha",
+     "name": "おかの自転車",
+     "website": "https://okanojitensha.com/",
+     "phone": "080-9666-1444",
+     "form_url": "https://okanojitensha.com/",
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "web_form",
+      "line"
+     ],
+     "hours_text": "9:00-19:00（不定休。店休日も予約可）",
+     "area_text": "神奈川県横浜市 / 神奈川県大和市 / 神奈川県綾瀬市 / 神奈川県海老名市 / 神奈川県寒川町 / 神奈川県座間市 / 神奈川県藤沢市 / 神奈川県鎌倉市 / 神奈川県茅ヶ崎市",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "corporate",
+       "label": "法人（施設・病院）対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "泉区・戸塚区 無料／瀬谷区・旭区・大和市 400円／栄区・港南区・保土ケ谷区・南区・緑区・綾瀬市 700円／青葉区・都筑区・港北区・神奈川区・西区・中区・磯子区・藤沢市・鎌倉市 1,000円／海老名市・寒川町・座間市 1,100円／鶴見区・金沢区・茅ヶ崎市 1,300円"
+     ],
+     "price_items": [
+      {
+       "item": "車いすパンク修理",
+       "repair": "puncture",
+       "product": null,
+       "price_jpy": 2200,
+       "unit": null,
+       "size": null,
+       "tax": null,
+       "includes_travel": null,
+       "note": "〜"
+      }
+     ],
+     "credentials": [],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://okanojitensha.com/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://okanojitensha.com/2025/03/26/%E8%BB%8A%E3%81%84%E3%81%99%E3%81%AE%E3%83%91%E3%83%B3%E3%82%AF/",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "area_reason": "対応地域に神奈川県横浜市を明記"
+    }
+   ],
+   "to_confirm": [
+    {
+     "slug": "dcart",
+     "name": "D-CART",
+     "website": "https://www.d-cart.jp/cart_repair/index.html",
+     "phone": "045-623-4680",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "web_form",
+      "line"
+     ],
+     "hours_text": null,
+     "area_text": "関東全域 / 静岡・山梨(一部相談)",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "mobility_scooter",
+       "label": "電動カート（シニアカー）",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "other_aids",
+       "label": "その他福祉用具",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [
+      {
+       "code": "battery",
+       "label": "バッテリー",
+       "level": "yes",
+       "evidence": "inferred"
+      },
+      {
+       "code": "electrical",
+       "label": "電装（コントローラ・配線）",
+       "level": "yes",
+       "evidence": "inferred"
+      },
+      {
+       "code": "motor",
+       "label": "モーター",
+       "level": "yes",
+       "evidence": "inferred"
+      }
+     ],
+     "conditions": [
+      {
+       "code": "any_maker",
+       "label": "メーカー不問",
+       "level": "no",
+       "evidence": null
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": "inferred"
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "other_store",
+       "label": "他店購入品対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "pickup",
+       "label": "引き取り",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "引上げ・返却込み 神奈川17,000/東京18,000/千葉・埼玉20,000/茨城22,000/栃木・群馬24,000円"
+     ],
+     "price_items": [],
+     "credentials": [
+      "メーカー認定・正規代理店"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://www.d-cart.jp/cart_repair/index.html",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "area_reason": "神奈川県全域が対応地域"
+    },
+    {
+     "slug": "whill",
+     "name": "WHILL株式会社",
+     "website": "https://whill.inc/jp/support/repair",
+     "phone": "0120-696-527",
+     "form_url": null,
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "web_form"
+     ],
+     "hours_text": "電話 平日9:00-18:00",
+     "area_text": "全国",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "no",
+       "evidence": null
+      },
+      {
+       "code": "mobility_scooter",
+       "label": "電動カート（シニアカー）",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [
+      {
+       "code": "battery",
+       "label": "バッテリー",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "electrical",
+       "label": "電装（コントローラ・配線）",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "motor",
+       "label": "モーター",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "tire",
+       "label": "タイヤ交換",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "any_maker",
+       "label": "メーカー不問",
+       "level": "no",
+       "evidence": null
+      },
+      {
+       "code": "carry_in",
+       "label": "持ち込み",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "pickup",
+       "label": "引き取り",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "weekend",
+       "label": "土日対応",
+       "level": "no",
+       "evidence": "inferred"
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "送料は配送距離に応じる"
+     ],
+     "price_items": [
+      {
+       "item": "診断見積",
+       "repair": null,
+       "product": null,
+       "price_jpy": 16500,
+       "unit": null,
+       "size": null,
+       "tax": null,
+       "includes_travel": null,
+       "note": "本体保証サービス加入者の場合"
+      }
+     ],
+     "credentials": [
+      "製品補償・代替機サービス",
+      "メーカー認定・正規代理店"
+     ],
+     "last_verified_at": "2026-11-02",
+     "sources": [
+      {
+       "url": "https://whill.inc/jp/support/repair",
+       "retrieved_at": "2026-11-02"
+      }
+     ],
+     "area_reason": "全国対応（拠点からの距離は要確認）"
+    }
+   ],
+   "municipal_offices": [],
+   "rule": "対応地域に明記（市区町村 or 都道府県全域。一部・所在地のみは除く）・車いす対応・出張対応(明記/確認済、推定は除く)・個人宅可・最終確認90日以内が3社以上で index。うち2社以上が市区町村を名指し"
   }
  ],
  "prefectures": [
@@ -7608,9 +8681,199 @@
       "横浜市"
      ],
      "whole_prefecture": false
+    },
+    {
+     "slug": "cycland-nakazawa",
+     "name": "サイクランドナカザワ（有限会社中沢サイクル商会）",
+     "website": "https://cycland-nakazawa.com/services-repair/",
+     "phone": "044-555-0732",
+     "form_url": "https://cycland-nakazawa.com/services-repair/",
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "web_form"
+     ],
+     "hours_text": "9:00-19:00（水曜・木曜定休）",
+     "area_text": "神奈川県川崎市（幸区を中心に近隣。範囲は要問い合わせ）",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [
+      {
+       "code": "brake",
+       "label": "ブレーキ",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "tire",
+       "label": "タイヤ交換",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "carry_in",
+       "label": "持ち込み",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "corporate",
+       "label": "法人（施設・病院）対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "出張の対応エリア・料金は問い合わせ（公式サイトに記載なし）"
+     ],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://cycland-nakazawa.com/services-repair/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://cycland-nakazawa.com/delivery-repair/20240904/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://cycland-nakazawa.com/category/delivery-repair/",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [
+      "川崎市"
+     ],
+     "whole_prefecture": false
+    },
+    {
+     "slug": "okano-jitensha",
+     "name": "おかの自転車",
+     "website": "https://okanojitensha.com/",
+     "phone": "080-9666-1444",
+     "form_url": "https://okanojitensha.com/",
+     "line_url": null,
+     "contact_methods": [
+      "phone",
+      "web_form",
+      "line"
+     ],
+     "hours_text": "9:00-19:00（不定休。店休日も予約可）",
+     "area_text": "神奈川県横浜市 / 神奈川県大和市 / 神奈川県綾瀬市 / 神奈川県海老名市 / 神奈川県寒川町 / 神奈川県座間市 / 神奈川県藤沢市 / 神奈川県鎌倉市 / 神奈川県茅ヶ崎市",
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [
+      {
+       "code": "puncture",
+       "label": "パンク修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "conditions": [
+      {
+       "code": "corporate",
+       "label": "法人（施設・病院）対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "individual",
+       "label": "個人宅・個人客対応",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [
+      "泉区・戸塚区 無料／瀬谷区・旭区・大和市 400円／栄区・港南区・保土ケ谷区・南区・緑区・綾瀬市 700円／青葉区・都筑区・港北区・神奈川区・西区・中区・磯子区・藤沢市・鎌倉市 1,000円／海老名市・寒川町・座間市 1,100円／鶴見区・金沢区・茅ヶ崎市 1,300円"
+     ],
+     "price_items": [
+      {
+       "item": "車いすパンク修理",
+       "repair": "puncture",
+       "product": null,
+       "price_jpy": 2200,
+       "unit": null,
+       "size": null,
+       "tax": null,
+       "includes_travel": null,
+       "note": "〜"
+      }
+     ],
+     "credentials": [],
+     "last_verified_at": "2026-11-30",
+     "sources": [
+      {
+       "url": "https://okanojitensha.com/",
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "url": "https://okanojitensha.com/2025/03/26/%E8%BB%8A%E3%81%84%E3%81%99%E3%81%AE%E3%83%91%E3%83%B3%E3%82%AF/",
+       "retrieved_at": "2026-11-30"
+      }
+     ],
+     "cities": [
+      "横浜市",
+      "大和市",
+      "綾瀬市",
+      "海老名市",
+      "寒川町",
+      "座間市",
+      "藤沢市",
+      "鎌倉市",
+      "茅ヶ崎市"
+     ],
+     "whole_prefecture": false
     }
    ],
-   "cities": [],
+   "cities": [
+    "川崎市",
+    "横浜市"
+   ],
    "to_confirm": [
     {
      "slug": "dcart",
@@ -7771,168 +9034,6 @@
      ],
      "cities": [],
      "address_text": null
-    },
-    {
-     "slug": "nakazawa-kawasaki",
-     "name": "サイクランドナカザワ（有限会社中沢サイクル商会）",
-     "website": "https://cycland-nakazawa.com/contact/",
-     "phone": "044-555-0732",
-     "form_url": "https://cycland-nakazawa.com/contact/",
-     "line_url": null,
-     "contact_methods": [
-      "phone",
-      "web_form"
-     ],
-     "hours_text": "9:00-19:00（水曜・木曜定休）",
-     "area_text": "神奈川県川崎市幸区 / 近隣",
-     "tax_basis": null,
-     "products": [],
-     "repairs": [
-      {
-       "code": "puncture",
-       "label": "パンク修理",
-       "level": "yes",
-       "evidence": null
-      },
-      {
-       "code": "tire",
-       "label": "タイヤ交換",
-       "level": "yes",
-       "evidence": null
-      }
-     ],
-     "conditions": [
-      {
-       "code": "corporate",
-       "label": "法人（施設・病院）対応",
-       "level": "yes",
-       "evidence": "inferred"
-      },
-      {
-       "code": "individual",
-       "label": "個人宅・個人客対応",
-       "level": "yes",
-       "evidence": "inferred"
-      },
-      {
-       "code": "onsite",
-       "label": "出張修理",
-       "level": "yes",
-       "evidence": "inferred"
-      }
-     ],
-     "area_travel_fee": null,
-     "travel_fee_notes": [],
-     "price_items": [],
-     "credentials": [],
-     "last_verified_at": "2026-11-30",
-     "sources": [
-      {
-       "url": "https://cycland-nakazawa.com/category/delivery-repair/",
-       "retrieved_at": "2026-11-30"
-      },
-      {
-       "url": "https://cycland-nakazawa.com/delivery-repair/20240904/",
-       "retrieved_at": "2026-11-30"
-      }
-     ],
-     "cities": [
-      "川崎市幸区"
-     ],
-     "address_text": "神奈川県川崎市幸区中幸町3丁目13番地"
-    },
-    {
-     "slug": "okano-yokohama",
-     "name": "おかの自転車",
-     "website": "http://okanojitensha.com/#link4",
-     "phone": "080-9666-1444",
-     "form_url": "http://okanojitensha.com/#link4",
-     "line_url": null,
-     "contact_methods": [
-      "phone",
-      "web_form",
-      "line"
-     ],
-     "hours_text": "9:00～19:00（不定休）",
-     "area_text": "神奈川県横浜市泉区 / 神奈川県横浜市戸塚区 / 神奈川県横浜市瀬谷区 / 神奈川県横浜市旭区 / 神奈川県大和市 / 神奈川県横浜市栄区 / 神奈川県横浜市港南区 / 神奈川県横浜市保土ケ谷区 / 神奈川県横浜市南区 / 神奈川県横浜市緑区 / 神奈川県綾瀬市 / 神奈川県横浜市青葉区 / 神奈川県横浜市都筑区 / 神奈川県横浜市港北区 / 神奈川県横浜市神奈川区 / 神奈川県横浜市西区 / 神奈川県横浜市中区 / 神奈川県横浜市磯子区 / 神奈川県藤沢市 / 神奈川県鎌倉市 / 神奈川県海老名市 / 神奈川県寒川町 / 神奈川県座間市 / 神奈川県横浜市鶴見区 / 神奈川県横浜市金沢区 / 神奈川県茅ヶ崎市",
-     "tax_basis": null,
-     "products": [],
-     "repairs": [
-      {
-       "code": "puncture",
-       "label": "パンク修理",
-       "level": "yes",
-       "evidence": null
-      }
-     ],
-     "conditions": [
-      {
-       "code": "corporate",
-       "label": "法人（施設・病院）対応",
-       "level": "yes",
-       "evidence": null
-      },
-      {
-       "code": "onsite",
-       "label": "出張修理",
-       "level": "yes",
-       "evidence": "inferred"
-      }
-     ],
-     "area_travel_fee": null,
-     "travel_fee_notes": [
-      "地域別 0〜1,300円（自転車の出張料金表）"
-     ],
-     "price_items": [
-      {
-       "item": "車いすパンク修理",
-       "repair": "puncture",
-       "product": null,
-       "price_jpy": 2200,
-       "unit": null,
-       "size": null,
-       "tax": null,
-       "includes_travel": null,
-       "note": "〜"
-      }
-     ],
-     "credentials": [],
-     "last_verified_at": "2026-11-30",
-     "sources": [
-      {
-       "url": "https://okanojitensha.com/",
-       "retrieved_at": "2026-11-30"
-      }
-     ],
-     "cities": [
-      "横浜市泉区",
-      "横浜市戸塚区",
-      "横浜市瀬谷区",
-      "横浜市旭区",
-      "大和市",
-      "横浜市栄区",
-      "横浜市港南区",
-      "横浜市保土ケ谷区",
-      "横浜市南区",
-      "横浜市緑区",
-      "綾瀬市",
-      "横浜市青葉区",
-      "横浜市都筑区",
-      "横浜市港北区",
-      "横浜市神奈川区",
-      "横浜市西区",
-      "横浜市中区",
-      "横浜市磯子区",
-      "藤沢市",
-      "鎌倉市",
-      "海老名市",
-      "寒川町",
-      "座間市",
-      "横浜市鶴見区",
-      "横浜市金沢区",
-      "茅ヶ崎市"
-     ],
-     "address_text": "神奈川県横浜市泉区白百合"
     },
     {
      "slug": "matsuya",
