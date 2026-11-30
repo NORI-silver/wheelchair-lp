@@ -18,9 +18,10 @@
     if (!a) return;
     var href = a.getAttribute("href");
     // どの事業者への送客か（提携事業者への紹介件数の照合に使う）
-    var card = a.closest(".provider");
+    // 事業者の欄・上部の一覧・症状ページの表のどれでも data-provider を持つ要素から拾う
+    var card = a.closest("[data-provider]");
     var provider = card ? (card.getAttribute("data-provider") || "") : "";
-    var partner = card && card.classList.contains("partner") ? "yes" : "no";
+    var partner = card && (card.classList.contains("partner") || card.getAttribute("data-partner") === "yes") ? "yes" : "no";
     if (href.indexOf("tel:") === 0) {
       gtag("event", "provider_call", {link_text: a.textContent.trim().slice(0,60), page_path: location.pathname, provider: provider, partner: partner});
     } else if (a.hostname && a.hostname !== location.hostname) {
