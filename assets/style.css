@@ -91,7 +91,7 @@ summary{font-weight:700;cursor:pointer}
 .quick-row .actions{flex:1 1 280px;margin:0}
 .quick-row .btn{flex:1 1 130px;padding:9px 12px;min-height:42px;font-size:.88rem}
 .provider{border:1px solid var(--line-strong);border-radius:var(--radius);padding:6px 18px 12px;margin:18px 0;background:var(--card);box-shadow:var(--shadow);scroll-margin-top:76px}
-.provider h3{margin:14px 0 2px;font-size:1.12rem}
+.provider h3,.provider h4{margin:14px 0 2px;font-size:1.12rem}
 .provider .table{border-radius:10px}
 .provider th{width:34%;white-space:nowrap}
 @media (max-width:480px){.provider th{white-space:normal;width:38%}}

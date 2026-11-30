@@ -1,0 +1,155 @@
+{
+ "rentals": [
+  {
+   "slug": "duskin-healthrent",
+   "name": "ダスキンヘルスレント",
+   "kind": "delivery",
+   "area": "全国（約190店舗。対応エリアは公式サイトの店舗検索で確認）",
+   "types": [
+    "自走式",
+    "介助式",
+    "電動",
+    "リクライニング"
+   ],
+   "min_period": "1か月分の料金（1か月未満でも1か月）",
+   "price": "自走式・介助式 3,000円/月〜（公式サイト表示）",
+   "delivery_fee": "納品・回収料金は別途（店舗に確認）",
+   "same_day": "最短当日（公式サイト表示。電動は数日かかる場合あり）",
+   "website": "https://healthrent.duskin.jp/products/other/regular_fare/",
+   "source": "https://healthrent.duskin.jp/products/other/regular_fare/",
+   "checked": "2026-11-30"
+  },
+  {
+   "slug": "yamashita-ycota",
+   "name": "ヤマシタ",
+   "company": "株式会社ヤマシタ",
+   "kind": "delivery",
+   "area": "全国（80か所以上の営業所）",
+   "types": [
+    "自走式"
+   ],
+   "min_period": "公式サイトに記載なし",
+   "price": "介護保険外の一般レンタル例：27,500円/月（JWアクティブPLUS、税表記なし）",
+   "delivery_fee": "公式サイトに記載なし",
+   "same_day": "最短当日お届け（公式サイト表示）",
+   "phone": "0120-203-001",
+   "hours": "9:00〜18:00",
+   "website": "https://www.ycota.jp/lp/wheelchair/",
+   "source": "https://www.ycota.jp/lp/wheelchair/",
+   "checked": "2026-11-30"
+  },
+  {
+   "slug": "ido-support",
+   "name": "移動サポート",
+   "company": "有限会社移動サポート",
+   "kind": "delivery",
+   "area": "全国に宅配（自宅・ホテル・空港・東京駅・病院で受け渡し）",
+   "types": [
+    "自走式",
+    "介助式",
+    "子ども用",
+    "リクライニング",
+    "簡易電動"
+   ],
+   "min_period": "1日から",
+   "price": "標準の手動車いす 1日2,000円／2日〜1週間3,500円／1か月まで7,000円（税表記なし）",
+   "delivery_fee": "本州 片道3,300円、羽田・成田 3,960円など（税込）",
+   "same_day": "東京都内は赤帽便で当日受け取りできる場合あり",
+   "phone": "0422-70-6441",
+   "hours": "年中無休 10:00〜18:00",
+   "website": "https://www.ido-support.com/wchair/7wchaira.html",
+   "source": "https://www.ido-support.com/wchair/7wchaira.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "slug": "suguu",
+   "name": "Suguu（スグー）車いす即日レンタル",
+   "company": "株式会社パーソナルライフジャパン",
+   "kind": "delivery",
+   "area": "東京・神奈川・埼玉・千葉・茨城・栃木・群馬・静岡・山梨（一部の離島・山間部を除く）",
+   "types": [
+    "自走式",
+    "介助式",
+    "電動（WHILL）"
+   ],
+   "min_period": "1日から",
+   "price": "手動 1日1,300円〜（公式サイト表示）",
+   "delivery_fee": "運搬費 5,500円〜（地域で変動）、当日便 13,500円、回収 3,850円（税込）",
+   "same_day": "365日 当日配送（当日便の料金あり）",
+   "phone": "042-313-7310",
+   "hours": "年中無休 8:00〜21:00",
+   "website": "https://suguu365.com/",
+   "source": "https://suguu365.com/",
+   "checked": "2026-11-30"
+  },
+  {
+   "slug": "rental-pronto",
+   "name": "総合レンタルプロント",
+   "company": "RIG株式会社",
+   "kind": "delivery",
+   "area": "全国（沖縄・離島を除く）",
+   "types": [
+    "自走式",
+    "介助式"
+   ],
+   "min_period": "2泊3日から",
+   "price": "自走式（松永 AR-101）2泊3日6,000円／1週間9,000円／30日12,000円（税込・往復送料無料）",
+   "delivery_fee": "往復送料無料（対象商品）",
+   "same_day": "最短翌日（公式サイト表示）",
+   "phone": "0120-775-895",
+   "website": "https://www.rentalpronto.net/%E5%85%A8%E5%95%86%E5%93%81/%E4%BB%8B%E8%AD%B7%E7%94%A8%E5%93%81-%E8%87%AA%E8%B2%BB/%E8%BB%8A%E3%81%84%E3%81%99/",
+   "source": "https://www.rentalpronto.net/%E5%85%A8%E5%95%86%E5%93%81/%E4%BB%8B%E8%AD%B7%E7%94%A8%E5%93%81-%E8%87%AA%E8%B2%BB/%E8%BB%8A%E3%81%84%E3%81%99/",
+   "checked": "2026-11-30"
+  },
+  {
+   "slug": "rentall-edogawa",
+   "name": "レントオール江戸川営業所",
+   "kind": "delivery",
+   "area": "東京23区と近隣（千葉・埼玉・神奈川の一部）",
+   "types": [
+    "自走式"
+   ],
+   "min_period": "2泊3日まで同じ料金",
+   "price": "2泊3日まで2,200円、延長1日220円（税込）",
+   "delivery_fee": "送料別途",
+   "same_day": "「即日レンタル」と表示",
+   "website": "https://www.ed-rent.co.jp/kurumaisu.html",
+   "source": "https://www.ed-rent.co.jp/kurumaisu.html",
+   "checked": "2026-11-30"
+  },
+  {
+   "slug": "wheelchair88-short",
+   "name": "電動車椅子専門店88（短期レンタル）",
+   "company": "株式会社ユーエスマネジメンツ",
+   "kind": "electric",
+   "area": "店頭（池袋）受け取りが基本。遠方は宅配",
+   "types": [
+    "電動（折りたたみ）"
+   ],
+   "min_period": "1か月分の料金（1日・1週間も可）",
+   "price": "1か月30,000円〜、延長 週7,500円（税表記なし）。保証金20,000円",
+   "delivery_fee": "宅配の場合は別途",
+   "phone": "03-6907-3339",
+   "hours": "10:00〜17:00（水・日曜休み）",
+   "website": "https://www.wheelchair88.co.jp/user_data/short-rental",
+   "source": "https://www.wheelchair88.co.jp/user_data/short-rental",
+   "checked": "2026-11-30"
+  },
+  {
+   "slug": "babycal",
+   "name": "ベビカル（駅・施設で借りる）",
+   "kind": "station",
+   "area": "東京駅・新宿・池袋、横浜、川崎、大宮、松戸、大阪（ルクアイーレ・なんば・天王寺）、京都、神戸 など",
+   "types": [
+    "介助式"
+   ],
+   "min_period": "1時間から（最長7日）",
+   "price": "最初の1時間250〜500円、以降30分ごと150円、12時間で最大2,000円（税表記なし）",
+   "delivery_fee": "借りた場所に返す",
+   "same_day": "空きがあれば当日も（予約は14日前から）",
+   "website": "https://babycal-jre.com/wheelchair_rental/",
+   "source": "https://babycal-jre.com/wheelchair_rental/",
+   "checked": "2026-11-30"
+  }
+ ]
+}
