@@ -116,3 +116,7 @@ footer.site .brand{margin-bottom:8px}
 @media (min-width:900px){.dock{display:none}footer.site{padding-bottom:40px}}
 td .actions{flex-direction:column;margin:0;min-width:120px}
 td .actions .btn{flex:none;min-height:38px;padding:7px 10px;font-size:.82rem}
+/* 要確認の業者（都道府県ページ） */
+ul.confirm{list-style:none;padding:0}
+ul.confirm li{border-top:1px solid #e5e7eb;padding:.75em 0}
+ul.confirm .actions{margin-top:.4em}

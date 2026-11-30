@@ -193,6 +193,7 @@ def pref_page(pf, all_cities):
 {f"<h2>市区町村から探す</h2><ul>{cl}</ul>" if cl else ""}
 <h2>{E(pref)}の車いす出張修理業者</h2>
 {cards}
+{confirm_block(pf.get("to_confirm") or [], pref)}
 <h2>壊れたときに最初にすること</h2>
 <p>介護保険でレンタルしている車いすはレンタル事業者へ、補装具で作った車いすは市区町村の窓口へ先に連絡します。くわしくは<a href="/guide/broken-wheelchair/">車いすが壊れたときの依頼先</a>へ。</p>
 '''
@@ -205,14 +206,73 @@ def pref_page(pf, all_cities):
     return meta, body
 
 
+def confirm_block(ps, pref):
+    """都道府県ページの「要確認」：車いすの修理はしているが、出張・対応地域を公式サイトだけでは確かめきれない業者。"""
+    if not ps:
+        return ""
+    def cov(p):
+        cs = p.get("cities") or []
+        return ("対応地域：" + E("、".join(cs[:8])) + (f" ほか{len(cs) - 8}か所" if len(cs) > 8 else "")) if cs else f"対応地域：{E(pref)}内（詳しくは要確認）"
+    rows = "".join(f'<li><strong>{E(p["name"])}</strong>（{cov(p)}）{actions(p, short=True)}</li>' for p in sorted(ps, key=lambda p: p["name"]))
+    return (f'<h2>ほかに対応の可能性がある業者（要確認）</h2>'
+            f'<p>車いすの修理をしていますが、出張できるかや対応地域が公式サイトだけでは確かめきれなかった業者です。依頼の前に必ず電話で確かめてください。</p>'
+            f'<ul class="confirm">{rows}</ul>')
+
+
+OTHER_PATH = "/repair/other-areas/"
+
+
+def other_page(data):
+    groups = data.get("other_regions") or []
+    if not groups:
+        return None
+    names = {p["slug"] for g in groups for p in g["providers"]}
+    n_pref = sum(1 for g in groups if g["prefecture"] != "全国")
+    toc = "".join(f'<li><a href="#r-{i}">{E(g["prefecture"])}</a>（{len(g["providers"])}社）</li>' for i, g in enumerate(groups))
+    secs = ""
+    for i, g in enumerate(groups):
+        cards = ""
+        for p in sorted(g["providers"], key=lambda p: (not p.get("onsite_confirmed"), p["name"])):
+            cs = p.get("cities") or []
+            area = ("対応地域：" + E("、".join(cs[:10])) + (f" ほか{len(cs) - 10}か所" if len(cs) > 10 else "")) if cs else (
+                "対応地域：全国（販売店・メーカー窓口経由）" if g["prefecture"] == "全国" else f"所在地：{E(p.get('address_text') or g['prefecture'])}（対応地域は要確認）")
+            note = "" if p.get("onsite_confirmed") else "。出張できるかは公式サイトで確かめきれていません（要確認）"
+            if not p.get("onsite_confirmed"):  # 推定の「出張○」は出さず「要確認」にする
+                p = dict(p, conditions=[dict(c, level="unknown") if c["code"] == "onsite" else c for c in p["conditions"]])
+            cards += card(dict(p, area_reason=area + note), local=False)
+        secs += f'<h2 id="r-{i}">{E(g["prefecture"])}の車いす修理</h2>{cards}'
+    body = f'''<div class="answer">
+<p><strong>東京・千葉・神奈川・埼玉以外で、車いすの修理をしている業者を{len(names)}社のせています（{n_pref}道府県）。</strong></p>
+<p>まだ調べ始めたばかりの地域です。出張できるかが確かめきれていない業者には「要確認」と書いています。お近くに業者がない場合は<a href="/guide/broken-wheelchair/">車いすが壊れたときの依頼先</a>や<a href="/guide/bicycle-shop/">自転車屋さんに頼むとき</a>もご覧ください。</p>
+</div>
+<ul class="tiles">{toc}</ul>
+<p class="note">各社の公式サイトで確認した情報です（最終確認日は各社の欄）。対応できるか、料金、来られる日時は、必ず電話などで直接確かめてください。</p>
+{TELL}
+{secs}
+<h2>壊れたときに最初にすること</h2>
+<p>介護保険でレンタルしている車いすはレンタル事業者へ、補装具で作った車いすは市区町村の窓口へ先に連絡します。くわしくは<a href="/guide/broken-wheelchair/">車いすが壊れたときの依頼先</a>へ。</p>
+'''
+    prefs = "・".join(g["prefecture"] for g in groups if g["prefecture"] != "全国")
+    meta = {"path": OTHER_PATH,
+            "title": "首都圏以外の車いす修理｜北海道・東海・関西・九州の業者",
+            "desc": f"東京・千葉・神奈川・埼玉以外（{prefs}）で車いす（車椅子）の修理をしている業者{len(names)}社。出張の可否・料金・営業時間を公式サイトで確認した日付つきでまとめました。",
+            "h1": "首都圏以外の車いす修理（出張修理の業者）",
+            "updated": max(p.get("last_verified_at") or "" for g in groups for p in g["providers"]),
+            "crumbs": [["地域から探す", "/repair/"], ["首都圏以外", OTHER_PATH]], "dock": True}
+    return meta, body
+
+
 def index_page(data):
     tiles = "".join(f'<li><a href="/repair/{pf["pref_slug"]}/">{E(pf["prefecture"])}<span>出張修理 {len(pf["providers"])}社</span></a></li>' for pf in data["prefectures"])
     city_tiles = "".join(f'<li><a href="/repair/{c["pref_slug"]}/{c["city_slug"]}/">{E(c["city"])}<span>{E(c["prefecture"])}・{len(c["providers"])}社</span></a></li>' for c in data["cities"])
+    if data.get("other_regions"):
+        n_other = len({p["slug"] for g in data["other_regions"] for p in g["providers"]})
+        tiles += f'<li><a href="{OTHER_PATH}">首都圏以外<span>{n_other}社</span></a></li>'
     pl = f'<ul class="tiles">{tiles}</ul><h3>市区町村のページ</h3><ul class="tiles">{city_tiles}</ul>'
     areas_text = "・".join(E(pf["prefecture"]) for pf in data["prefectures"])
     body = f'''<div class="answer"><p><strong>近くで車いす（車椅子）の修理先を探すなら、まずお住まいの都道府県・市区町村を選んでください。</strong></p>
 <p>自宅への出張対応地域・出張費・対応する車いすを比べ、各社の電話・公式サイトから問い合わせできます。掲載地域は{areas_text}です。</p></div>
-<p class="note">現在地からの距離順や、当日の空き状況を表示する一覧ではありません。近くに拠点があるかだけでなく、自宅が出張対応地域に入るかを確認してください。掲載地域以外の方は<a href="/guide/broken-wheelchair/">車いすが壊れたときの依頼先</a>をご覧ください。</p>
+<p class="note">現在地からの距離順や、当日の空き状況を表示する一覧ではありません。近くに拠点があるかだけでなく、自宅が出張対応地域に入るかを確認してください。首都圏以外の方は<a href="/repair/other-areas/">首都圏以外の車いす修理</a>、掲載地域に業者がない方は<a href="/guide/broken-wheelchair/">車いすが壊れたときの依頼先</a>をご覧ください。</p>
 <a class="cta" href="#areas">近くの出張修理業者を地域から探す</a>
 <h2 id="areas">お住まいの都道府県・市区町村を選ぶ</h2>{pl}
 <h2>修理を問い合わせるまでの3ステップ</h2>
@@ -239,6 +299,9 @@ def pages(root):
     out = [index_page(data)]
     out += [pref_page(p, data["cities"]) for p in data["prefectures"]]
     out += [city_page(c, data["cities"]) for c in data["cities"]]
+    op = other_page(data)
+    if op:
+        out.append(op)
     return out
 
 
