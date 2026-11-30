@@ -9,6 +9,16 @@ def jdate(d):
     y,mo,da=d.split("-")
     return f"{int(y)}年{int(mo)}月{int(da)}日"
 
+MARK='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="15" r="6"/><circle cx="10" cy="15" r="1.4" fill="#fff"/><path d="M10 9V4h3M13 9h5l1.5 6"/><circle cx="19.5" cy="19" r="1.5"/></svg>'
+BRAND=f'<a class="brand" href="/"><span class="brand-mark">{MARK}</span><span class="brand-name">車いす修理ナビ<small>車いすの出張修理を地域から探す</small></span></a>'
+DOCK='<div class="dock"><a class="cta" href="#list">この地域の業者に電話・相談する</a></div>'
+
+def HEAD(m):
+    h=f'<h1>{m["h1"]}</h1>\n<p class="updated">最終更新：{jdate(m["updated"])}</p>'
+    if m.get("lead"):
+        return f'<div class="hero">{h}\n<p class="lead">{m["lead"]}</p></div>'
+    return h
+
 def wrap(m,body):
     crumbs=[("ホーム","/")]+m["crumbs"]
     bc_html=" › ".join(f'<a href="{u}">{n}</a>' for n,u in crumbs[:-1])+(" › " if len(crumbs)>1 else "")+crumbs[-1][0]
@@ -35,11 +45,10 @@ def wrap(m,body):
 <script type="application/ld+json">{json.dumps(art_ld,ensure_ascii=False)}</script>
 </head>
 <body>
-<header class="site"><div class="wrap"><a href="/">車いす修理ナビ｜車いすの出張修理を探す</a></div></header>
+<header class="site"><div class="wrap">{BRAND}<a class="head-cta" href="/repair/">地域から探す</a></div></header>
 <main class="wrap">
 {f'<nav class="crumbs" aria-label="パンくず">{bc_html}</nav>' if len(crumbs)>1 else ""}
-<h1>{m["h1"]}</h1>
-<p class="updated">最終更新：{jdate(m["updated"])}</p>
+{HEAD(m)}
 {body}
 </main>
 <nav class="wrap sitenav" aria-label="サイト内のページ">
@@ -53,8 +62,10 @@ def wrap(m,body):
 <footer class="site"><div class="wrap">
 <p>掲載している事業者の情報は、各社の公式サイトなどで確認した時点のものです。対応可否・料金・来られる日時は、必ず事業者に直接ご確認ください。誤りの訂正は運営までお知らせください。</p>
 <p>提携している事業者からは、紹介手数料を受け取ることがあります。提携事業者には「提携事業者（紹介手数料あり）」と表示し、掲載する情報の正確さの基準はすべての事業者で同じです。</p>
-<p>車いす修理ナビ ／ <a href="/about/">運営者情報</a> ／ <a href="/partner/">修理事業者の方へ（掲載・提携）</a></p>
+{BRAND}
+<p><a href="/about/">運営者情報</a> ／ <a href="/partner/">修理事業者の方へ（掲載・提携）</a></p>
 </div></footer>
+{DOCK if m.get("dock") else ""}
 </body>
 </html>
 '''

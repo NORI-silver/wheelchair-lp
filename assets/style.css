@@ -1,37 +1,118 @@
-:root{--bg:#fff;--fg:#1f2328;--muted:#5b6370;--line:#e3e0d8;--accent:#1d6b5f;--accent-bg:#e8f3f0;--warn-bg:#fff4e0;--card:#fff}
+/* 車いす修理ナビ（白背景・ダークモード配色なし。Nori 2026-11-03） */
+:root{
+  --bg:#fff;--fg:#1c2530;--muted:#5d6774;--line:#e6e8eb;--line-strong:#d3d8dd;
+  --accent:#16695c;--accent-dark:#0f5248;--accent-bg:#eef6f4;--accent-soft:#d7ebe6;
+  --call:#c2410c;--call-dark:#9a3412;--warn-bg:#fff7ea;--warn-line:#f4dcb0;
+  --card:#fff;--radius:14px;--shadow:0 1px 2px rgba(16,24,40,.05),0 4px 14px rgba(16,24,40,.06)
+}
 *{box-sizing:border-box}
-html{font-size:18px}
-html{color-scheme:light}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.8}
-a{color:var(--accent)}
-.wrap{max-width:760px;margin:0 auto;padding:0 16px}
-header.site{border-bottom:1px solid var(--line);padding:12px 0}
-header.site a{text-decoration:none;color:var(--fg);font-weight:700}
-nav.crumbs{font-size:.8rem;color:var(--muted);margin:16px 0 0}
+html{font-size:17px;color-scheme:light;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI",sans-serif;line-height:1.85;letter-spacing:.01em;font-feature-settings:"palt" 1}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--accent-dark)}
+img,svg{max-width:100%}
+.wrap{max-width:780px;margin:0 auto;padding:0 18px}
+
+/* ヘッダー */
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;backdrop-filter:saturate(1.2)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg)}
+.brand-mark{width:34px;height:34px;flex:none;border-radius:10px;background:var(--accent);display:grid;place-items:center}
+.brand-mark svg{width:22px;height:22px}
+.brand-name{font-weight:800;font-size:1.02rem;letter-spacing:.04em;line-height:1.2}
+.brand-name small{display:block;font-weight:500;font-size:.68rem;color:var(--muted);letter-spacing:.02em}
+.head-cta{font-size:.82rem;font-weight:700;text-decoration:none;color:var(--accent);border:1.5px solid var(--accent);border-radius:999px;padding:6px 14px;white-space:nowrap}
+.head-cta:hover{background:var(--accent-bg)}
+
+/* 見出し・本文 */
+nav.crumbs{font-size:.78rem;color:var(--muted);margin:18px 0 0}
 nav.crumbs a{color:var(--muted)}
-h1{font-size:1.6rem;line-height:1.4;margin:16px 0 8px}
-h2{font-size:1.25rem;line-height:1.5;margin:40px 0 12px;padding-top:12px;border-top:2px solid var(--line)}
-h3{font-size:1.05rem;margin:24px 0 8px}
-.updated{font-size:.8rem;color:var(--muted)}
-.answer{background:var(--accent-bg);border-radius:10px;padding:16px 18px;margin:16px 0}
-.answer p{margin:.4em 0}
-.note{background:var(--warn-bg);border-radius:10px;padding:12px 16px;font-size:.9rem}
-.table{overflow-x:auto;margin:12px 0}
-table{border-collapse:collapse;width:100%;font-size:.9rem;background:var(--card)}
-th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-th{background:var(--accent-bg)}
-.cta{display:block;background:var(--accent);color:#fff;text-decoration:none;text-align:center;font-weight:700;padding:14px;border-radius:10px;margin:16px 0}
-details{border:1px solid var(--line);border-radius:8px;padding:8px 14px;margin:8px 0;background:var(--card)}
+h1{font-size:1.65rem;line-height:1.45;margin:18px 0 6px;letter-spacing:.02em;font-weight:800}
+h2{font-size:1.28rem;line-height:1.5;margin:48px 0 14px;padding-left:14px;border-left:5px solid var(--accent);font-weight:800}
+h3{font-size:1.06rem;margin:26px 0 8px;font-weight:700}
+p,li{overflow-wrap:anywhere}
+ul,ol{padding-left:1.3em}
+li{margin:.25em 0}
+.updated{font-size:.78rem;color:var(--muted)}
+.answer{background:var(--accent-bg);border:1px solid var(--accent-soft);border-radius:var(--radius);padding:18px 20px;margin:18px 0}
+.answer p{margin:.45em 0}
+.note{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:var(--radius);padding:12px 16px;font-size:.88rem}
+.table{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:.88rem;background:var(--card)}
+th,td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+tr:last-child th,tr:last-child td{border-bottom:0}
+th{background:#f6f8f9;font-weight:700;color:#34404c}
+td+td,th+td,th+th,td+th{border-left:1px solid var(--line)}
+details{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0;background:var(--card)}
 summary{font-weight:700;cursor:pointer}
-footer.site{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;font-size:.8rem;color:var(--muted)}
-.sources{font-size:.85rem}
-.provider{border:1px solid var(--line);border-radius:10px;padding:4px 16px 8px;margin:16px 0;background:var(--card)}
-.provider h3{margin:14px 0 2px}
+.sources{font-size:.84rem}
+
+/* ボタン */
+.cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:800;text-decoration:none;border-radius:12px;line-height:1.3;transition:background .15s,transform .05s}
+.cta{display:flex;background:var(--accent);color:#fff;padding:15px 18px;margin:18px 0;box-shadow:0 2px 0 var(--accent-dark)}
+.cta:hover,.cta:focus{background:var(--accent-dark);color:#fff}
+.btn{padding:11px 16px;font-size:.95rem;min-height:46px}
+.btn:active,.cta:active{transform:translateY(1px)}
+.btn-call{background:var(--call);color:#fff;box-shadow:0 2px 0 var(--call-dark)}
+.btn-call:hover,.btn-call:focus{background:var(--call-dark);color:#fff}
+.btn-site{background:#fff;color:var(--accent);border:1.5px solid var(--accent)}
+.btn-site:hover{background:var(--accent-bg);color:var(--accent-dark)}
+.btn svg{width:18px;height:18px;flex:none}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
+.actions .btn{flex:1 1 180px}
+.btn small{font-weight:600;opacity:.9}
+
+/* トップ */
+.hero{margin:8px -18px 0;padding:28px 18px 8px;background:linear-gradient(180deg,var(--accent-bg),#fff 85%)}
+.hero h1{font-size:1.85rem;margin-top:0}
+.hero .lead{font-size:1.02rem;margin:8px 0 18px}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;list-style:none;padding:0;margin:14px 0}
+.tiles li{margin:0}
+.tiles a{display:flex;flex-direction:column;justify-content:center;height:100%;min-height:74px;padding:12px 16px;border:1px solid var(--line-strong);border-radius:12px;background:#fff;text-decoration:none;color:var(--fg);font-weight:800;box-shadow:var(--shadow)}
+.tiles a:hover{border-color:var(--accent);background:var(--accent-bg)}
+.tiles a span{font-weight:500;font-size:.8rem;color:var(--muted);line-height:1.5;margin-top:2px}
+.tiles.wide{grid-template-columns:1fr}
+@media (min-width:640px){.tiles{grid-template-columns:repeat(4,1fr)}.tiles.two{grid-template-columns:repeat(2,1fr)}.tiles.wide{grid-template-columns:repeat(2,1fr)}}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding:2px 0 10px 46px;margin:0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.9rem}
+.trust{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.82rem;color:var(--muted);padding:0;list-style:none;margin:10px 0 0}
+.trust li::before{content:"✓ ";color:var(--accent);font-weight:800}
+
+/* 事業者 */
+.quick{border:1px solid var(--line-strong);border-radius:var(--radius);padding:6px 16px 10px;margin:18px 0;box-shadow:var(--shadow)}
+.quick h2{border:0;padding:0;margin:12px 0 4px;font-size:1.08rem}
+.quick > p{font-size:.85rem;color:var(--muted);margin:0 0 6px}
+.quick-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:12px 0;border-top:1px solid var(--line)}
+.quick-row:first-of-type{border-top:0}
+.quick-name{flex:1 1 220px;font-weight:800;line-height:1.5}
+.quick-name a{color:var(--fg);text-decoration:none}
+.quick-name span{display:block;font-weight:500;font-size:.78rem;color:var(--muted)}
+.quick-row .actions{flex:1 1 280px;margin:0}
+.quick-row .btn{flex:1 1 130px;padding:9px 12px;min-height:42px;font-size:.88rem}
+.provider{border:1px solid var(--line-strong);border-radius:var(--radius);padding:6px 18px 12px;margin:18px 0;background:var(--card);box-shadow:var(--shadow);scroll-margin-top:76px}
+.provider h3{margin:14px 0 2px;font-size:1.12rem}
+.provider .table{border-radius:10px}
 .provider th{width:34%;white-space:nowrap}
-@media (max-width:480px){.provider th{white-space:normal}}
+@media (max-width:480px){.provider th{white-space:normal;width:38%}}
 .provider.partner{border:2px solid var(--accent)}
-.badge{display:inline-block;background:var(--accent);color:#fff;font-size:.75rem;font-weight:700;border-radius:4px;padding:1px 8px;margin:4px 0}
-.mention{font-size:.85rem;background:var(--accent-bg);border-radius:6px;padding:4px 10px}
+.badge{display:inline-block;background:var(--accent);color:#fff;font-size:.72rem;font-weight:700;border-radius:999px;padding:2px 10px;margin:4px 0}
+.mention{font-size:.84rem;background:var(--accent-bg);border-radius:8px;padding:6px 12px}
+.tell{background:#f6f8f9;border-radius:var(--radius);padding:14px 18px;margin:18px 0;font-size:.92rem}
+.tell strong{display:block;margin-bottom:2px}
+.tell ul{margin:4px 0}
 .plan th{width:30%}
-.sitenav{margin-top:40px;font-size:.9rem}
-.sitenav ul{padding-left:1.2em}
+
+/* サイト内ナビ・フッター */
+.sitenav{margin-top:56px;font-size:.92rem;background:#f8f9fa;border-radius:var(--radius);padding:4px 22px 14px}
+.sitenav h2{border:0;padding:0;margin:18px 0 8px;font-size:1.05rem}
+.sitenav ul{padding-left:1.1em}
+footer.site{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 96px;font-size:.78rem;color:var(--muted);line-height:1.8}
+footer.site .brand{margin-bottom:8px}
+
+/* スマホ下の固定ボタン（地域ページ） */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(255,255,255,.97);border-top:1px solid var(--line-strong);padding:10px 14px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(16,24,40,.08)}
+.dock .cta{margin:0 auto;max-width:744px;padding:13px 16px}
+@media (min-width:900px){.dock{display:none}footer.site{padding-bottom:40px}}
+td .actions{flex-direction:column;margin:0;min-width:120px}
+td .actions .btn{flex:none;min-height:38px;padding:7px 10px;font-size:.82rem}
