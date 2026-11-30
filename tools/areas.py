@@ -154,7 +154,7 @@ def city_page(c, all_cities):
 {f"<ul>{offices}</ul>" if offices else ""}
 
 <h2>料金の目安</h2>
-<p>パンク修理は出張費込みで片側6,000円前後、タイヤとチューブの交換は1台1.5〜2万円台が目安です。業者ごとの比較は<a href="/repair/puncture/">パンク修理・タイヤ交換の料金相場</a>にまとめています。</p>
+<p>パンク修理は出張費込みで片側6,000円前後、タイヤとチューブの交換は1台1.5〜2万円台が目安です。くわしくは<a href="/repair/puncture/">パンク修理</a>・<a href="/repair/tire/">タイヤ交換</a>のページにまとめています。</p>
 
 <h2>近くの地域から探す</h2>
 <ul>{nb}<li><a href="/repair/{c["pref_slug"]}/">{E(pref)}の車いす出張修理</a></li></ul>
@@ -286,7 +286,7 @@ def index_page(data):
 </ol>
 <p>出張対応地域や料金の条件は各社で異なります。たとえば<a href="https://bfserv.co.jp/area_prices/wheelchair/">バイシクルフィールドサービスの公式料金表</a>と<a href="https://www.ccar.tv/unit_price/index.html">オーデンの公式料金表</a>で、それぞれの条件を確認できます（2026年11月3日確認）。</p>
 <p>依頼先に迷う場合は<a href="/guide/broken-wheelchair/">入手方法別の最初の連絡先</a>、費用を確認したい場合は<a href="/guide/repair-cost/">車いすの修理費用</a>をご覧ください。</p>
-<h2>症状から探す</h2><ul class="tiles two"><li><a href="/repair/puncture/">パンク修理・タイヤ交換</a></li><li><a href="/repair/caster/">キャスター（前輪）交換</a></li><li><a href="/guide/maintenance/">点検・メンテナンス</a></li><li><a href="/repair/electric/">電動車いすの修理</a></li><li><a href="/repair/brake/">ブレーキが効かない</a></li><li><a href="/guide/broken-wheelchair/">どこに頼めばいいか分からない</a></li></ul>
+<h2>症状から探す</h2><ul class="tiles two"><li><a href="/repair/puncture/">パンク修理</a></li><li><a href="/repair/tire/">タイヤ交換・ノーパンクタイヤ</a></li><li><a href="/repair/caster/">キャスター（前輪）交換</a></li><li><a href="/guide/maintenance/">点検・メンテナンス</a></li><li><a href="/repair/electric/">電動車いすの修理</a></li><li><a href="/repair/brake/">ブレーキが効かない</a></li><li><a href="/guide/broken-wheelchair/">どこに頼めばいいか分からない</a></li></ul>
 '''
     meta = {"path": "/repair/", "title": "近くの車いす修理・出張修理を探す｜東京・千葉・神奈川・埼玉・大阪",
             "desc": "近くの車いす（車椅子）修理先を探す方へ。東京・千葉・神奈川・埼玉・大阪の出張修理業者を地域から選び、対応する車いす・修理内容・出張費・個人宅対応を確認。各社の電話・公式サイトから問い合わせできます。",
