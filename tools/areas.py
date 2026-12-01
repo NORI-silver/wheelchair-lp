@@ -134,7 +134,7 @@ def card(p, local=True):
     chips = f'<ul class="chips">{"".join(f"<li>{E(x)}</li>" for x in feats)}</ul>' if feats else ""
     cls = "provider partner" if p.get("partner") else "provider"
     slug = E(p.get("slug") or "")
-    return (f'<section class="{cls}" id="p-{slug}" data-provider="{slug}"><h3>{E(p["name"])}</h3>{partner_block(p)}{chips}{actions(p)}<div class="table"><table>{body}</table></div>'
+    return (f'<section class="{cls}" id="p-{slug}" data-provider="{slug}" data-tags="{tags(p)}"><h3>{E(p["name"])}</h3>{partner_block(p)}{chips}{actions(p)}<div class="table"><table>{body}</table></div>'
             f'<p class="updated">最終確認：{E(p.get("last_verified_at") or "—")}（<a href="{E(src or "")}" rel="nofollow noopener" target="_blank">出典</a>）</p></section>')
 
 
@@ -161,6 +161,7 @@ def city_page(c, all_cities):
 <p class="note">各社の公式サイトで確認した情報です（最終確認日は各社の欄）。対応できるか、料金、来られる日時は、必ず電話などで直接確かめてください。</p>
 {TELL}
 <h2 id="list">{E(city)}に来てくれる車いす出張修理業者（{len(ps)}社）</h2>
+{filter_bar()}
 {"".join(card(p) for p in partner_first(ps))}
 
 <h2>ほかに対応の可能性がある業者（要確認）</h2>
@@ -209,6 +210,7 @@ def pref_page(pf, all_cities):
 {TELL}
 {f"<h2>市区町村から探す</h2><ul>{cl}</ul>" if cl else ""}
 <h2 id="list">{E(pref)}の車いす出張修理業者（{len(ps)}社）</h2>
+{filter_bar()}
 {cards}
 {confirm_block(pf.get("to_confirm") or [], pref)}
 <h2>壊れたときに最初にすること</h2>
@@ -293,7 +295,7 @@ def index_page(data):
     body = f'''<div class="answer"><p><strong>近くで車いす（車椅子）の修理先を探すなら、まずお住まいの都道府県・市区町村を選んでください。</strong></p>
 <p>自宅への出張対応地域・出張費・対応する車いすを比べ、各社の電話・公式サイトから問い合わせできます。掲載地域は{areas_text}です。</p></div>
 <p class="note">現在地からの距離順や、当日の空き状況を表示する一覧ではありません。近くに拠点があるかだけでなく、自宅が出張対応地域に入るかを確認してください。その他の地域の方は<a href="/repair/other-areas/">その他の地域の車いす修理</a>、掲載地域に業者がない方は<a href="/guide/broken-wheelchair/">車いすが壊れたときの依頼先</a>をご覧ください。</p>
-<a class="cta" href="#areas">近くの出張修理業者を地域から探す</a>
+<!--search-->
 <h2 id="areas">お住まいの都道府県・市区町村を選ぶ</h2>{pl}
 <h2>修理を問い合わせるまでの3ステップ</h2>
 <ol class="steps">
@@ -347,3 +349,40 @@ def providers_for(root, repairs, products=None):
     cards = "".join(card(dict(p, area_reason="・".join(p["prefs"])), local=False) for p in sorted(hit, key=lambda p: p["name"]))
     return (cards +
             '<p class="note">各社の公式サイトに作業の記載がある業者だけを載せています（掲載順は名前順）。ご自宅が対応地域に入るか、機種に対応できるか、料金と来られる日時は、必ず直接確かめてください。</p>')
+
+
+NEEDS = [("all", "修理全般（どこに頼めばいい？）"), ("tire", "タイヤ交換・ノーパンク"), ("puncture", "パンク修理"),
+         ("brake", "ブレーキが効かない"), ("caster", "前輪（キャスター）"), ("electric", "電動車いす・シニアカー"),
+         ("cost", "修理費用を知りたい"), ("rental", "車いすを借りたい（レンタル）")]
+
+
+def search_box(root):
+    """ペットのサイトと同じ「上で選んでさがす」箱。本文中の <!--search--> を build.py が置き換える。
+    動きは /assets/search.js（都道府県を選ぶと地域ページへ、困りごとで各社カードを絞り込む）。"""
+    path = pathlib.Path(root) / "data" / "areas.json"
+    prefs = json.loads(path.read_text())["prefectures"] if path.exists() else []
+    need = "".join(f'<option value="{k}">{E(v)}</option>' for k, v in NEEDS)
+    pref = "".join(f'<option value="{E(p["pref_slug"])}">{E(p["prefecture"])}</option>' for p in prefs)
+    return (f'<form class="w-search" id="wSearch" action="/repair/" onsubmit="return false" aria-label="困りごとと地域でさがす">'
+            f'<label for="wNeed">困っていること</label><select id="wNeed">{need}</select>'
+            f'<label for="wPref">お住まいの地域</label><select id="wPref"><option value="">全国・わからない</option>{pref}'
+            f'<option value="other-areas">そのほかの地域</option></select>'
+            f'<button type="button" class="btn btn-go" id="wGo">さがす</button></form>')
+
+
+def tags(p):
+    """カードの絞り込み用の印（公式サイトに明記されているものだけ）。"""
+    t = [c["code"] for c in p["repairs"] if c["level"] == "yes"]
+    if cap(p, "products", "electric_wheelchair") == "yes" or cap(p, "products", "mobility_scooter") == "yes":
+        t.append("electric")
+    t += [code for code in ("same_day", "weekend") if cap(p, "conditions", code) == "yes"]
+    return " ".join(t)
+
+
+FILTERS = [("all", "すべて"), ("tire", "タイヤ・パンク"), ("brake", "ブレーキ"), ("caster", "キャスター"),
+           ("electric", "電動車いす"), ("weekend", "土日対応"), ("same_day", "当日対応")]
+
+
+def filter_bar():
+    chips = "".join(f'<button type="button" data-f="{k}"{" aria-pressed=\"true\"" if k == "all" else ""}>{v}</button>' for k, v in FILTERS)
+    return f'<div class="w-filter" role="group" aria-label="条件で絞り込む"><span>条件で絞り込む</span>{chips}</div><p class="w-empty" hidden>この条件を公式サイトに書いている業者は見つかりませんでした。「すべて」に戻して、各社に直接たずねてください。</p>'
