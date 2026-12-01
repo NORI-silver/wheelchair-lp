@@ -134,3 +134,48 @@ ul.confirm .actions{margin-top:.4em}
 .table th,.table td{min-width:6.5em}
 .btn-mail{background:var(--accent);color:#fff;box-shadow:0 2px 0 var(--accent-dark)}
 .btn-mail:hover,.btn-mail:focus{background:var(--accent-dark);color:#fff}
+
+/* トップの写真。地域検索は写真より先に操作できるように置く。 */
+.home-hero{display:grid;gap:16px;margin-top:20px;padding:0;border-radius:20px;background:var(--accent-bg)}
+.home-hero-copy{padding:22px 18px 0;min-width:0}
+.home-kicker{font-size:.8rem;font-weight:800;color:var(--accent-dark);margin:0 0 8px}
+.home-hero h1{font-size:clamp(1.26rem,5.8vw,1.53rem);line-height:1.4;margin:0}
+.home-hero h1 span{display:block}
+.home-hero .updated{margin:8px 0 0}
+.home-hero .lead{font-size:.96rem;margin:10px 0 0}
+.home-hero .cta{font-size:.94rem;margin:16px 0 0;min-height:50px;text-align:center}
+.home-hero-media{margin:0;overflow:hidden;border-radius:0 0 20px 20px;position:relative;background:#dadfd8}
+.home-hero-media img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:center}
+.home-hero-media figcaption{position:absolute;right:12px;bottom:10px;background:#fff;color:var(--muted);border-radius:6px;padding:2px 8px;font-size:.68rem}
+.home-guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.home-guide-card{display:flex;flex-direction:column;border:1px solid var(--line-strong);border-radius:var(--radius);overflow:hidden;color:var(--fg);background:var(--card);text-decoration:none;box-shadow:var(--shadow)}
+.home-guide-card:hover{border-color:var(--accent);color:var(--accent-dark)}
+.home-guide-card:focus-visible,.home-hero .cta:focus-visible{outline:3px solid var(--accent-dark);outline-offset:3px}
+.home-guide-card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--accent-bg)}
+.home-guide-body{display:grid;gap:4px;padding:10px 12px 12px;line-height:1.45}
+.home-guide-body strong{font-size:.95rem}
+.home-guide-body span{font-size:.79rem;color:var(--muted)}
+.home-photo-note{font-size:.72rem;color:var(--muted);margin:8px 0 0}
+@media(min-width:700px){
+  .home-hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;gap:0}
+  .home-hero-copy{padding:26px}
+  .home-hero h1{font-size:clamp(1.45rem,3.5vw,1.62rem)}
+  .home-hero-media{border-radius:0 20px 20px 0;min-height:320px}
+  .home-hero-media img{height:100%;aspect-ratio:auto}
+  .home-guide-card img{aspect-ratio:2/1}
+  .home-guide-body{padding:14px 16px 16px}
+}
+
+/* 地域・症状・ガイドの共通写真。縦方向に大きなバナーを挟まない。 */
+.page-heading{display:grid;grid-template-columns:minmax(0,1fr) clamp(80px,26vw,116px);align-items:start;gap:12px;margin:16px 0 10px}
+.page-heading-copy{min-width:0}
+.page-heading h1{margin:0;font-size:clamp(1.26rem,4.5vw,1.65rem)}
+.page-heading .updated{margin:6px 0 0}
+.page-heading .lead{margin:8px 0 0}
+.page-heading-photo{position:relative;margin:0;border-radius:12px;overflow:hidden;background:var(--accent-bg)}
+.page-heading-photo img{display:block;width:100%;aspect-ratio:4/3;height:auto;object-fit:cover}
+.page-heading-photo figcaption{position:absolute;right:4px;bottom:4px;padding:1px 5px;color:var(--fg);background:#fff;font-size:.59rem;line-height:1.45;border-radius:4px}
+@media(min-width:640px){
+  .page-heading{grid-template-columns:minmax(0,1fr) 204px;gap:22px}
+  .page-heading-photo img{aspect-ratio:2/1}
+}
