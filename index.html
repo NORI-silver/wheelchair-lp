@@ -15,29 +15,32 @@
 <meta property="og:site_name" content="車いす修理ナビ">
 <meta property="og:image" content="https://wheelchair.shiokonbu.com/assets/photos/home-hero.webp">
 <style>.home-hero-media img{display:block;width:100%;max-height:138px;object-fit:cover;height:auto}.home-guide-card img{max-width:100%;height:auto}.page-heading-photo{max-width:204px}@media(min-width:700px){.home-hero-media img{max-height:230px}}</style>
-<link rel="stylesheet" href="/assets/style.css?v=20261201-compact">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&display=swap">
+<link rel="stylesheet" href="/assets/style.css?v=20261201-round">
 <script src="/assets/ga.js" defer></script>
+<script src="/assets/search.js?v=20261201" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://wheelchair.shiokonbu.com/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "車いすが壊れたときに、直せるところを探す", "dateModified": "2026-11-30", "datePublished": "2026-11-30", "publisher": {"@type": "Organization", "name": "車いす修理ナビ"}, "mainEntityOfPage": "https://wheelchair.shiokonbu.com/", "image": "https://wheelchair.shiokonbu.com/assets/photos/home-hero.webp"}</script>
 </head>
 <body>
-<header class="site"><div class="wrap"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="15" r="6"/><circle cx="10" cy="15" r="1.4" fill="#fff"/><path d="M10 9V4h3M13 9h5l1.5 6"/><circle cx="19.5" cy="19" r="1.5"/></svg></span><span class="brand-name">車いす修理ナビ<small>車いすの出張修理を地域から探す</small></span></a><a class="head-cta" href="/repair/">地域から探す</a></div>
+<header class="site"><div class="wrap"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="15" r="6"/><circle cx="10" cy="15" r="1.4" fill="#fff"/><path d="M10 9V4h3M13 9h5l1.5 6"/><circle cx="19.5" cy="19" r="1.5"/></svg></span><span class="brand-name">車いす修理ナビ<small>車いすの出張修理を地域から探す</small></span></a><a class="head-cta" href="/repair/">地域からさがす</a></div>
 <nav class="topnav" aria-label="主なページ"><div class="wrap"><a href="/repair/">地域から探す</a><a href="/repair/tire/">タイヤ交換</a><a href="/repair/puncture/">パンク</a><a href="/repair/brake/">ブレーキ</a><a href="/guide/repair-cost/">修理費用</a><a href="/guide/rental/">レンタル</a></div></nav></header>
 <main class="wrap">
 
 <section class="home-hero" aria-labelledby="home-title">
   <div class="home-hero-copy">
-    <p class="home-kicker">車いす修理ナビ</p>
-    <h1 id="home-title">車いすの<br>修理先を探す</h1>
-    <p class="lead">自宅まで来てくれる修理業者を、地域や症状から。</p>
+    <p class="eyebrow">WHEELCHAIR REPAIR</p>
+    <h1 id="home-title" class="catch">車いすが壊れたら<br><em>来てくれる</em><br>修理業者を</h1>
   </div>
   <figure class="home-hero-media">
     <img src="/assets/photos/home-hero-small.webp" srcset="/assets/photos/home-hero-small.webp 480w, /assets/photos/home-hero.webp 960w" sizes="(min-width: 700px) 310px, 128px" alt="" fetchpriority="high">
     <figcaption>イメージ写真</figcaption>
   </figure>
-  <a class="cta" href="/repair/">近くの出張修理業者を探す <span aria-hidden="true">→</span></a>
+  <p class="lead">困っていることと地域を選ぶだけ。自宅まで来てくれる出張修理業者に、そのまま電話・メールで相談できます。</p>
+  <div class="home-hero-search"><form class="w-search" id="wSearch" action="/repair/" onsubmit="return false" aria-label="困りごとと地域でさがす"><label for="wNeed">困っていること</label><select id="wNeed"><option value="all">修理全般（どこに頼めばいい？）</option><option value="tire">タイヤ交換・ノーパンク</option><option value="puncture">パンク修理</option><option value="brake">ブレーキが効かない</option><option value="caster">前輪（キャスター）</option><option value="electric">電動車いす・シニアカー</option><option value="cost">修理費用を知りたい</option><option value="rental">車いすを借りたい（レンタル）</option></select><label for="wPref">お住まいの地域</label><select id="wPref"><option value="">全国・わからない</option><option value="tokyo">東京都</option><option value="chiba">千葉県</option><option value="kanagawa">神奈川県</option><option value="saitama">埼玉県</option><option value="osaka">大阪府</option><option value="hokkaido">北海道</option><option value="other-areas">そのほかの地域</option></select><button type="button" class="btn btn-go" id="wGo">さがす</button></form></div>
+  <ul class="pills"><li>公式サイトで確認した情報</li><li>出張費・対応機種を比較</li><li>無料・登録不要</li></ul>
 </section>
-<ul class="trust"><li>各社の公式サイトで確認した情報</li><li>出張費・対応する車いすを比較</li><li>利用は無料・登録不要</li></ul>
 
 <h2 class="home-area-title">地域から探す</h2>
 <ul class="tiles">

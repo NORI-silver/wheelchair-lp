@@ -32,18 +32,19 @@ def page_photo(path):
 
 def HEAD(m):
     h=f'<h1>{m["h1"]}</h1>\n<p class="updated">最終更新：{jdate(m["updated"])}</p>'
-    if m["path"] == "/":
+    if m["path"] == "/":  # トップ：ペットのサイトと同じ「見出し＋上で選んでさがす」。写真は小さく横に（縦に伸ばさない）
         return f'''<section class="home-hero" aria-labelledby="home-title">
   <div class="home-hero-copy">
-    <p class="home-kicker">車いす修理ナビ</p>
-    <h1 id="home-title">車いすの<br>修理先を探す</h1>
-    <p class="lead">自宅まで来てくれる修理業者を、地域や症状から。</p>
+    <p class="eyebrow">WHEELCHAIR REPAIR</p>
+    <h1 id="home-title" class="catch">車いすが壊れたら<br><em>来てくれる</em><br>修理業者を</h1>
   </div>
   <figure class="home-hero-media">
     <img src="/assets/photos/home-hero-small.webp" srcset="/assets/photos/home-hero-small.webp 480w, /assets/photos/home-hero.webp 960w" sizes="(min-width: 700px) 310px, 128px" alt="" fetchpriority="high">
     <figcaption>イメージ写真</figcaption>
   </figure>
-  <a class="cta" href="/repair/">近くの出張修理業者を探す <span aria-hidden="true">→</span></a>
+  <p class="lead">困っていることと地域を選ぶだけ。自宅まで来てくれる出張修理業者に、そのまま電話・メールで相談できます。</p>
+  <div class="home-hero-search"><!--search--></div>
+  <ul class="pills"><li>公式サイトで確認した情報</li><li>出張費・対応機種を比較</li><li>無料・登録不要</li></ul>
 </section>'''
     lead = f'<p class="lead">{m["lead"]}</p>' if m.get("lead") else ""
     name = page_photo(m["path"])
@@ -81,13 +82,16 @@ def wrap(m,body):
 <meta property="og:site_name" content="車いす修理ナビ">
 <meta property="og:image" content="{page_image}">
 <style>.home-hero-media img{{display:block;width:100%;max-height:138px;object-fit:cover;height:auto}}.home-guide-card img{{max-width:100%;height:auto}}.page-heading-photo{{max-width:204px}}@media(min-width:700px){{.home-hero-media img{{max-height:230px}}}}</style>
-<link rel="stylesheet" href="/assets/style.css?v=20261201-compact">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&display=swap">
+<link rel="stylesheet" href="/assets/style.css?v=20261201-round">
 <script src="/assets/ga.js" defer></script>
+<script src="/assets/search.js?v=20261201" defer></script>
 <script type="application/ld+json">{json.dumps(bc_ld,ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(art_ld,ensure_ascii=False)}</script>
 </head>
 <body>
-<header class="site"><div class="wrap">{BRAND}<a class="head-cta" href="/repair/">地域から探す</a></div>
+<header class="site"><div class="wrap">{BRAND}<a class="head-cta" href="/repair/">地域からさがす</a></div>
 <nav class="topnav" aria-label="主なページ"><div class="wrap"><a href="/repair/">地域から探す</a><a href="/repair/tire/">タイヤ交換</a><a href="/repair/puncture/">パンク</a><a href="/repair/brake/">ブレーキ</a><a href="/guide/repair-cost/">修理費用</a><a href="/guide/rental/">レンタル</a></div></nav></header>
 <main class="wrap">
 {f'<nav class="crumbs" aria-label="パンくず">{bc_html}</nav>' if len(crumbs)>1 else ""}
@@ -119,6 +123,8 @@ RENT=re.compile(r"<!--rentals:([a-z_,]+)-->")
 def build():
     root=pathlib.Path(__file__).resolve().parent.parent
     urls=[]
+    global SB
+    SB=areas.search_box(root)
     for src in sorted((root/"content").rglob("*.html")):
         head,body=src.read_text().split("\n---\n",1)
         m=json.loads(head)
@@ -126,14 +132,14 @@ def build():
         body=RENT.sub(lambda x: rentals.rentals_for(root,x.group(1).split(",")),body)
         out=root/m["path"].strip("/")/"index.html" if m["path"]!="/" else root/"index.html"
         out.parent.mkdir(parents=True,exist_ok=True)
-        out.write_text(wrap(m,body))
+        out.write_text(wrap(m,body).replace("<!--search-->",SB))
         if not m.get("noindex"):
             urls.append((m["path"],m["updated"]))
         print("built",out.relative_to(root))
     for m,body in areas.pages(root):
         out=root/m["path"].strip("/")/"index.html"
         out.parent.mkdir(parents=True,exist_ok=True)
-        out.write_text(wrap(m,body))
+        out.write_text(wrap(m,body).replace("<!--search-->",SB))
         urls.append((m["path"],m["updated"]))
         print("built",out.relative_to(root))
     sm=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
