@@ -42,8 +42,8 @@ def HEAD(m):
       <h1 id="home-title" class="catch">車いすが壊れたら<br><em>出張修理</em>を探す</h1>
     </div>
   </div>
-  <p class="lead">症状と地域を選んで、近くの修理業者に電話・メールで相談。</p>
-  <div class="home-hero-search"><!--search--></div>
+  <p class="lead">地域・車いすの種類・困っていること・急ぎ具合を選ぶと、来てくれそうな修理業者を合う順に表示します。</p>
+  <div class="home-hero-search"><!--finder--></div>
   <ul class="pills"><li>公式サイトで確認した情報</li><li>出張費・対応機種を比較</li><li>無料・登録不要</li></ul>
 </section>'''
     lead = f'<p class="lead">{m["lead"]}</p>' if m.get("lead") else ""
@@ -83,9 +83,10 @@ def wrap(m,body):
 <style>.home-hero-media img{{display:block;width:100%;height:auto;max-height:220px;object-fit:cover}}.home-guide-card img,.page-heading-photo img{{max-width:100%;height:auto}}.page-heading-photo{{max-width:270px}}@media(min-width:700px){{.home-hero-media img{{max-height:320px}}}}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&display=swap">
-<link rel="stylesheet" href="/assets/style.css?v=20261201-feature">
+<link rel="stylesheet" href="/assets/style.css?v=20261201-finder">
 <script src="/assets/ga.js" defer></script>
 <script src="/assets/search.js?v=20261201" defer></script>
+{'<script src="/assets/finder.js?v=20261201" defer></script>' if m["path"] == "/" else ""}
 <script type="application/ld+json">{json.dumps(bc_ld,ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(art_ld,ensure_ascii=False)}</script>
 </head>
@@ -116,14 +117,16 @@ def wrap(m,body):
 </body>
 </html>
 '''
-import re,areas,rentals
+import re,areas,rentals,finder
 PROV=re.compile(r"<!--providers:([a-z_,]+)-->")
 RENT=re.compile(r"<!--rentals:([a-z_,]+)-->")
 def build():
     root=pathlib.Path(__file__).resolve().parent.parent
     urls=[]
     global SB
+    finder.build(root)
     SB=areas.search_box(root)
+    FB=finder.form(root)
     for src in sorted((root/"content").rglob("*.html")):
         head,body=src.read_text().split("\n---\n",1)
         m=json.loads(head)
@@ -131,7 +134,7 @@ def build():
         body=RENT.sub(lambda x: rentals.rentals_for(root,x.group(1).split(",")),body)
         out=root/m["path"].strip("/")/"index.html" if m["path"]!="/" else root/"index.html"
         out.parent.mkdir(parents=True,exist_ok=True)
-        out.write_text(wrap(m,body).replace("<!--search-->",SB))
+        out.write_text(wrap(m,body).replace("<!--search-->",SB).replace("<!--finder-->",FB))
         if not m.get("noindex"):
             urls.append((m["path"],m["updated"]))
         print("built",out.relative_to(root))
