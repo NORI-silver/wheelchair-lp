@@ -249,3 +249,6 @@ footer.site .brand{margin:10px 0 8px}
 .f-ask li::before{content:"要確認："}
 .f-maybe{margin-top:28px}
 @media (min-width:640px){.finder{padding:10px 26px 24px}.f-row{grid-template-columns:1fr 1fr}}
+.f-step legend small{font-family:system-ui,sans-serif;font-size:.76rem;font-weight:600;color:var(--muted)}
+.f-pill input[type=checkbox]+span::before{content:"";width:14px;height:14px;border-radius:4px;border:1.5px solid var(--line-strong);margin-right:7px;flex:none}
+.f-pill input[type=checkbox]:checked+span::before{content:"✓";border-color:#fff;color:#fff;font-size:.7rem;line-height:12px;text-align:center}

@@ -18,6 +18,7 @@
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function val(name) { var x = form.querySelector('input[name="' + name + '"]:checked'); return x ? x.value : ""; }
+  function vals(name) { return [].map.call(form.querySelectorAll('input[name="' + name + '"]:checked'), function (x) { return x.value; }); }
   function setVal(name, v) { var x = form.querySelector('input[name="' + name + '"][value="' + v + '"]'); if (x) x.checked = true; }
 
   function fillCities(keep) {
@@ -28,6 +29,12 @@
     city.hidden = false;
     if (keep) city.value = keep;
   }
+  form.addEventListener("change", function (e) {
+    var t = e.target; if (t.name !== "need" || !t.checked) return;
+    form.querySelectorAll('input[name="need"]').forEach(function (x) {
+      if (x !== t && (t.value === "check" || x.value === "check")) x.checked = false;
+    });
+  });
   pref.addEventListener("change", function () { load().then(function () { fillCities(); }); });
 
   var NEED = { puncture: ["puncture", "tire"], tire: ["tire", "puncture"], brake: ["brake"], caster: ["caster"],
@@ -63,13 +70,20 @@
       if (p.manual_wheelchair === "yes") score += 6;
     }
 
-    var codes = NEED[q.need];
-    if (codes) {
-      var lv = codes.map(function (k) { return r[k]; });
-      if (lv.indexOf("yes") >= 0) { score += 22; ok.push(NEED_LABEL[q.need] + "の記載あり"); }
-      else if (lv.length && lv.every(function (v) { return v === "no"; })) return null;
-      else { ask.push(NEED_LABEL[q.need] + "ができるか（公式サイトに記載なし）"); }
-    }
+    // 困っていること（複数選べる）：明記している数が多いほど上に
+    var sel = q.needs.filter(function (k) { return NEED[k]; }), hit = [], miss = [], refuse = [];
+    sel.forEach(function (k) {
+      var lv = NEED[k].map(function (code) { return r[code]; });
+      if (lv.indexOf("yes") >= 0) hit.push(k);
+      else if (lv.every(function (v) { return v === "no"; })) refuse.push(k);
+      else miss.push(k);
+    });
+    if (sel.length && refuse.length === sel.length) return null;
+    score += hit.length * 22 - refuse.length * 30;
+    var lab = function (k) { return NEED_LABEL[k]; };
+    if (hit.length) ok.push(hit.map(lab).join("・") + "の記載あり" + (sel.length > 1 ? "（" + hit.length + "/" + sel.length + "）" : ""));
+    if (miss.length) ask.push(miss.map(lab).join("・") + "ができるか（公式サイトに記載なし）");
+    if (refuse.length) ask.push(refuse.map(lab).join("・") + "はしないと記載あり");
 
     if (q.when === "today") {
       if (c.same_day === "yes" || c.emergency === "yes") { score += 18; ok.push(c.same_day === "yes" ? "当日対応ありと記載" : "緊急対応ありと記載"); }
@@ -86,7 +100,7 @@
     if (x.pt) score += 8;
     var fee = DATA.fees[x.s + "|" + q.pref + "|" + q.city];
     if (fee) ok.push(q.city + "への出張費 " + fee.replace(/<[^>]*>/g, ""));
-    return { score: score, ok: ok, ask: ask };
+    return { score: score, ok: ok, ask: ask, hits: hit.length };
   }
 
   function block(x, j, i) {
@@ -135,7 +149,7 @@
     return main.length;
   }
 
-  function query() { return { pref: pref.value, city: city.hidden ? "" : city.value, type: val("type"), need: val("need"), when: val("when") }; }
+  function query() { return { pref: pref.value, city: city.hidden ? "" : city.value, type: val("type"), needs: vals("need"), when: val("when") }; }
 
   form.addEventListener("submit", function (e) {
     e.preventDefault();
@@ -144,10 +158,11 @@
     out.innerHTML = '<p class="f-sum">さがしています…</p>';
     load().then(function () {
       var n = render(q);
-      var u = new URLSearchParams(q);
-      ["pref", "city", "type", "need", "when"].forEach(function (k) { if (!q[k]) u.delete(k); });
+      var u = new URLSearchParams();
+      ["pref", "city", "type", "when"].forEach(function (k) { if (q[k]) u.set(k, q[k]); });
+      if (q.needs.length) u.set("need", q.needs.join(","));
       history.replaceState(null, "", "?" + u.toString() + "#results");
-      if (window.gtag) gtag("event", "finder_search", { pref: q.pref, city: q.city || "", wc_type: q.type, need: q.need, when: q.when, results: n });
+      if (window.gtag) gtag("event", "finder_search", { pref: q.pref, city: q.city || "", wc_type: q.type, need: q.needs.join(","), when: q.when, results: n });
       var t = document.getElementById("results"); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" });
     }).catch(function () {
       out.innerHTML = '<p class="note">読み込めませんでした。通信のよい所でもう一度お試しいただくか、<a href="/repair/">地域から探す</a>をご覧ください。</p>';
@@ -158,7 +173,11 @@
   var s = new URLSearchParams(location.search);
   if (s.get("pref")) {
     pref.value = s.get("pref");
-    ["type", "need", "when"].forEach(function (k) { if (s.get(k)) setVal(k, s.get(k)); });
+    ["type", "when"].forEach(function (k) { if (s.get(k)) setVal(k, s.get(k)); });
+    if (s.get("need")) {
+      form.querySelectorAll('input[name="need"]').forEach(function (x) { x.checked = false; });
+      s.get("need").split(",").forEach(function (v) { setVal("need", v); });
+    }
     load().then(function () { fillCities(s.get("city") || ""); form.requestSubmit ? form.requestSubmit() : form.dispatchEvent(new Event("submit")); });
   }
 })();
