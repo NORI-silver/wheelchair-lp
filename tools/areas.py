@@ -35,6 +35,7 @@ def fee_text(p, local=True):
 
 PARTNER_LABEL = "提携事業者（紹介手数料あり）"
 ICON_TEL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>'
+ICON_MAIL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>'
 ICON_WEB = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>'
 
 
@@ -44,8 +45,17 @@ def actions(p, short=False):
     if p.get("phone"):
         lab = "電話する" if short else f"電話する <small>{E(p['phone'])}</small>"
         out.append(f'<a class="btn btn-call" href="tel:{E(p["phone"].replace("-", ""))}">{ICON_TEL}{lab}</a>')
+    if p.get("email"):
+        out.append(f'<a class="btn btn-mail" data-kind="mail" href="mailto:{E(p["email"])}">{ICON_MAIL}メールする</a>')
+    form = p.get("form_url") if (p.get("form_url") or "").startswith("http") else None
+    if form and form != p.get("website"):
+        out.append(f'<a class="btn btn-mail" data-kind="form" href="{E(form)}" rel="nofollow noopener" target="_blank">{ICON_MAIL}問い合わせフォーム</a>')
+    if (p.get("line_url") or "").startswith("http"):
+        out.append(f'<a class="btn btn-mail" data-kind="line" href="{E(p["line_url"])}" rel="nofollow noopener" target="_blank">LINEで相談</a>')
     if p.get("website"):
-        out.append(f'<a class="btn btn-site" href="{E(p["website"])}" rel="nofollow noopener" target="_blank">{ICON_WEB}公式サイト</a>')
+        on_site = (form and form == p.get("website")) or (not form and "web_form" in (p.get("contact_methods") or []))
+        lab = "公式サイト・フォーム" if on_site and not short else "公式サイト"
+        out.append(f'<a class="btn btn-site" href="{E(p["website"])}" rel="nofollow noopener" target="_blank">{ICON_WEB}{lab}</a>')
     return f'<div class="actions">{"".join(out)}</div>' if out else ""
 
 
