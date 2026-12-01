@@ -236,7 +236,7 @@ def confirm_block(ps, pref):
         return f"所在地：{E(p.get('address_text') or pref)}（対応地域は要確認）"
     rows = "".join(f'<li><strong>{E(p["name"])}</strong>（{cov(p)}）{actions(p, short=True)}</li>' for p in sorted(ps, key=lambda p: p["name"]))
     return (f'<h2>ほかに対応の可能性がある業者（要確認）</h2>'
-            f'<p>車いすの修理をしていますが、出張できるかや対応地域が、公式サイトや車いす安全整備士の名簿だけでは確かめきれなかった業者です。依頼の前に必ず電話で確かめてください。</p>'
+            f'<p>車いすの修理をしていますが、出張できるかや対応地域が、公式サイト・車いす安全整備士の名簿・車いすメーカーの修理窓口一覧だけでは確かめきれなかった業者です。依頼の前に必ず電話で確かめてください。</p>'
             f'<ul class="confirm">{rows}</ul>')
 
 
@@ -268,15 +268,16 @@ def other_page(data):
 <p>まだ調べ始めたばかりの地域です。出張できるかが確かめきれていない業者には「要確認」と書いています。お近くに業者がない場合は<a href="/guide/broken-wheelchair/">車いすが壊れたときの依頼先</a>や<a href="/guide/bicycle-shop/">自転車屋さんに頼むとき</a>もご覧ください。</p>
 </div>
 <ul class="tiles">{toc}</ul>
-<p class="note">各社の公式サイトや、車いす安全整備士の有資格者名簿（出典の欄）で確認した情報です（最終確認日は各社の欄）。対応できるか、料金、来られる日時は、必ず電話などで直接確かめてください。</p>
+<p class="note">各社の公式サイトや、車いす安全整備士の有資格者名簿、車いすメーカーが公開している修理窓口の一覧（出典の欄）で確認した情報です（最終確認日は各社の欄）。対応できるか、料金、来られる日時は、必ず電話などで直接確かめてください。</p>
 {TELL}
 {secs}
 <h2>壊れたときに最初にすること</h2>
 <p>介護保険でレンタルしている車いすはレンタル事業者へ、補装具で作った車いすは市区町村の窓口へ先に連絡します。くわしくは<a href="/guide/broken-wheelchair/">車いすが壊れたときの依頼先</a>へ。</p>
 '''
-    prefs = "・".join(g["prefecture"] for g in groups if g["prefecture"] != "全国")
+    pl = [g["prefecture"] for g in groups if g["prefecture"] != "全国"]
+    prefs = "・".join(pl[:6]) + ("など" if len(pl) > 6 else "")
     meta = {"path": OTHER_PATH,
-            "title": "その他の地域の車いす修理｜北海道・東海・関西・九州の業者",
+            "title": "その他の地域の車いす修理｜東北・北陸・東海・関西・九州の業者",
             "desc": f"{covered}以外（{prefs}）で車いす（車椅子）の修理をしている業者{len(names)}社。出張の可否・料金・営業時間を公式サイトで確認した日付つきでまとめました。",
             "h1": "その他の地域の車いす修理（出張修理の業者）",
             "updated": max(p.get("last_verified_at") or "" for g in groups for p in g["providers"]),
