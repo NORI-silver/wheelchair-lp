@@ -136,17 +136,17 @@ ul.confirm .actions{margin-top:.4em}
 .btn-mail:hover,.btn-mail:focus{background:var(--accent-dark);color:#fff}
 
 /* トップの写真。地域検索は写真より先に操作できるように置く。 */
-.home-hero{display:grid;gap:16px;margin-top:20px;padding:0;border-radius:20px;background:var(--accent-bg)}
-.home-hero-copy{padding:22px 18px 0;min-width:0}
-.home-kicker{font-size:.8rem;font-weight:800;color:var(--accent-dark);margin:0 0 8px}
-.home-hero h1{font-size:clamp(1.26rem,5.8vw,1.53rem);line-height:1.4;margin:0}
-.home-hero h1 span{display:block}
-.home-hero .updated{margin:8px 0 0}
-.home-hero .lead{font-size:.96rem;margin:10px 0 0}
-.home-hero .cta{font-size:.94rem;margin:16px 0 0;min-height:50px;text-align:center}
-.home-hero-media{margin:0;overflow:hidden;border-radius:0 0 20px 20px;position:relative;background:#dadfd8}
-.home-hero-media img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:center}
-.home-hero-media figcaption{position:absolute;right:12px;bottom:10px;background:#fff;color:var(--muted);border-radius:6px;padding:2px 8px;font-size:.68rem}
+.home-hero{display:grid;grid-template-columns:minmax(0,1fr) clamp(94px,30vw,128px);grid-template-areas:"copy photo" "search search";gap:12px;margin-top:14px;padding:14px;border:1px solid var(--accent-soft);border-radius:18px;background:#f3f8f6;align-items:center}
+.home-hero-copy{grid-area:copy;min-width:0}
+.home-kicker{font-size:.72rem;font-weight:800;color:var(--accent-dark);margin:0 0 4px;letter-spacing:.07em}
+.home-hero h1{font-size:clamp(1.29rem,6.1vw,1.62rem);line-height:1.19;margin:0;letter-spacing:.015em}
+.home-hero .lead{font-size:.8rem;color:var(--muted);line-height:1.55;margin:8px 0 0}
+.home-hero .cta{grid-area:search;justify-content:space-between;font-size:.93rem;margin:0;min-height:46px;padding:11px 13px}
+.home-hero .cta span{font-size:1.05rem;flex:none}
+.home-hero-media{grid-area:photo;margin:0;overflow:hidden;border-radius:12px;position:relative;background:#dadfd8}
+.home-hero-media img{display:block;width:100%;height:116px;object-fit:cover;object-position:48% 44%}
+.home-hero-media figcaption{position:absolute;right:4px;bottom:4px;background:#fff;color:var(--muted);border-radius:4px;padding:1px 4px;font-size:.57rem;line-height:1.4}
+.home-area-title{margin-top:25px}
 .home-guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .home-guide-card{display:flex;flex-direction:column;border:1px solid var(--line-strong);border-radius:var(--radius);overflow:hidden;color:var(--fg);background:var(--card);text-decoration:none;box-shadow:var(--shadow)}
 .home-guide-card:hover{border-color:var(--accent);color:var(--accent-dark)}
@@ -157,11 +157,10 @@ ul.confirm .actions{margin-top:.4em}
 .home-guide-body span{font-size:.79rem;color:var(--muted)}
 .home-photo-note{font-size:.72rem;color:var(--muted);margin:8px 0 0}
 @media(min-width:700px){
-  .home-hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;gap:0}
-  .home-hero-copy{padding:26px}
-  .home-hero h1{font-size:clamp(1.45rem,3.5vw,1.62rem)}
-  .home-hero-media{border-radius:0 20px 20px 0;min-height:320px}
-  .home-hero-media img{height:100%;aspect-ratio:auto}
+  .home-hero{grid-template-columns:minmax(0,1fr) minmax(0,.78fr);grid-template-areas:"copy photo" "search photo";padding:22px;gap:14px 22px}
+  .home-hero h1{font-size:2.05rem}
+  .home-hero .lead{font-size:.95rem}
+  .home-hero-media img{max-height:230px;height:204px;object-position:50% 42%}
   .home-guide-card img{aspect-ratio:2/1}
   .home-guide-body{padding:14px 16px 16px}
 }
