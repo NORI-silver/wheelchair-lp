@@ -181,42 +181,39 @@ footer.site .brand{margin:10px 0 8px}
 .dock .cta:hover{background:var(--call-dark)}
 @media (min-width:900px){.dock{display:none}footer.site{padding-bottom:40px}}
 
-/* トップ：見出し＋小さな写真（横並び）＋さがす箱。写真で縦に伸ばさない（#32 の方針） */
-.home-hero{display:grid;grid-template-columns:minmax(0,1fr) clamp(96px,30vw,132px);grid-template-areas:"copy photo" "lead lead" "search search" "pills pills";gap:0 14px;align-items:center;margin:0 -20px 8px;padding:26px 20px 26px;background:radial-gradient(90% 70% at 100% 0%,#dceafc 0%,rgba(220,234,252,0) 62%),linear-gradient(180deg,#f6f9fe,#fff 94%)}
-.home-hero-copy{grid-area:copy;min-width:0}
-.home-hero .catch{font-size:clamp(1.42rem,6.6vw,1.9rem);line-height:1.38;margin:0}
-.home-hero .eyebrow{margin-bottom:8px}
-.home-hero .lead{grid-area:lead;font-size:.92rem;color:var(--muted);line-height:1.75;margin:14px 0 0}
-.home-hero-search{grid-area:search}
-.home-hero .pills{grid-area:pills}
-.home-hero-media{grid-area:photo;margin:0;overflow:hidden;border-radius:20px;position:relative;background:#e4ebf3;box-shadow:0 14px 30px rgba(20,32,52,.12)}
-.home-hero-media img{display:block;width:100%;height:132px;object-fit:cover;object-position:48% 44%}
-.home-hero-media figcaption,.page-heading-photo figcaption{position:absolute;right:6px;bottom:6px;background:rgba(255,255,255,.9);color:var(--muted);border-radius:6px;padding:0 5px;font-size:.56rem;line-height:1.6}
+/* ペットのサイトのように、写真を主役にしながら検索をすぐ下に置く。 */
+.home-hero{margin:0 -20px 8px;padding:16px 20px 18px;background:radial-gradient(90% 70% at 100% 0%,#dceafc 0%,rgba(220,234,252,0) 62%),linear-gradient(180deg,#f6f9fe,#fff 94%)}
+.home-hero-banner{position:relative;isolation:isolate;display:grid;align-items:end;min-height:clamp(174px,47vw,220px);border-radius:22px;overflow:hidden;background:#fcf7ef;box-shadow:0 12px 30px rgba(20,32,52,.10)}
+.home-hero-media{position:absolute;inset:0 0 0 20%;margin:0}
+.home-hero-media img{display:block;width:100%;height:100%;object-fit:cover;object-position:53% 43%}
+.home-hero-banner::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,#fcf7ef 16%,rgba(252,247,239,.98) 29%,rgba(252,247,239,.88) 40%,rgba(252,247,239,.26) 58%,transparent 73%)}
+.home-hero-copy{position:relative;z-index:1;max-width:max-content;padding:15px 12px 17px 16px}
+.home-hero .catch{font-size:clamp(1.27rem,5.45vw,1.8rem);line-height:1.34;margin:0;letter-spacing:.01em}
+.home-hero .lead{font-size:.82rem;color:var(--muted);line-height:1.6;margin:11px 0 0}
 @media(min-width:700px){
-  .home-hero{grid-template-columns:minmax(0,1fr) 300px;grid-template-areas:"copy photo" "lead photo" "search search" "pills pills";gap:0 28px;padding:48px 28px 36px}
-  .home-hero .catch{font-size:2.4rem}
-  .home-hero .lead{font-size:1rem}
-  .home-hero-media{border-radius:28px}
-  .home-hero-media img{height:230px}
+  .home-hero{padding:26px 26px 22px}
+  .home-hero-banner{min-height:302px;border-radius:28px;align-items:center}
+  .home-hero-copy{padding:20px 30px}
+  .home-hero .catch{font-size:2.15rem}
+  .home-hero .lead{font-size:.94rem}
 }
 .home-area-title{margin-top:40px}
 .home-guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .home-guide-card{display:flex;flex-direction:column;border-radius:20px;overflow:hidden;color:var(--fg);background:var(--card);text-decoration:none;box-shadow:inset 0 0 0 1px var(--line),var(--shadow);transition:transform .15s}
 .home-guide-card:hover{transform:translateY(-2px);color:var(--accent-dark)}
 .home-guide-card:focus-visible{outline:3px solid var(--accent-dark);outline-offset:3px}
-.home-guide-card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--accent-bg)}
+.home-guide-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--accent-bg)}
 .home-guide-body{display:grid;gap:4px;padding:12px 14px 14px;line-height:1.5}
 .home-guide-body strong{font-family:var(--round);font-size:.98rem;color:var(--accent)}
 .home-guide-body span{font-size:.78rem;color:var(--muted)}
-.home-photo-note{font-size:.72rem;color:var(--faint);margin:8px 0 0}
 @media(min-width:700px){.home-guide-card img{aspect-ratio:2/1}.home-guide-body{padding:16px 18px 18px}}
 
-/* 地域・症状・ガイドの見出し横の写真（小さく） */
-.page-heading{display:grid;grid-template-columns:minmax(0,1fr) clamp(84px,26vw,116px);align-items:start;gap:14px;margin:16px 0 10px}
+/* 下層も見出しの横で写真を大きく見せる。 */
+.page-heading{display:grid;grid-template-columns:minmax(0,1fr) clamp(104px,35vw,160px);align-items:start;gap:14px;margin:16px 0 10px}
 .page-heading-copy{min-width:0}
 .page-heading h1{margin:0;font-size:clamp(1.3rem,5vw,1.7rem)}
 .page-heading .updated{margin:6px 0 0}
 .page-heading .lead{margin:8px 0 0;color:var(--muted)}
 .page-heading-photo{position:relative;margin:0;border-radius:16px;overflow:hidden;background:var(--accent-bg);box-shadow:0 10px 24px rgba(20,32,52,.10)}
 .page-heading-photo img{display:block;width:100%;aspect-ratio:4/3;height:auto;object-fit:cover}
-@media(min-width:640px){.page-heading{grid-template-columns:minmax(0,1fr) 210px;gap:24px}.page-heading-photo{border-radius:22px}.page-heading-photo img{aspect-ratio:2/1}}
+@media(min-width:640px){.page-heading{grid-template-columns:minmax(0,1fr) 270px;gap:24px}.page-heading-photo{border-radius:22px}.page-heading-photo img{aspect-ratio:2/1}}
