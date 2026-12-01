@@ -31,24 +31,19 @@ def page_photo(path):
     return "page-guide"
 
 def HEAD(m):
-    heading_id=' id="home-title"' if m["path"]=="/" else ""
-    title=m["h1"]
-    if heading_id and "、" in title:
-        first, second = title.split("、", 1)
-        title=f"<span>{first}、</span><span>{second}</span>"
-    h=f'<h1{heading_id}>{title}</h1>\n<p class="updated">最終更新：{jdate(m["updated"])}</p>'
+    h=f'<h1>{m["h1"]}</h1>\n<p class="updated">最終更新：{jdate(m["updated"])}</p>'
     if m["path"] == "/":
         return f'''<section class="home-hero" aria-labelledby="home-title">
   <div class="home-hero-copy">
-    <p class="home-kicker">車いすの修理・点検ガイド</p>
-    {h}
-    <p class="lead">{m["lead"]}</p>
-    <a class="cta" href="/repair/">近くの出張修理業者を地域から探す</a>
+    <p class="home-kicker">車いす修理ナビ</p>
+    <h1 id="home-title">車いすの<br>修理先を探す</h1>
+    <p class="lead">自宅まで来てくれる修理業者を、地域や症状から。</p>
   </div>
   <figure class="home-hero-media">
-    <img src="/assets/photos/home-hero.webp" srcset="/assets/photos/home-hero-small.webp 480w, /assets/photos/home-hero.webp 960w" sizes="(min-width: 780px) 372px, (min-width: 700px) calc((100vw - 36px) / 2), calc(100vw - 36px)" width="960" height="640" alt="" fetchpriority="high">
+    <img src="/assets/photos/home-hero-small.webp" srcset="/assets/photos/home-hero-small.webp 480w, /assets/photos/home-hero.webp 960w" sizes="(min-width: 700px) 310px, 128px" alt="" fetchpriority="high">
     <figcaption>イメージ写真</figcaption>
   </figure>
+  <a class="cta" href="/repair/">近くの出張修理業者を探す <span aria-hidden="true">→</span></a>
 </section>'''
     lead = f'<p class="lead">{m["lead"]}</p>' if m.get("lead") else ""
     name = page_photo(m["path"])
@@ -57,7 +52,7 @@ def HEAD(m):
     return f'''<div class="page-heading">
   <div class="page-heading-copy">{h}{lead}</div>
   <figure class="page-heading-photo">
-    <img src="/assets/photos/{name}.webp" width="{width}" height="{height}" alt="" decoding="async">
+    <img src="/assets/photos/{name}.webp" width="{width}" height="{height}" style="max-width:100%;height:auto" alt="" decoding="async">
     <figcaption>イメージ写真</figcaption>
   </figure>
 </div>'''
@@ -85,7 +80,8 @@ def wrap(m,body):
 <meta property="og:url" content="{BASE}{m["path"]}">
 <meta property="og:site_name" content="車いす修理ナビ">
 <meta property="og:image" content="{page_image}">
-<link rel="stylesheet" href="/assets/style.css">
+<style>.home-hero-media img{{display:block;width:100%;max-height:138px;object-fit:cover;height:auto}}.home-guide-card img{{max-width:100%;height:auto}}.page-heading-photo{{max-width:204px}}@media(min-width:700px){{.home-hero-media img{{max-height:230px}}}}</style>
+<link rel="stylesheet" href="/assets/style.css?v=20261201-compact">
 <script src="/assets/ga.js" defer></script>
 <script type="application/ld+json">{json.dumps(bc_ld,ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(art_ld,ensure_ascii=False)}</script>
