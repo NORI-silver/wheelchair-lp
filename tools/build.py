@@ -83,10 +83,10 @@ def wrap(m,body):
 <style>.home-hero-media img{{display:block;width:100%;height:auto;max-height:220px;object-fit:cover}}.home-guide-card img,.page-heading-photo img{{max-width:100%;height:auto}}.page-heading-photo{{max-width:270px}}@media(min-width:700px){{.home-hero-media img{{max-height:320px}}}}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&display=swap">
-<link rel="stylesheet" href="/assets/style.css?v=20261201-finder">
+<link rel="stylesheet" href="/assets/style.css?v=20261201-finder2">
 <script src="/assets/ga.js" defer></script>
 <script src="/assets/search.js?v=20261201" defer></script>
-{'<script src="/assets/finder.js?v=20261201" defer></script>' if m["path"] == "/" else ""}
+{'<script src="/assets/finder.js?v=20261201b" defer></script>' if m["path"] == "/" else ""}
 <script type="application/ld+json">{json.dumps(bc_ld,ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(art_ld,ensure_ascii=False)}</script>
 </head>

@@ -110,14 +110,14 @@ def form(root):
     prefs = json.loads(path.read_text())["prefs"] if path.exists() else []
     po = "".join(f'<option value="{areas.E(p["n"])}">{areas.E(p["n"])}{"（" + str(p["k"]) + "社）" if p["k"] else ""}</option>' for p in prefs)
 
-    def pills(name, opts, first=None):
-        return "".join(f'<label class="f-pill"><input type="radio" name="{name}" value="{k}"{" checked" if k == first else ""}><span>{v}</span></label>' for k, v in opts)
+    def pills(name, opts, first=None, kind="radio"):
+        return "".join(f'<label class="f-pill"><input type="{kind}" name="{name}" value="{k}"{" checked" if k == first else ""}><span>{v}</span></label>' for k, v in opts)
     return f'''<form class="finder" id="finder" action="/repair/" aria-label="条件を入れて修理業者をさがす">
 <fieldset class="f-step"><legend><b>1</b>お住まいの地域</legend>
 <div class="f-row"><select id="fPref" name="pref" required aria-label="都道府県"><option value="">都道府県を選ぶ</option>{po}</select>
 <select id="fCity" name="city" aria-label="市区町村" hidden><option value="">市区町村（一覧にない・わからない）</option></select></div></fieldset>
 <fieldset class="f-step"><legend><b>2</b>車いすの種類</legend><div class="f-pills">{pills("type", TYPES, "manual")}</div></fieldset>
-<fieldset class="f-step"><legend><b>3</b>困っていること</legend><div class="f-pills">{pills("need", NEEDS, "puncture")}</div></fieldset>
+<fieldset class="f-step"><legend><b>3</b>困っていること<small>（いくつでも）</small></legend><div class="f-pills">{pills("need", NEEDS, "puncture", "checkbox")}</div></fieldset>
 <fieldset class="f-step"><legend><b>4</b>いつ来てほしい？</legend><div class="f-pills">{pills("when", WHEN, "soon")}</div></fieldset>
 <button type="submit" class="btn btn-go">合う修理業者を表示する</button>
 <p class="f-note">名前や電話番号の入力はいりません。選んだ内容はどこにも送られません。</p>
