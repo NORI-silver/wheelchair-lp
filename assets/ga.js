@@ -22,7 +22,11 @@
     var card = a.closest("[data-provider]");
     var provider = card ? (card.getAttribute("data-provider") || "") : "";
     var partner = card && (card.classList.contains("partner") || card.getAttribute("data-partner") === "yes") ? "yes" : "no";
-    if (href.indexOf("tel:") === 0) {
+    var kind = a.getAttribute("data-kind");
+    if (href.indexOf("mailto:") === 0 || kind === "form" || kind === "line") {
+      // メール・問い合わせフォーム・LINE への送客
+      gtag("event", "provider_mail", {method: kind || "mail", page_path: location.pathname, provider: provider, partner: partner});
+    } else if (href.indexOf("tel:") === 0) {
       gtag("event", "provider_call", {link_text: a.textContent.trim().slice(0,60), page_path: location.pathname, provider: provider, partner: partner});
     } else if (a.hostname && a.hostname !== location.hostname) {
       gtag("event", "provider_site", {link_domain: a.hostname, page_path: location.pathname, provider: provider, partner: partner});

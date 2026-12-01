@@ -23,18 +23,19 @@ def cap(p, key, code):
     return None
 
 
-def fee_text(p):
+def fee_text(p, local=True):
     f = p.get("area_travel_fee")
     if f and f.get("min") is not None:
         t = "無料" if f["min"] == 0 and (f["max"] or 0) == 0 else (yen(f["min"]) if f["min"] == f["max"] else f"{yen(f['min'])}〜{yen(f['max'])}")
         return t + (f"（料金表の区分{E(f['zone'])}）" if f.get("zone") else "")
     if p.get("travel_fee_notes"):
-        return E(p["travel_fee_notes"][0]) + "（この地域の金額は要確認）"
+        return E(p["travel_fee_notes"][0]) + ("（この地域の金額は要確認）" if local else "")
     return "公式サイトに記載なし（要確認）"
 
 
 PARTNER_LABEL = "提携事業者（紹介手数料あり）"
 ICON_TEL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>'
+ICON_MAIL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>'
 ICON_WEB = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>'
 
 
@@ -44,8 +45,17 @@ def actions(p, short=False):
     if p.get("phone"):
         lab = "電話する" if short else f"電話する <small>{E(p['phone'])}</small>"
         out.append(f'<a class="btn btn-call" href="tel:{E(p["phone"].replace("-", ""))}">{ICON_TEL}{lab}</a>')
+    if p.get("email"):
+        out.append(f'<a class="btn btn-mail" data-kind="mail" href="mailto:{E(p["email"])}">{ICON_MAIL}メールする</a>')
+    form = p.get("form_url") if (p.get("form_url") or "").startswith("http") else None
+    if form and form != p.get("website"):
+        out.append(f'<a class="btn btn-mail" data-kind="form" href="{E(form)}" rel="nofollow noopener" target="_blank">{ICON_MAIL}問い合わせフォーム</a>')
+    if (p.get("line_url") or "").startswith("http"):
+        out.append(f'<a class="btn btn-mail" data-kind="line" href="{E(p["line_url"])}" rel="nofollow noopener" target="_blank">LINEで相談</a>')
     if p.get("website"):
-        out.append(f'<a class="btn btn-site" href="{E(p["website"])}" rel="nofollow noopener" target="_blank">{ICON_WEB}公式サイト</a>')
+        on_site = (form and form == p.get("website")) or (not form and "web_form" in (p.get("contact_methods") or []))
+        lab = "公式サイト・フォーム" if on_site and not short else "公式サイト"
+        out.append(f'<a class="btn btn-site" href="{E(p["website"])}" rel="nofollow noopener" target="_blank">{ICON_WEB}{lab}</a>')
     return f'<div class="actions">{"".join(out)}</div>' if out else ""
 
 
@@ -53,19 +63,6 @@ TELL = ('<div class="tell"><strong>電話・問い合わせで伝えること</s
         '<li>車いすのメーカー・機種名（手動か電動か）</li><li>壊れている所と症状（パンク、ブレーキが効かない など）</li>'
         '<li>お住まいの市区町村と、来てほしい日時</li></ul>'
         '確かめること：対応できるか、修理代と出張費を合わせた総額、来られる日時。</div>')
-
-
-def quick(ps, title, sub):
-    """ページ上部の「すぐ連絡できる一覧」。"""
-    rows = ""
-    for p in ps:
-        slug = E(p.get("slug") or "")
-        tag = f"<span>{PARTNER_LABEL}</span>" if p.get("partner") else ""
-        info = E(p.get("hours_text") or "")
-        rows += (f'<div class="quick-row" data-provider="{slug}" data-partner="{"yes" if p.get("partner") else "no"}">'
-                 f'<div class="quick-name"><a href="#p-{slug}">{E(p["name"])}</a>{tag}<span>{info}</span></div>{actions(p, short=True)}</div>')
-    return f'<section class="quick" id="list"><h2>{title}</h2><p>{sub}</p>{rows}</section>'
-
 
 
 def partner_first(ps):
@@ -90,32 +87,54 @@ def partner_block(p):
             + '<p class="mention">電話の際は「車いす修理ナビを見た」とお伝えいただくとスムーズです。</p>')
 
 
+FEATURES = [("conditions", "same_day", "当日対応あり"), ("conditions", "weekend", "土日も対応"),
+            ("conditions", "other_store", "他店で買った車いすも可"), ("conditions", "any_maker", "メーカー問わず"),
+            ("products", "electric_wheelchair", "電動車いすに対応")]
+
+
+def features(p, local):
+    """その会社だけの強み（公式サイトに明記されているものだけ）。"""
+    out = [lab for key, code, lab in FEATURES if cap(p, key, code) == "yes"]
+    f = p.get("area_travel_fee")
+    if local and f and f.get("min") == 0 and (f.get("max") or 0) == 0:
+        out.insert(0, "この地域は出張費無料")
+    if any(x.get("includes_travel") for x in p.get("price_items", [])) or (p.get("tax_basis") or "").find("出張費込") >= 0:
+        out.append("出張費込みの料金表あり")
+    elif any(x.get("price_jpy") for x in p.get("price_items", [])):
+        out.append("料金を公開")
+    for c in p.get("credentials") or []:
+        out.append(c)
+    return out
+
+
 def card(p, local=True):
+    """各社カード。全社で同じ項目を同じ順に出し（情報がなければ「記載なし」）、強みは上にチップで足す。"""
     prods = [c["label"] for c in p["products"] if c["level"] == "yes"]
     reps = [c["label"] for c in p["repairs"] if c["level"] == "yes"]
     conds = " ／ ".join(f"{lab}{MARK.get(cap(p, 'conditions', code), '要確認')}" for code, lab in KEY_COND)
     methods = "・".join(CONTACT.get(m, m) for m in p.get("contact_methods", []))
-    prices = "".join(f"<li>{E(x['item'] or '')}：{yen(x['price_jpy'])}{'（出張費込み）' if x.get('includes_travel') else ''}</li>"
-                     for x in p.get("price_items", [])[:4] if x.get("price_jpy"))
+    prices = "<br>".join(f"{E(x['item'] or '')}：{yen(x['price_jpy'])}{'（出張費込み）' if x.get('includes_travel') else ''}"
+                         for x in p.get("price_items", [])[:4] if x.get("price_jpy"))
     src = p["sources"][0]["url"] if p.get("sources") else p.get("website")
+    area = (p.get("area_reason") or "").removeprefix("対応地域：")
     rows = [
-        ("この地域への出張費" if local else "出張費", fee_text(p)),
+        ("対応地域", E(area) if area else "要確認"),
+        ("この地域への出張費" if local else "出張費", fee_text(p, local)),
+        ("料金の例", prices or "公式サイトに記載なし（要見積もり）"),
+        ("料金の税表示", E(p.get("tax_basis") or "記載なし")),
         ("対応する車いす", "、".join(prods) or "要確認"),
         ("修理内容（記載あり）", "、".join(reps) or "公式サイトに詳しい記載なし"),
         ("対応条件", conds),
         ("営業時間", E(p.get("hours_text") or "公式サイトに記載なし")),
         ("問い合わせ方法", methods or "電話・公式サイト"),
+        ("資格・認定", E("、".join(p.get("credentials") or [])) or "記載なし"),
     ]
-    if p.get("tax_basis"):
-        rows.insert(1, ("料金の税表示", E(p["tax_basis"])))
-    if p.get("credentials"):
-        rows.append(("資格・認定", E("、".join(p["credentials"]))))
     body = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in rows)
-    pr = f"<p>公開されている料金の例</p><ul>{prices}</ul>" if prices else ""
-    reason = f'<p class="updated">{E(p["area_reason"])}</p>' if p.get("area_reason") else ""
+    feats = features(p, local)
+    chips = f'<ul class="chips">{"".join(f"<li>{E(x)}</li>" for x in feats)}</ul>' if feats else ""
     cls = "provider partner" if p.get("partner") else "provider"
     slug = E(p.get("slug") or "")
-    return (f'<section class="{cls}" id="p-{slug}" data-provider="{slug}"><h3>{E(p["name"])}</h3>{partner_block(p)}{reason}{actions(p)}<div class="table"><table>{body}</table></div>{pr}'
+    return (f'<section class="{cls}" id="p-{slug}" data-provider="{slug}"><h3>{E(p["name"])}</h3>{partner_block(p)}{chips}{actions(p)}<div class="table"><table>{body}</table></div>'
             f'<p class="updated">最終確認：{E(p.get("last_verified_at") or "—")}（<a href="{E(src or "")}" rel="nofollow noopener" target="_blank">出典</a>）</p></section>')
 
 
@@ -139,10 +158,9 @@ def city_page(c, all_cities):
 <p><strong>{E(city)}に出張して車いすを修理してくれる業者は、確認できた範囲で{len(ps)}社です。</strong></p>
 <p>{names}。うち個人宅への対応を明記しているのは{n_ind}社です。{fee_line}{elec_note}</p>
 </div>
-{quick(partner_first(ps), f"{E(city)}に来てくれる業者にすぐ連絡する", "電話は各社の営業時間内に。詳しい条件は下の各社の欄で比べられます。")}
 <p class="note">各社の公式サイトで確認した情報です（最終確認日は各社の欄）。対応できるか、料金、来られる日時は、必ず電話などで直接確かめてください。</p>
 {TELL}
-<h2>{E(city)}に来てくれる車いす出張修理業者</h2>
+<h2 id="list">{E(city)}に来てくれる車いす出張修理業者（{len(ps)}社）</h2>
 {"".join(card(p) for p in partner_first(ps))}
 
 <h2>ほかに対応の可能性がある業者（要確認）</h2>
@@ -187,11 +205,10 @@ def pref_page(pf, all_cities):
 <p><strong>{E(pref)}で車いすの出張修理をしている業者は、確認できた範囲で{len(ps)}社です。</strong></p>
 <p>{whole_line}ご自宅が対応地域に入っているか、各社の「対応地域」で確かめてください。</p>
 </div>
-{quick(ps, f"{E(pref)}の出張修理業者にすぐ連絡する", "対応地域は各社で違います。社名を押すと、対応地域・出張費・営業時間の欄へ移ります。")}
 <p class="note">各社の公式サイトで確認した情報です。対応できるか、料金、来られる日時は、必ず直接確かめてください。</p>
 {TELL}
 {f"<h2>市区町村から探す</h2><ul>{cl}</ul>" if cl else ""}
-<h2>{E(pref)}の車いす出張修理業者</h2>
+<h2 id="list">{E(pref)}の車いす出張修理業者（{len(ps)}社）</h2>
 {cards}
 {confirm_block(pf.get("to_confirm") or [], pref)}
 <h2>壊れたときに最初にすること</h2>
@@ -319,16 +336,14 @@ def providers_for(root, repairs, products=None):
     for pf in data["prefectures"]:
         for p in pf["providers"]:
             q = seen.setdefault(p["slug"], dict(p, prefs=[]))
-            q["prefs"].append((pf["prefecture"], pf["pref_slug"]))
+            cs = p.get("cities") or []
+            where = "全域" if p.get("whole_prefecture") else ("（" + "、".join(cs[:6]) + (" ほか" if len(cs) > 6 else "") + "）" if cs else "")
+            q["prefs"].append(pf["prefecture"] + where)
     hit = [p for p in seen.values() if any(cap(p, "repairs", r) == "yes" for r in repairs)
            and (not products or any(cap(p, "products", x) == "yes" for x in products))]
     if not hit:
         return ""
-    rows = ""
-    for p in sorted(hit, key=lambda p: p["name"]):
-        labs = "、".join(c["label"] for c in p["repairs"] if c["level"] == "yes" and c["code"] in repairs)
-        area = "・".join(f'<a href="/repair/{s}/">{E(n)}</a>' for n, s in p["prefs"])
-        rows += (f'<tr data-provider="{E(p.get("slug") or "")}"><td><strong>{E(p["name"])}</strong><br><span class="updated">最終確認：{E(p.get("last_verified_at") or "—")}</span></td>'
-                 f'<td>{labs}</td><td>{area}</td><td>{actions(p, short=True) or "要確認"}</td></tr>')
-    return (f'<div class="table"><table><tr><th>業者</th><th>記載のある作業</th><th>出張先（詳しくは地域ページ）</th><th>問い合わせ</th></tr>{rows}</table></div>'
+    # 地域ページと同じカードで出す（スマホで表が縦に潰れないように。Nori 2026-12-01）
+    cards = "".join(card(dict(p, area_reason="・".join(p["prefs"])), local=False) for p in sorted(hit, key=lambda p: p["name"]))
+    return (cards +
             '<p class="note">各社の公式サイトに作業の記載がある業者だけを載せています（掲載順は名前順）。ご自宅が対応地域に入るか、機種に対応できるか、料金と来られる日時は、必ず直接確かめてください。</p>')

@@ -46,7 +46,8 @@ def wrap(m,body):
 <script type="application/ld+json">{json.dumps(art_ld,ensure_ascii=False)}</script>
 </head>
 <body>
-<header class="site"><div class="wrap">{BRAND}<a class="head-cta" href="/repair/">地域から探す</a></div></header>
+<header class="site"><div class="wrap">{BRAND}<a class="head-cta" href="/repair/">地域から探す</a></div>
+<nav class="topnav" aria-label="主なページ"><div class="wrap"><a href="/repair/">地域から探す</a><a href="/repair/tire/">タイヤ交換</a><a href="/repair/puncture/">パンク</a><a href="/repair/brake/">ブレーキ</a><a href="/guide/repair-cost/">修理費用</a><a href="/guide/rental/">レンタル</a></div></nav></header>
 <main class="wrap">
 {f'<nav class="crumbs" aria-label="パンくず">{bc_html}</nav>' if len(crumbs)>1 else ""}
 {HEAD(m)}
