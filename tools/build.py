@@ -32,17 +32,17 @@ def page_photo(path):
 
 def HEAD(m):
     h=f'<h1>{m["h1"]}</h1>\n<p class="updated">最終更新：{jdate(m["updated"])}</p>'
-    if m["path"] == "/":  # トップ：ペットのサイトと同じ「見出し＋上で選んでさがす」。写真は小さく横に（縦に伸ばさない）
+    if m["path"] == "/":  # トップ：写真と見出しの下に検索フォーム
         return f'''<section class="home-hero" aria-labelledby="home-title">
-  <div class="home-hero-copy">
-    <p class="eyebrow">WHEELCHAIR REPAIR</p>
-    <h1 id="home-title" class="catch">車いすが壊れたら<br><em>来てくれる</em><br>修理業者を</h1>
+  <div class="home-hero-banner">
+    <figure class="home-hero-media">
+      <img src="/assets/photos/home-hero.webp" srcset="/assets/photos/home-hero-small.webp 480w, /assets/photos/home-hero.webp 960w" sizes="(min-width: 860px) 560px, 76vw" alt="" fetchpriority="high">
+    </figure>
+    <div class="home-hero-copy">
+      <h1 id="home-title" class="catch">車いすが壊れたら<br><em>出張修理</em>を探す</h1>
+    </div>
   </div>
-  <figure class="home-hero-media">
-    <img src="/assets/photos/home-hero-small.webp" srcset="/assets/photos/home-hero-small.webp 480w, /assets/photos/home-hero.webp 960w" sizes="(min-width: 700px) 310px, 128px" alt="" fetchpriority="high">
-    <figcaption>イメージ写真</figcaption>
-  </figure>
-  <p class="lead">困っていることと地域を選ぶだけ。自宅まで来てくれる出張修理業者に、そのまま電話・メールで相談できます。</p>
+  <p class="lead">症状と地域を選んで、近くの修理業者に電話・メールで相談。</p>
   <div class="home-hero-search"><!--search--></div>
   <ul class="pills"><li>公式サイトで確認した情報</li><li>出張費・対応機種を比較</li><li>無料・登録不要</li></ul>
 </section>'''
@@ -54,7 +54,6 @@ def HEAD(m):
   <div class="page-heading-copy">{h}{lead}</div>
   <figure class="page-heading-photo">
     <img src="/assets/photos/{name}.webp" width="{width}" height="{height}" style="max-width:100%;height:auto" alt="" decoding="async">
-    <figcaption>イメージ写真</figcaption>
   </figure>
 </div>'''
 
@@ -81,10 +80,10 @@ def wrap(m,body):
 <meta property="og:url" content="{BASE}{m["path"]}">
 <meta property="og:site_name" content="車いす修理ナビ">
 <meta property="og:image" content="{page_image}">
-<style>.home-hero-media img{{display:block;width:100%;max-height:138px;object-fit:cover;height:auto}}.home-guide-card img{{max-width:100%;height:auto}}.page-heading-photo{{max-width:204px}}@media(min-width:700px){{.home-hero-media img{{max-height:230px}}}}</style>
+<style>.home-hero-media img{{display:block;width:100%;height:auto;max-height:220px;object-fit:cover}}.home-guide-card img,.page-heading-photo img{{max-width:100%;height:auto}}.page-heading-photo{{max-width:270px}}@media(min-width:700px){{.home-hero-media img{{max-height:320px}}}}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&display=swap">
-<link rel="stylesheet" href="/assets/style.css?v=20261201-round">
+<link rel="stylesheet" href="/assets/style.css?v=20261201-feature">
 <script src="/assets/ga.js" defer></script>
 <script src="/assets/search.js?v=20261201" defer></script>
 <script type="application/ld+json">{json.dumps(bc_ld,ensure_ascii=False)}</script>
