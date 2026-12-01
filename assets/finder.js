@@ -127,6 +127,7 @@
     var where = q.pref + (q.city ? q.city : "");
     var page = DATA.pages[q.pref];
     var h = '<h2 id="results">' + esc(where) + "で条件に合いそうな出張修理業者（" + main.length + "社）</h2>";
+    h += reqBox(q, main.concat(maybe));
     if (main.length) {
       h += '<p class="f-sum">合う点が多い順に並べています。<strong>オレンジの項目</strong>は公式サイトでは分からなかったことなので、電話で確かめてください。</p>';
       h += main.map(function (m, i) { return block(m.x, m.j, i); }).join("");
@@ -146,7 +147,66 @@
       (page ? ' <a href="' + page + '">' + esc(q.pref) + "の業者一覧を見る</a>" : ' <a href="/repair/other-areas/">その他の地域の業者一覧</a>') + "</p>";
     out.innerHTML = h;
     out.querySelectorAll(".provider").forEach(function (el) { el.removeAttribute("id"); });
+    bindReq(q);
     return main.length;
+  }
+
+  // ── メールでまとめて相談する（gas/Code.gs が受け付ける）。連絡先は、受けてくれた1社にだけ伝わる
+  var API = form.dataset.api || "", CANDS = [];
+  function reqBox(q, list) {
+    if (!API) return "";
+    CANDS = list.filter(function (m) { return m.x.e; }).map(function (m) { return m.x.s; }).slice(0, 9);
+    if (!CANDS.length) return '<p class="f-sum rq-none">この条件では、メールで相談を受け付けられる業者がまだありません。下の業者に電話で直接お問い合わせください。</p>';
+    var n = Math.min(CANDS.length, 3);
+    return '<details class="rq" id="rq"><summary><b>電話が苦手なら：まとめてメールで相談する（無料）</b>' +
+      '<span>合う業者' + n + '社に、お名前と連絡先を伏せて相談を送ります。受けてくれた1社だけから連絡が来ます。</span></summary>' +
+      '<form class="rq-form" novalidate>' +
+      '<label>お名前<input name="name" autocomplete="name" required maxlength="60"></label>' +
+      '<label>電話番号<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="20" placeholder="例：090-1234-5678"></label>' +
+      '<label>メールアドレス<small>（結果をお知らせします）</small><input name="email" type="email" autocomplete="email" required maxlength="120"></label>' +
+      '<label>来てほしい住所<small>（番地まで）</small><input name="address" autocomplete="street-address" required maxlength="200" value="' + esc(q.pref + (q.city || "")) + '"></label>' +
+      '<label>来てほしい日時<small>（任意）</small><input name="wish" maxlength="200" placeholder="例：12月3日の午前、平日の夕方ならいつでも"></label>' +
+      '<label>車いすのメーカー・機種<small>（任意・わかれば）</small><input name="maker" maxlength="100" placeholder="例：カワムラサイクル KA822"></label>' +
+      '<label>症状のくわしい内容<small>（任意）</small><textarea name="detail" rows="3" maxlength="1000" placeholder="例：右の後ろのタイヤが、空気を入れても1日でぺたんこになる"></textarea></label>' +
+      '<label class="rq-hp" aria-hidden="true">website<input name="website" tabindex="-1" autocomplete="off"></label>' +
+      '<label class="rq-agree"><input type="checkbox" name="agree" required> お名前・電話番号・メール・住所は、<b>受けてくれた1社にだけ</b>伝えることに同意します（<a href="/privacy/" target="_blank">個人情報の取り扱い</a>）</label>' +
+      '<button type="submit" class="btn btn-go rq-go">' + n + '社に相談を送る</button>' +
+      '<p class="f-note">業者に送るのは、地域（市区町村まで）・車いすの種類・困っていること・日時・症状だけです。' +
+      '返事がない業者があれば、時間をおいて次の業者にもお声がけします（最大' + CANDS.length + '社）。料金・来られる日時は業者と直接ご確認ください。</p>' +
+      '<p class="rq-msg" role="status"></p></form></details>';
+  }
+  function bindReq(q) {
+    var box = out.querySelector("#rq"); if (!box) return;
+    var f = box.querySelector("form"), msg = box.querySelector(".rq-msg"), b = f.querySelector("button");
+    box.addEventListener("toggle", function () { if (box.open && window.gtag) gtag("event", "request_open", { pref: q.pref }); });
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var g = function (k) { return (f.elements[k].value || "").trim(); };
+      var bad = ["name", "phone", "email", "address"].filter(function (k) { return !f.elements[k].checkValidity() || !g(k); })[0];
+      if (bad) { f.elements[bad].focus(); msg.textContent = "入力していない項目があります。"; return; }
+      if (g("phone").replace(/\D/g, "").length < 10) { f.elements.phone.focus(); msg.textContent = "電話番号を市外局番から入れてください。"; return; }
+      if (!f.elements.agree.checked) { f.elements.agree.focus(); msg.textContent = "同意のチェックを入れてください。"; return; }
+      var u = new URLSearchParams();
+      ["pref", "city", "type", "when"].forEach(function (k) { if (q[k]) u.set(k, q[k]); });
+      if (q.needs.length) u.set("need", q.needs.join(","));
+      var body = { a: "submit", pref: q.pref, city: q.city, type: q.type, needs: q.needs, when: q.when, cands: CANDS,
+        name: g("name"), phone: g("phone"), email: g("email"), address: g("address"), wish: g("wish"), maker: g("maker"),
+        detail: g("detail"), website: g("website"), agree: true, query: u.toString() };
+      b.disabled = true; msg.textContent = "送っています…";
+      fetch(API, { method: "POST", body: JSON.stringify(body) }).then(function (r) { return r.json(); }).then(function (r) {
+        if (!r.ok) throw r;
+        if (window.gtag) gtag("event", "request_submit", { pref: q.pref, wc_type: q.type, when: q.when, sent: r.sent });
+        box.innerHTML = '<div class="answer rq-done"><p><strong>受け付けました（受付番号 ' + esc(r.id) + '）</strong></p>' +
+          "<p>" + r.sent + "社に、お名前と連絡先を伏せて相談を送りました。受けてくれる業者が決まったら、メールでお知らせします（迷惑メールのフォルダもご確認ください）。</p>" +
+          "<p>お急ぎのときは、下の業者に電話で直接たずねてもかまいません。</p></div>";
+        box.open = true;
+      }).catch(function (r) {
+        b.disabled = false;
+        var why = { email: "メールアドレスをご確認ください。", phone: "電話番号をご確認ください。", too_many: "今日はこれ以上送れません。下の電話ボタンからお問い合わせください。",
+          no_candidates: "メールで受け付けられる業者が見つかりませんでした。下の電話ボタンからお問い合わせください。" }[r && r.error];
+        msg.textContent = why || "送れませんでした。時間をおいてもう一度お試しいただくか、下の電話ボタンからお問い合わせください。";
+      });
+    });
   }
 
   function query() { return { pref: pref.value, city: city.hidden ? "" : city.value, type: val("type"), needs: vals("need"), when: val("when") }; }

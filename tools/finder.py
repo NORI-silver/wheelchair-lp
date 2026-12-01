@@ -72,6 +72,8 @@ def build(root):
             "a": [[a[0], a[1], a[2], 1 if a[3] == "main" else 0] for a in e["a"]],
             "p": levels(p, "products"), "r": levels(p, "repairs"), "c": levels(p, "conditions"),
             "h": areas.card(dict(p, area_reason=area), local=False),
+            # 公開しているメールアドレス（カードの「メールする」と同じ）。修理の依頼の受付（gas/Code.gs）が送り先に使う
+            **({"e": p["email"]} if p.get("email") else {}),
         })
     out.sort(key=lambda x: x["n"])
 
@@ -97,6 +99,9 @@ def build(root):
     (root / "assets" / "finder.json").write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")) + "\n")
 
 
+# 修理の依頼の受付（gas/Code.gs を Apps Script のウェブアプリとして公開したURL）。空のあいだは「メールで相談する」を出さない
+REQUEST_API = ""
+
 TYPES = [("manual", "手動の車いす"), ("electric", "電動車いす"), ("scooter", "シニアカー（電動カート）"), ("unknown", "わからない")]
 NEEDS = [("puncture", "パンク・空気が抜ける"), ("tire", "タイヤがすり減った・交換したい"), ("brake", "ブレーキが効かない"),
          ("caster", "前輪（キャスター）がガタつく"), ("power", "電動が動かない・バッテリー"), ("seat", "座面・背もたれ"),
@@ -112,7 +117,7 @@ def form(root):
 
     def pills(name, opts, first=None, kind="radio"):
         return "".join(f'<label class="f-pill"><input type="{kind}" name="{name}" value="{k}"{" checked" if k == first else ""}><span>{v}</span></label>' for k, v in opts)
-    return f'''<form class="finder" id="finder" action="/repair/" aria-label="条件を入れて修理業者をさがす">
+    return f'''<form class="finder" id="finder" action="/repair/"{f' data-api="{REQUEST_API}"' if REQUEST_API else ""} aria-label="条件を入れて修理業者をさがす">
 <fieldset class="f-step"><legend><b>1</b>お住まいの地域</legend>
 <div class="f-row"><select id="fPref" name="pref" required aria-label="都道府県"><option value="">都道府県を選ぶ</option>{po}</select>
 <select id="fCity" name="city" aria-label="市区町村" hidden><option value="">市区町村（一覧にない・わからない）</option></select></div></fieldset>
@@ -120,7 +125,7 @@ def form(root):
 <fieldset class="f-step"><legend><b>3</b>困っていること<small>（いくつでも）</small></legend><div class="f-pills">{pills("need", NEEDS, "puncture", "checkbox")}</div></fieldset>
 <fieldset class="f-step"><legend><b>4</b>いつ来てほしい？</legend><div class="f-pills">{pills("when", WHEN, "soon")}</div></fieldset>
 <button type="submit" class="btn btn-go">合う修理業者を表示する</button>
-<p class="f-note">名前や電話番号の入力はいりません。選んだ内容はどこにも送られません。</p>
+<p class="f-note">さがすだけなら名前や電話番号の入力はいりません。選んだ内容はどこにも送られません。</p>
 </form>
 <noscript><p><a href="/repair/">地域から出張修理業者を探す</a></p></noscript>
 <div id="finderResults" class="f-results" aria-live="polite"></div>'''
