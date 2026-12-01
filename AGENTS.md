@@ -24,3 +24,4 @@
 - 事業者への連絡・外部への送信・本番データの削除など、元に戻せないことは Nori さんの「やって」を待つ。
 - 掲載情報は推定であることを明記し、対応可否・到着時刻・料金は事業者に確認するよう案内する。
 - `CNAME`・`.nojekyll` は GitHub Pages 用なので消さない。
+- 修理の依頼をメールで業者に送る仕組み（`gas/Code.gs`・`/go/`・`docs/request-setup.md`）は、`SEND_TO_PROVIDERS` を Nori さんの「業者に送ってOK」なしに true にしない。`gas/Code.gs` を直したら「Apps Script への貼り直しが必要です」と伝える。テストは `node tests/request_gas.test.cjs`。

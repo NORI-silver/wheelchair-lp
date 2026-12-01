@@ -83,10 +83,10 @@ def wrap(m,body):
 <style>.home-hero-media img{{display:block;width:100%;height:auto;max-height:220px;object-fit:cover}}.home-guide-card img,.page-heading-photo img{{max-width:100%;height:auto}}.page-heading-photo{{max-width:270px}}@media(min-width:700px){{.home-hero-media img{{max-height:320px}}}}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&display=swap">
-<link rel="stylesheet" href="/assets/style.css?v=20261201-finder2">
+<link rel="stylesheet" href="/assets/style.css?v=20261201-rq">
 <script src="/assets/ga.js" defer></script>
 <script src="/assets/search.js?v=20261201" defer></script>
-{'<script src="/assets/finder.js?v=20261201b" defer></script>' if m["path"] == "/" else ""}
+{'<script src="/assets/finder.js?v=20261201-rq" defer></script>' if m["path"] == "/" else ""}
 <script type="application/ld+json">{json.dumps(bc_ld,ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(art_ld,ensure_ascii=False)}</script>
 </head>
@@ -111,7 +111,7 @@ def wrap(m,body):
 <p>掲載している事業者の情報は、各社の公式サイトなどで確認した時点のものです。対応可否・料金・来られる日時は、必ず事業者に直接ご確認ください。誤りの訂正は運営までお知らせください。</p>
 <p>提携している事業者からは、紹介手数料を受け取ることがあります。提携事業者には「提携事業者（紹介手数料あり）」と表示し、掲載する情報の正確さの基準はすべての事業者で同じです。</p>
 {BRAND}
-<p><a href="/about/">運営者情報</a> ／ <a href="/partner/">修理事業者の方へ（掲載・提携）</a></p>
+<p><a href="/about/">運営者情報</a> ／ <a href="/privacy/">個人情報の取り扱い</a> ／ <a href="/partner/">修理事業者の方へ（掲載・提携）</a></p>
 </div></footer>
 {DOCK if m.get("dock") else ""}
 </body>
@@ -134,7 +134,7 @@ def build():
         body=RENT.sub(lambda x: rentals.rentals_for(root,x.group(1).split(",")),body)
         out=root/m["path"].strip("/")/"index.html" if m["path"]!="/" else root/"index.html"
         out.parent.mkdir(parents=True,exist_ok=True)
-        out.write_text(wrap(m,body).replace("<!--search-->",SB).replace("<!--finder-->",FB))
+        out.write_text(wrap(m,body).replace("<!--search-->",SB).replace("<!--finder-->",FB).replace("%%REQUEST_API%%",finder.REQUEST_API))
         if not m.get("noindex"):
             urls.append((m["path"],m["updated"]))
         print("built",out.relative_to(root))
