@@ -4,7 +4,7 @@ const fs = require('fs'), vm = require('vm'), crypto = require('crypto'), path =
 const root = path.join(__dirname, '..');
 const finder = JSON.parse(fs.readFileSync(path.join(root, 'assets/finder.json'), 'utf8'));
 
-function makeEnv() {
+function makeEnv(standalone) {
   const sheets = {}, mails = [], props = {}, cache = {};
   function Sheet(name) { this.name = name; this.rows = []; }
   Sheet.prototype = {
@@ -23,9 +23,11 @@ function makeEnv() {
       };
     }
   };
-  const ss = { getSheetByName: n => sheets[n] || null, insertSheet: n => (sheets[n] = new Sheet(n)), getUrl: () => 'https://docs.google.com/x' };
+  const ss = { getId: () => 'sheet-1', getSheetByName: n => sheets[n] || null, insertSheet: n => (sheets[n] = new Sheet(n)), getUrl: () => 'https://docs.google.com/x' };
   const ctx = {
-    SpreadsheetApp: { getActive: () => ss },
+    SpreadsheetApp: standalone
+      ? { getActive: () => null, create: () => (ss.created = (ss.created || 0) + 1, ss), openById: id => (assert.equal(id, 'sheet-1'), ss) }
+      : { getActive: () => ss },
     MailApp: { sendEmail: m => mails.push(m), getRemainingDailyQuota: () => 100 },
     PropertiesService: { getScriptProperties: () => ({ getProperty: k => props[k] || null, setProperty: (k, v) => props[k] = v }) },
     Session: { getEffectiveUser: () => ({ getEmail: () => 'admin@example.com' }) },
@@ -48,7 +50,7 @@ function makeEnv() {
   ctx.setup();
   const post = b => ctx.doPost({ postData: { contents: JSON.stringify(b) } }).body;
   const get = q => ctx.doGet({ parameter: q }).body;
-  return { ctx, sheets, mails, post, get };
+  return { ctx, sheets, mails, post, get, props, ss };
 }
 function linkParams(body) { const m = /\/go\/\?id=([^&]+)&p=([^&]+)&t=([\w-]+)/.exec(body); return { id: decodeURIComponent(m[1]), p: decodeURIComponent(m[2]), t: m[3] }; }
 
@@ -131,4 +133,8 @@ const t2 = E.ctx.addOpenMinutes_(new Date('2026-12-01T18:30:00+09:00'), 60);
 assert.equal(t2.toISOString(), new Date('2026-12-02T09:30:00+09:00').toISOString());
 // 機械の送信（見えない欄に入力）は何もしない
 const n0 = E.mails.length; E.post(Object.assign({}, base, { website: 'x' })); assert.equal(E.mails.length, n0);
-console.log('ok: 依頼の受付の流れ（7項目）');
+// 8. 単独の Apps Script（シートから開いていない）でも、setup でシートを1回だけ作って使い続ける
+const S = makeEnv(true);
+assert.equal(S.props.SHEET_ID, 'sheet-1'); S.ctx.setup(); assert.equal(S.ss.created, 1);
+assert(S.post(base).ok, '単独の Apps Script でも受付できる'); assert(S.sheets['依頼'].rows.length === 2);
+console.log('ok: 依頼の受付の流れ（8項目）');
