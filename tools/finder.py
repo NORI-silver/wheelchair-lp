@@ -63,10 +63,10 @@ def build(root):
                 return f"{pref}全域"
             if cs:
                 return pref + "（" + "、".join(cs[:10]) + (f" ほか{len(cs) - 10}か所" if len(cs) > 10 else "") + "）"
-            return f"{pref}（対応地域は要確認）"
+            return f"{pref}（対応地域は公開されていません）"
         area = "・".join(cov(a) for a in e["a"])
         if e["g"] != "main":
-            area += "。出張できるか・対応地域は公式サイトで確かめきれていません（要確認）"
+            area += "。出張の有無・対応地域は公開されていません"
         out.append({
             "s": slug, "n": p["name"], "g": e["g"], "pt": 1 if p.get("partner") else 0,
             "a": [[a[0], a[1], a[2], 1 if a[3] == "main" else 0] for a in e["a"]],

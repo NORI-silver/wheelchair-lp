@@ -2,7 +2,7 @@
    assets/finder.json（公開情報だけ）をブラウザで照合して、合う順に各社カードを出す。入力内容はどこにも送らない
    （GA には選んだ項目の種類だけを送る。名前・電話番号などは聞かない）。
    順番の決め方：対応地域（市区町村を名指し＞都道府県全域）、車いすの種類・修理内容・当日/土日対応を公式サイトに明記しているか、提携事業者。
-   はっきり「対応しない」と書いてある業者は出さない。書いていないだけの項目は「要確認」として表示する。 */
+   はっきり「対応しない」と書いてある業者は出さない。書いていないだけの項目は「記載なし」として表示する。 */
 (function () {
   var form = document.getElementById("finder");
   if (!form) return;
@@ -117,7 +117,7 @@
       var j = judge(x, q);
       if (j) (x.g === "main" && x.a.some(function (a) { return a[0] === q.pref && a[3]; }) ? main : maybe).push({ x: x, j: j });
     });
-    // 全国の窓口（販売店・メーカー経由）は「要確認」の最後に
+    // 全国の窓口（販売店・メーカー経由）は「公開していない業者」の最後に
     DATA.providers.forEach(function (x) {
       if (x.a.some(function (a) { return a[0] === "全国"; }) && !maybe.some(function (m) { return m.x === x; }) && !main.some(function (m) { return m.x === x; }))
         maybe.push({ x: x, j: { score: -99, ok: ["全国の販売店・メーカー窓口から受付"], ask: ["ご自宅の地域に来てもらえるか"] } });
@@ -133,12 +133,12 @@
       h += main.map(function (m, i) { return block(m.x, m.j, i); }).join("");
     } else {
       h += '<div class="answer"><p><strong>この条件で、出張修理を確かめられた業者はまだ見つかっていません。</strong></p>' +
-        '<p>下の「要確認」の業者に直接たずねるか、条件を「わからない」「急がない」に変えてもう一度さがしてください。' +
+        '<p>下の「出張の有無を公開していない業者」に直接たずねるか、条件を「わからない」「急がない」に変えてもう一度さがしてください。' +
         '介護保険のレンタルや補装具の車いすなら、<a href="/guide/broken-wheelchair/">最初に連絡する先</a>が別にあります。</p></div>';
     }
     if (maybe.length) {
-      h += '<details class="f-maybe"' + (main.length ? "" : " open") + "><summary>ほかに対応の可能性がある業者（要確認・" + maybe.length + "社）</summary>" +
-        '<p class="f-sum">車いすの修理はしていますが、出張できるか・対応地域が公式サイトだけでは確かめきれなかった業者です。</p>' +
+      h += '<details class="f-maybe"' + (main.length ? "" : " open") + "><summary>出張の有無・対応地域を公開していない業者（" + maybe.length + "社）</summary>" +
+        '<p class="f-sum">車いすの修理はしていますが、出張できるか・対応地域を公式サイトなどで公開していない業者です。電話で聞いてみてください。</p>' +
         maybe.map(function (m, i) { return block(m.x, m.j, i); }).join("") + "</details>";
     }
     h += '<div class="tell"><strong>電話・問い合わせで伝えること</strong><ul><li>車いすのメーカー・機種名（手動か電動か）</li>' +
