@@ -2,7 +2,7 @@
    assets/finder.json（公開情報だけ）をブラウザで照合して、合う順に各社カードを出す。入力内容はどこにも送らない
    （GA には選んだ項目の種類だけを送る。名前・電話番号などは聞かない）。
    順番の決め方：対応地域（市区町村を名指し＞都道府県全域）、車いすの種類・修理内容・当日/土日対応を公式サイトに明記しているか、提携事業者。
-   はっきり「対応しない」と書いてある業者は出さない。書いていないだけの項目は「記載なし」として表示する。 */
+   はっきり「対応しない」と書いてある業者は出さない。書いていないだけの項目は「電話で確かめること」に入れる。 */
 (function () {
   var form = document.getElementById("finder");
   if (!form) return;
@@ -64,7 +64,7 @@
       if (p[key] === "no") return null;
       if (p[key] === "yes") { score += 22; ok.push(name + "に対応"); }
       else if (q.type === "scooter" && p.electric_wheelchair === "yes") { score += 8; ok.push("電動車いすに対応"); ask.push("シニアカーも見てもらえるか"); }
-      else { score -= 15; ask.push(name + "を見てもらえるか（公式サイトに記載なし）"); }
+      else { score -= 15; ask.push(name + "を見てもらえるか"); }
     } else if (q.type === "manual") {
       if (p.manual_wheelchair === "no") return null;
       if (p.manual_wheelchair === "yes") score += 6;
@@ -82,7 +82,7 @@
     score += hit.length * 22 - refuse.length * 30;
     var lab = function (k) { return NEED_LABEL[k]; };
     if (hit.length) ok.push(hit.map(lab).join("・") + "の記載あり" + (sel.length > 1 ? "（" + hit.length + "/" + sel.length + "）" : ""));
-    if (miss.length) ask.push(miss.map(lab).join("・") + "ができるか（公式サイトに記載なし）");
+    if (miss.length) ask.push(miss.map(lab).join("・") + "ができるか");
     if (refuse.length) ask.push(refuse.map(lab).join("・") + "はしないと記載あり");
 
     if (q.when === "today") {
