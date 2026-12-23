@@ -9,7 +9,7 @@ E = html.escape
 CONTACT = {"phone": "電話", "web_form": "フォーム", "email": "メール", "fax": "FAX", "line": "LINE"}
 KEY_COND = [("onsite", "出張修理"), ("individual", "個人宅"), ("same_day", "当日対応"), ("weekend", "土日対応"),
             ("other_store", "他店購入品"), ("any_maker", "メーカー不問")]
-MARK = {"yes": "○", "conditional": "△", "no": "×", None: "要確認", "unknown": "要確認"}
+MARK = {"yes": "○", "conditional": "△", "no": "×", None: "記載なし", "unknown": "記載なし"}
 
 
 def yen(n):
@@ -29,8 +29,8 @@ def fee_text(p, local=True):
         t = "無料" if f["min"] == 0 and (f["max"] or 0) == 0 else (yen(f["min"]) if f["min"] == f["max"] else f"{yen(f['min'])}〜{yen(f['max'])}")
         return t + (f"（料金表の区分{E(f['zone'])}）" if f.get("zone") else "")
     if p.get("travel_fee_notes"):
-        return E(p["travel_fee_notes"][0]) + ("（この地域の金額は要確認）" if local else "")
-    return "公式サイトに記載なし（要確認）"
+        return E(p["travel_fee_notes"][0]) + ("（この地域の金額は記載なし）" if local else "")
+    return "公式サイトに記載なし"
 
 
 PARTNER_LABEL = "提携事業者（紹介手数料あり）"
@@ -111,18 +111,18 @@ def card(p, local=True):
     """各社カード。全社で同じ項目を同じ順に出し（情報がなければ「記載なし」）、強みは上にチップで足す。"""
     prods = [c["label"] for c in p["products"] if c["level"] == "yes"]
     reps = [c["label"] for c in p["repairs"] if c["level"] == "yes"]
-    conds = " ／ ".join(f"{lab}{MARK.get(cap(p, 'conditions', code), '要確認')}" for code, lab in KEY_COND)
+    conds = " ／ ".join(f"{lab}{MARK.get(cap(p, 'conditions', code), '記載なし')}" for code, lab in KEY_COND)
     methods = "・".join(CONTACT.get(m, m) for m in p.get("contact_methods", []))
     prices = "<br>".join(f"{E(x['item'] or '')}：{yen(x['price_jpy'])}{'（出張費込み）' if x.get('includes_travel') else ''}"
                          for x in p.get("price_items", [])[:4] if x.get("price_jpy"))
     src = p["sources"][0]["url"] if p.get("sources") else p.get("website")
     area = (p.get("area_reason") or "").removeprefix("対応地域：")
     rows = [
-        ("対応地域", E(area) if area else "要確認"),
+        ("対応地域", E(area) if area else "公式サイトに記載なし"),
         ("この地域への出張費" if local else "出張費", fee_text(p, local)),
         ("料金の例", prices or "公式サイトに記載なし（要見積もり）"),
         ("料金の税表示", E(p.get("tax_basis") or "記載なし")),
-        ("対応する車いす", "、".join(prods) or "要確認"),
+        ("対応する車いす", "、".join(prods) or "公式サイトに記載なし"),
         ("修理内容（記載あり）", "、".join(reps) or "公式サイトに詳しい記載なし"),
         ("対応条件", conds),
         ("営業時間", E(p.get("hours_text") or "公式サイトに記載なし")),
@@ -164,7 +164,7 @@ def city_page(c, all_cities):
 {filter_bar()}
 {"".join(card(p) for p in partner_first(ps))}
 
-<h2>ほかに対応の可能性がある業者（要確認）</h2>
+<h2>出張の有無・対応地域を公開していない業者</h2>
 <p>対応地域や出張の可否が公式サイトだけでは確かめきれなかった業者です。</p>
 <ul>{confirm or "<li>現在ありません</li>"}</ul>
 
@@ -226,16 +226,16 @@ def pref_page(pf, all_cities):
 
 
 def confirm_block(ps, pref):
-    """都道府県ページの「要確認」：車いすの修理はしているが、出張・対応地域を公式サイトだけでは確かめきれない業者。"""
+    """都道府県ページの「出張・対応地域を公開していない業者」：車いすの修理はしているが、出張・対応地域を公式サイトだけでは確かめきれない業者。"""
     if not ps:
         return ""
     def cov(p):
         cs = p.get("cities") or []
         if cs:
             return "対応地域：" + E("、".join(cs[:8])) + (f" ほか{len(cs) - 8}か所" if len(cs) > 8 else "")
-        return f"所在地：{E(p.get('address_text') or pref)}（対応地域は要確認）"
+        return f"所在地：{E(p.get('address_text') or pref)}（対応地域は公開されていません）"
     rows = "".join(f'<li><strong>{E(p["name"])}</strong>（{cov(p)}）{actions(p, short=True)}</li>' for p in sorted(ps, key=lambda p: p["name"]))
-    return (f'<h2>ほかに対応の可能性がある業者（要確認）</h2>'
+    return (f'<h2>出張の有無・対応地域を公開していない業者</h2>'
             f'<p>車いすの修理をしていますが、出張できるかや対応地域が、公式サイト・車いす安全整備士の名簿・車いすメーカーの修理窓口一覧・市の補装具業者一覧だけでは確かめきれなかった業者です。依頼の前に必ず電話で確かめてください。</p>'
             f'<ul class="confirm">{rows}</ul>')
 
@@ -257,15 +257,15 @@ def other_page(data):
         for p in sorted(g["providers"], key=lambda p: (not p.get("onsite_confirmed"), p["name"])):
             cs = p.get("cities") or []
             area = ("対応地域：" + E("、".join(cs[:10])) + (f" ほか{len(cs) - 10}か所" if len(cs) > 10 else "")) if cs else (
-                "対応地域：全国（販売店・メーカー窓口経由）" if g["prefecture"] == "全国" else f"所在地：{E(p.get('address_text') or g['prefecture'])}（対応地域は要確認）")
-            note = "" if p.get("onsite_confirmed") else "。出張できるかは公式サイトで確かめきれていません（要確認）"
-            if not p.get("onsite_confirmed"):  # 推定の「出張○」は出さず「要確認」にする
+                "対応地域：全国（販売店・メーカー窓口経由）" if g["prefecture"] == "全国" else f"所在地：{E(p.get('address_text') or g['prefecture'])}（対応地域は公開されていません）")
+            note = "" if p.get("onsite_confirmed") else "。出張の有無は公開されていません"
+            if not p.get("onsite_confirmed"):  # 推定の「出張○」は出さず「記載なし」にする
                 p = dict(p, conditions=[dict(c, level="unknown") if c["code"] == "onsite" else c for c in p["conditions"]])
             cards += card(dict(p, area_reason=area + note), local=False)
         secs += f'<h2 id="r-{i}">{E(g["prefecture"])}の車いす修理</h2>{cards}'
     body = f'''<div class="answer">
 <p><strong>{E(covered)}以外で、車いすの修理をしている業者を{len(names)}社のせています（{n_pref}道府県）。</strong></p>
-<p>まだ調べ始めたばかりの地域です。出張できるかが確かめきれていない業者には「要確認」と書いています。お近くに業者がない場合は<a href="/guide/broken-wheelchair/">車いすが壊れたときの依頼先</a>や<a href="/guide/bicycle-shop/">自転車屋さんに頼むとき</a>もご覧ください。</p>
+<p>まだ調べ始めたばかりの地域です。公式サイトなどに書かれていないことは「記載なし」と書いています。お近くに業者がない場合は<a href="/guide/broken-wheelchair/">車いすが壊れたときの依頼先</a>や<a href="/guide/bicycle-shop/">自転車屋さんに頼むとき</a>もご覧ください。</p>
 </div>
 <ul class="tiles">{toc}</ul>
 <p class="note">各社の公式サイトや、車いす安全整備士の有資格者名簿、車いすメーカーが公開している修理窓口の一覧、市の補装具業者一覧（出典の欄）で確認した情報です（最終確認日は各社の欄）。対応できるか、料金、来られる日時は、必ず電話などで直接確かめてください。</p>
@@ -301,7 +301,7 @@ def index_page(data):
 <h2>修理を問い合わせるまでの3ステップ</h2>
 <ol class="steps">
 <li><strong>自宅の地域を選ぶ。</strong>市区町村が一覧になければ、都道府県ページで各社の対応地域を確認してください。</li>
-<li><strong>条件を比べる。</strong>個人宅への出張、手動・電動の対応、修理内容、出張費を各社の欄で確認します。「要確認」の項目は直接問い合わせてください。</li>
+<li><strong>条件を比べる。</strong>個人宅への出張、手動・電動の対応、修理内容、出張費を各社の欄で確認します。「記載なし」の項目は直接問い合わせてください。</li>
 <li><strong>電話・公式サイトから相談する。</strong>メーカー・機種名、故障の症状、市区町村、希望日時を伝え、対応可否・修理代と出張費の総額・来られる日時を確かめてから依頼してください。</li>
 </ol>
 <p>出張対応地域や料金の条件は各社で異なります。たとえば<a href="https://bfserv.co.jp/area_prices/wheelchair/">バイシクルフィールドサービスの公式料金表</a>と<a href="https://www.ccar.tv/unit_price/index.html">オーデンの公式料金表</a>で、それぞれの条件を確認できます（2026年11月3日確認）。</p>
