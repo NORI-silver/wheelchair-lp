@@ -4,7 +4,7 @@ const fs = require('fs'), vm = require('vm'), crypto = require('crypto'), path =
 const root = path.join(__dirname, '..');
 const finder = JSON.parse(fs.readFileSync(path.join(root, 'assets/finder.json'), 'utf8'));
 
-function makeEnv(standalone) {
+function makeEnv(standalone, live) {
   const sheets = {}, mails = [], props = {}, cache = {};
   function Sheet(name) { this.name = name; this.rows = []; }
   Sheet.prototype = {
@@ -47,6 +47,7 @@ function makeEnv(standalone) {
   };
   vm.createContext(ctx);
   vm.runInContext(fs.readFileSync(path.join(root, 'gas/Code.gs'), 'utf8'), ctx);
+  ctx.CONFIG.SEND_TO_PROVIDERS = !!live; // ふだんのテストは「業者に送らない」設定で確かめる
   ctx.setup();
   const post = b => ctx.doPost({ postData: { contents: JSON.stringify(b) } }).body;
   const get = q => ctx.doGet({ parameter: q }).body;
@@ -137,4 +138,8 @@ const n0 = E.mails.length; E.post(Object.assign({}, base, { website: 'x' })); as
 const S = makeEnv(true);
 assert.equal(S.props.SHEET_ID, 'sheet-1'); S.ctx.setup(); assert.equal(S.ss.created, 1);
 assert(S.post(base).ok, '単独の Apps Script でも受付できる'); assert(S.sheets['依頼'].rows.length === 2);
-console.log('ok: 依頼の受付の流れ（8項目）');
+// 9. 本番の設定（SEND_TO_PROVIDERS: true）では業者本人のアドレスに届き、個人情報は伏せたまま
+const LV = makeEnv(false, true); LV.post(base);
+const live = LV.mails.filter(m => /【修理のご依頼】/.test(m.subject));
+assert.equal(live.length, 3); live.forEach(m => { assert.notEqual(m.to, 'admin@example.com'); assert(!m.subject.startsWith('[テスト')); assert(!m.body.includes('090-1234')); });
+console.log('ok: 依頼の受付の流れ（9項目）');

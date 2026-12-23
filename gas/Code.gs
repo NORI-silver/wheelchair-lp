@@ -28,8 +28,8 @@ var CONFIG = {
   DATA_URL: 'https://wheelchair.shiokonbu.com/assets/finder.json',
 
   // ★ 業者に本当に送るか。false のあいだは、業者あてのメールはすべて運営者に届く（業者には届かない）
-  //   Nori さんの「業者に送ってOK」をもらってから true にする（2026-11-08 からメール配信は保留中）
-  SEND_TO_PROVIDERS: false,
+  //   2026-12-23 Nori さん「業者に送ってOK」（試しの依頼 R261223-0001 で確認ずみ）→ true
+  SEND_TO_PROVIDERS: true,
 
   BATCH: 3,       // 1回に声をかける業者の数
   MAX_ROUNDS: 3,  // 何回まで次の業者に回すか（3社×3回＝最大9社）
