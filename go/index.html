@@ -51,7 +51,7 @@
 </style>
 <script>
 (function () {
-  var API = "";
+  var API = "https://script.google.com/macros/s/AKfycbwzlylDn2vOkiJG_MG55-gMMoJAz8chWToic-kpK0gy7GFSL-Ev4mqP5KUnQcgQbGG7/exec";
   var box = document.getElementById("go"), q = new URLSearchParams(location.search);
   var S = {}; try { S = JSON.parse(sessionStorage.getItem("wcGo") || "{}"); } catch (x) {}
   if (q.get("id")) S = { id: q.get("id"), p: q.get("p"), t: q.get("t") };

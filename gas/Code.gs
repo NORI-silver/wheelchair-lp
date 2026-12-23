@@ -60,7 +60,7 @@ var WHEN_TX = { today: '今日中に', soon: '2〜3日のうちに', weekend: '�
 
 // ───────── はじめの1回：シート・時計の仕掛けを用意する（Apps Script の画面で setup を選んで ▶実行）
 function setup() {
-  var ss = SpreadsheetApp.getActive();
+  var ss = ss_();
   [[SHEET_REQ, REQ_HEADERS], [SHEET_LOG, LOG_HEADERS], [SHEET_STOP, ['日時', 'メール', '業者']]].forEach(function (s) {
     var sh = ss.getSheetByName(s[0]) || ss.insertSheet(s[0]);
     sh.getRange(1, 1, 1, s[1].length).setValues([s[1]]).setFontWeight('bold');
@@ -346,7 +346,7 @@ function adminText_(r) {
   var dir = directory_(), nm = function (s) { return (dir[s] || {}).n || s; };
   return reqLines_(r) + '\n\n状態：' + r.v['状態'] + '\n候補：' + list_(r.v['候補']).map(nm).join('、') +
     '\n送った：' + list_(r.v['送った業者']).map(nm).join('、') + '\n断った：' + list_(r.v['断った業者']).map(nm).join('、') +
-    '\n受けた：' + (r.v['受けた業者'] ? nm(r.v['受けた業者']) : '—') + '\n\nシート：' + SpreadsheetApp.getActive().getUrl();
+    '\n受けた：' + (r.v['受けた業者'] ? nm(r.v['受けた業者']) : '—') + '\n\nシート：' + ss_().getUrl();
 }
 function waitText_(r) {
   var m = CONFIG.WAIT_MIN[whenKey_(r)] || 120;
@@ -422,8 +422,17 @@ function addOpenMinutes_(start, min) {
 function jst_(ymd, hour) { return new Date(ymd + 'T' + ('0' + hour).slice(-2) + ':00:00+09:00'); }
 
 // ───────── シートの読み書き
+// スプレッドシートから開いた Apps Script ならそのシート。単独の Apps Script なら、
+// はじめの setup で「車いす修理の依頼」を作り、その ID をスクリプト プロパティ SHEET_ID に入れて使う
+function ss_() {
+  var pr = PropertiesService.getScriptProperties(), id = pr.getProperty('SHEET_ID');
+  if (id) return SpreadsheetApp.openById(id);
+  var ss = SpreadsheetApp.getActive();
+  if (!ss) { ss = SpreadsheetApp.create(CONFIG.SERVICE_NAME + ' 修理の依頼'); pr.setProperty('SHEET_ID', ss.getId()); }
+  return ss;
+}
 function sheet_(name) {
-  var ss = SpreadsheetApp.getActive(), sh = ss.getSheetByName(name);
+  var ss = ss_(), sh = ss.getSheetByName(name);
   if (!sh) { setup(); sh = ss.getSheetByName(name); }
   return sh;
 }
