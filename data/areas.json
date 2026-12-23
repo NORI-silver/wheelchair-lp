@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01",
+ "generated_at": "2026-12-23",
  "cities": [
   {
    "prefecture": "千葉県",
@@ -14,10 +14,11 @@
      "phone": "080-7715-5484",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "info@cycle119.com",
      "contact_methods": [
       "phone",
-      "web_form"
+      "web_form",
+      "email"
      ],
      "hours_text": "電話 9:00-17:00（土日祝定休・不定休）",
      "area_text": "千葉県松戸市 / 千葉県流山市 / 千葉県柏市 / 千葉県市川市 / 千葉県鎌ケ谷市",
@@ -57,11 +58,15 @@
      ],
      "price_items": [],
      "credentials": [],
-     "last_verified_at": "2026-11-02",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://cycle119.com/",
-       "retrieved_at": "2026-11-02"
+       "retrieved_at": "2026-12-23"
+      },
+      {
+       "url": "https://cycle119.com/specific",
+       "retrieved_at": "2026-12-23"
       }
      ],
      "area_reason": "対応地域に千葉県松戸市を明記"
@@ -618,10 +623,11 @@
      "phone": "080-7715-5484",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "info@cycle119.com",
      "contact_methods": [
       "phone",
-      "web_form"
+      "web_form",
+      "email"
      ],
      "hours_text": "電話 9:00-17:00（土日祝定休・不定休）",
      "area_text": "千葉県松戸市 / 千葉県流山市 / 千葉県柏市 / 千葉県市川市 / 千葉県鎌ケ谷市",
@@ -661,11 +667,15 @@
      ],
      "price_items": [],
      "credentials": [],
-     "last_verified_at": "2026-11-02",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://cycle119.com/",
-       "retrieved_at": "2026-11-02"
+       "retrieved_at": "2026-12-23"
+      },
+      {
+       "url": "https://cycle119.com/specific",
+       "retrieved_at": "2026-12-23"
       }
      ],
      "area_reason": "対応地域に千葉県柏市を明記"
@@ -1311,10 +1321,11 @@
      "phone": "080-7715-5484",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "info@cycle119.com",
      "contact_methods": [
       "phone",
-      "web_form"
+      "web_form",
+      "email"
      ],
      "hours_text": "電話 9:00-17:00（土日祝定休・不定休）",
      "area_text": "千葉県松戸市 / 千葉県流山市 / 千葉県柏市 / 千葉県市川市 / 千葉県鎌ケ谷市",
@@ -1354,11 +1365,15 @@
      ],
      "price_items": [],
      "credentials": [],
-     "last_verified_at": "2026-11-02",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://cycle119.com/",
-       "retrieved_at": "2026-11-02"
+       "retrieved_at": "2026-12-23"
+      },
+      {
+       "url": "https://cycle119.com/specific",
+       "retrieved_at": "2026-12-23"
       }
      ],
      "area_reason": "対応地域に千葉県流山市を明記"
@@ -1914,10 +1929,11 @@
      "phone": "080-7715-5484",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "info@cycle119.com",
      "contact_methods": [
       "phone",
-      "web_form"
+      "web_form",
+      "email"
      ],
      "hours_text": "電話 9:00-17:00（土日祝定休・不定休）",
      "area_text": "千葉県松戸市 / 千葉県流山市 / 千葉県柏市 / 千葉県市川市 / 千葉県鎌ケ谷市",
@@ -1957,11 +1973,15 @@
      ],
      "price_items": [],
      "credentials": [],
-     "last_verified_at": "2026-11-02",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://cycle119.com/",
-       "retrieved_at": "2026-11-02"
+       "retrieved_at": "2026-12-23"
+      },
+      {
+       "url": "https://cycle119.com/specific",
+       "retrieved_at": "2026-12-23"
       }
      ],
      "area_reason": "対応地域に千葉県鎌ケ谷市を明記"
@@ -2420,9 +2440,10 @@
      "phone": null,
      "form_url": "https://cyclelab-repair.com/#contact",
      "line_url": "https://page.line.me/zmr8843a",
-     "email": null,
+     "email": "info@cyclelab-repair.com",
      "contact_methods": [
       "web_form",
+      "email",
       "line"
      ],
      "hours_text": "9:00-19:00",
@@ -2463,11 +2484,15 @@
      ],
      "price_items": [],
      "credentials": [],
-     "last_verified_at": "2026-11-02",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://www.cyclelab-repair.com/tokyo-pref",
-       "retrieved_at": "2026-11-02"
+       "retrieved_at": "2026-12-23"
+      },
+      {
+       "url": "https://cyclelab-repair.com/attention/",
+       "retrieved_at": "2026-12-23"
       }
      ],
      "area_reason": "対応地域に東京都中野区を明記"
@@ -3121,9 +3146,10 @@
      "phone": null,
      "form_url": "https://cyclelab-repair.com/#contact",
      "line_url": "https://page.line.me/zmr8843a",
-     "email": null,
+     "email": "info@cyclelab-repair.com",
      "contact_methods": [
       "web_form",
+      "email",
       "line"
      ],
      "hours_text": "9:00-19:00",
@@ -3164,11 +3190,15 @@
      ],
      "price_items": [],
      "credentials": [],
-     "last_verified_at": "2026-11-02",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://www.cyclelab-repair.com/tokyo-pref",
-       "retrieved_at": "2026-11-02"
+       "retrieved_at": "2026-12-23"
+      },
+      {
+       "url": "https://cyclelab-repair.com/attention/",
+       "retrieved_at": "2026-12-23"
       }
      ],
      "area_reason": "対応地域に東京都墨田区を明記"
@@ -5374,9 +5404,10 @@
      "phone": null,
      "form_url": "https://cyclelab-repair.com/#contact",
      "line_url": "https://page.line.me/zmr8843a",
-     "email": null,
+     "email": "info@cyclelab-repair.com",
      "contact_methods": [
       "web_form",
+      "email",
       "line"
      ],
      "hours_text": "9:00-19:00",
@@ -5417,11 +5448,15 @@
      ],
      "price_items": [],
      "credentials": [],
-     "last_verified_at": "2026-11-02",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://www.cyclelab-repair.com/tokyo-pref",
-       "retrieved_at": "2026-11-02"
+       "retrieved_at": "2026-12-23"
+      },
+      {
+       "url": "https://cyclelab-repair.com/attention/",
+       "retrieved_at": "2026-12-23"
       }
      ],
      "area_reason": "対応地域に神奈川県川崎市を明記"
@@ -6043,9 +6078,10 @@
      "phone": null,
      "form_url": "https://cyclelab-repair.com/#contact",
      "line_url": "https://page.line.me/zmr8843a",
-     "email": null,
+     "email": "info@cyclelab-repair.com",
      "contact_methods": [
       "web_form",
+      "email",
       "line"
      ],
      "hours_text": "9:00-19:00",
@@ -6086,11 +6122,15 @@
      ],
      "price_items": [],
      "credentials": [],
-     "last_verified_at": "2026-11-02",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://www.cyclelab-repair.com/tokyo-pref",
-       "retrieved_at": "2026-11-02"
+       "retrieved_at": "2026-12-23"
+      },
+      {
+       "url": "https://cyclelab-repair.com/attention/",
+       "retrieved_at": "2026-12-23"
       }
      ],
      "area_reason": "対応地域に神奈川県横浜市を明記"
@@ -6257,10 +6297,11 @@
      "phone": "080-9666-1444",
      "form_url": "https://okanojitensha.com/",
      "line_url": null,
-     "email": null,
+     "email": "info@okanojitensha.com",
      "contact_methods": [
       "phone",
       "web_form",
+      "email",
       "line"
      ],
      "hours_text": "9:00-19:00（不定休。店休日も予約可）",
@@ -6320,15 +6361,15 @@
       }
      ],
      "credentials": [],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://okanojitensha.com/",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       },
       {
        "url": "https://okanojitensha.com/2025/03/26/%E8%BB%8A%E3%81%84%E3%81%99%E3%81%AE%E3%83%91%E3%83%B3%E3%82%AF/",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "area_reason": "対応地域に神奈川県横浜市を明記"
@@ -6972,9 +7013,10 @@
      "phone": null,
      "form_url": "https://cyclelab-repair.com/#contact",
      "line_url": "https://page.line.me/zmr8843a",
-     "email": null,
+     "email": "info@cyclelab-repair.com",
      "contact_methods": [
       "web_form",
+      "email",
       "line"
      ],
      "hours_text": "9:00-19:00",
@@ -7015,11 +7057,15 @@
      ],
      "price_items": [],
      "credentials": [],
-     "last_verified_at": "2026-11-02",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://www.cyclelab-repair.com/tokyo-pref",
-       "retrieved_at": "2026-11-02"
+       "retrieved_at": "2026-12-23"
+      },
+      {
+       "url": "https://cyclelab-repair.com/attention/",
+       "retrieved_at": "2026-12-23"
       }
      ],
      "cities": [
@@ -8768,6 +8814,50 @@
      "address_text": "東京都練馬区貫井3丁目41番1号"
     },
     {
+     "slug": "kobe-hosougu-061",
+     "name": "公益財団法人鉄道弘済会 義肢装具サポートセンター",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "03-5615-3313",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "東京都荒川区南千住４－３－３"
+    },
+    {
      "slug": "foryou",
      "name": "フォーユーサービス",
      "website": "http://www.jitensha-repair.com/gyousha/tokyo.html",
@@ -9282,10 +9372,11 @@
      "phone": "080-7715-5484",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "info@cycle119.com",
      "contact_methods": [
       "phone",
-      "web_form"
+      "web_form",
+      "email"
      ],
      "hours_text": "電話 9:00-17:00（土日祝定休・不定休）",
      "area_text": "千葉県松戸市 / 千葉県流山市 / 千葉県柏市 / 千葉県市川市 / 千葉県鎌ケ谷市",
@@ -9325,11 +9416,15 @@
      ],
      "price_items": [],
      "credentials": [],
-     "last_verified_at": "2026-11-02",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://cycle119.com/",
-       "retrieved_at": "2026-11-02"
+       "retrieved_at": "2026-12-23"
+      },
+      {
+       "url": "https://cycle119.com/specific",
+       "retrieved_at": "2026-12-23"
       }
      ],
      "cities": [
@@ -9631,6 +9726,50 @@
      ],
      "cities": [],
      "address_text": "千葉県千葉市稲毛区長沼町216-1"
+    },
+    {
+     "slug": "kobe-hosougu-072",
+     "name": "日本ウイール・チェアー株式会社 千葉支店",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "043-264-4939",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "千葉県千葉市中央区鵜の森町12番11号"
     },
     {
      "slug": "kw-ims-inc-037",
@@ -10564,9 +10703,10 @@
      "phone": null,
      "form_url": "https://cyclelab-repair.com/#contact",
      "line_url": "https://page.line.me/zmr8843a",
-     "email": null,
+     "email": "info@cyclelab-repair.com",
      "contact_methods": [
       "web_form",
+      "email",
       "line"
      ],
      "hours_text": "9:00-19:00",
@@ -10607,11 +10747,15 @@
      ],
      "price_items": [],
      "credentials": [],
-     "last_verified_at": "2026-11-02",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://www.cyclelab-repair.com/tokyo-pref",
-       "retrieved_at": "2026-11-02"
+       "retrieved_at": "2026-12-23"
+      },
+      {
+       "url": "https://cyclelab-repair.com/attention/",
+       "retrieved_at": "2026-12-23"
       }
      ],
      "cities": [
@@ -11034,10 +11178,11 @@
      "phone": "080-9666-1444",
      "form_url": "https://okanojitensha.com/",
      "line_url": null,
-     "email": null,
+     "email": "info@okanojitensha.com",
      "contact_methods": [
       "phone",
       "web_form",
+      "email",
       "line"
      ],
      "hours_text": "9:00-19:00（不定休。店休日も予約可）",
@@ -11097,15 +11242,15 @@
       }
      ],
      "credentials": [],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://okanojitensha.com/",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       },
       {
        "url": "https://okanojitensha.com/2025/03/26/%E8%BB%8A%E3%81%84%E3%81%99%E3%81%AE%E3%83%91%E3%83%B3%E3%82%AF/",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "cities": [
@@ -12056,10 +12201,11 @@
      "phone": "0120-33-8537",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "info@matsuya-inc.co.jp",
      "contact_methods": [
       "phone",
-      "web_form"
+      "web_form",
+      "email"
      ],
      "hours_text": "受付 7:00-20:50（年中無休）",
      "area_text": null,
@@ -12188,15 +12334,15 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://matsuya-inc.co.jp/deliver/",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       },
       {
        "url": "https://matsuya-inc.co.jp/kurumaisu/",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "cities": [],
@@ -13193,9 +13339,10 @@
      "phone": "048-960-2907",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "info@maruco.com",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": "月～土 9:00～17:00（日祝休）",
      "area_text": null,
@@ -13221,15 +13368,19 @@
      "travel_fee_notes": [],
      "price_items": [],
      "credentials": [],
-     "last_verified_at": "2026-12-01",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://www.kawamura-cycle.co.jp/customer_support/support",
-       "retrieved_at": "2026-12-01"
+       "retrieved_at": "2026-12-23"
       },
       {
        "url": "https://www.maruco.com/",
-       "retrieved_at": "2026-12-01"
+       "retrieved_at": "2026-12-23"
+      },
+      {
+       "url": "https://www.maruco.com/hpgen/HPB/categories/35498.html",
+       "retrieved_at": "2026-12-23"
       }
      ],
      "cities": [],
@@ -13480,9 +13631,10 @@
      "phone": "090-8570-8074",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "tsukawahara@yahoo.co.jp",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": "出張修理 9:00-12:00・16:30-19:00（電話受付 8:00-21:00）、日曜定休（祝日は営業）",
      "area_text": "大阪府八尾市 / 大阪府東大阪市（一部地域） / 大阪府柏原市（一部地域） / 大阪府大阪市平野区（一部地域）",
@@ -13617,15 +13769,19 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "http://aozoracycle.com/",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       },
       {
        "url": "http://aozoracycle.com/%E8%BB%8A%E3%81%84%E3%81%99%E4%BF%AE%E7%90%86%E6%96%99%E9%87%91/",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
+      },
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-12-23"
       }
      ],
      "cities": [
@@ -13767,9 +13923,10 @@
      "phone": "072-743-0562",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "jitensha2700@iris.eonet.ne.jp",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": null,
      "area_text": "大阪府能勢町 / 大阪府豊能町 / 兵庫県川西市 / 兵庫県猪名川町",
@@ -13797,11 +13954,11 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "cities": [
@@ -13814,15 +13971,60 @@
    "cities": [],
    "to_confirm": [
     {
+     "slug": "kobe-hosougu-040",
+     "name": "鈴木義肢装具株式会社",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "072-993-2457",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府八尾市南本町９丁目９番24号"
+    },
+    {
      "slug": "kuwahara-suita",
      "name": "くわはら自転車",
      "website": null,
      "phone": "06-6384-3633",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "cycle@kuwahara.net",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": null,
      "area_text": null,
@@ -13850,15 +14052,59 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "cities": [],
      "address_text": "大阪府吹田市"
+    },
+    {
+     "slug": "kobe-hosougu-048",
+     "name": "有限会社貴船リハート",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "06-6385-3563",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府吹田市江坂町２丁目３番16-708号"
     },
     {
      "slug": "haseba-izumi",
@@ -13867,9 +14113,10 @@
      "phone": "072-555-3166",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "blue-color@ican.zaq.ne.jp",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": null,
      "area_text": null,
@@ -13897,11 +14144,11 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "cities": [],
@@ -13914,9 +14161,10 @@
      "phone": "072-278-5602",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "hnmdc-em@soleil.ocn.ne.jp",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": null,
      "area_text": null,
@@ -13950,15 +14198,59 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "cities": [],
      "address_text": "大阪府堺市"
+    },
+    {
+     "slug": "kobe-hosougu-033",
+     "name": "株式会社阪南義肢",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "072-232-7124",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府堺市堺区北三国ヶ丘町３丁３番15号"
     },
     {
      "slug": "astep-hirano",
@@ -13967,9 +14259,10 @@
      "phone": "06-6760-7780",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "astep7snlf@outlook.jp",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": null,
      "area_text": null,
@@ -13997,15 +14290,141 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "cities": [],
      "address_text": "大阪府大阪市平野区"
+    },
+    {
+     "slug": "kobe-hosougu-044",
+     "name": "ソーシャルコートの福祉用具",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "06-6147-3114",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府大阪市北区梅田１－３－１－400 株式会社ソーシャルライフ内"
+    },
+    {
+     "slug": "kobe-hosougu-031",
+     "name": "川村義肢株式会社",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "06-6352-1012",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府大阪市北区天神橋１丁目18番18号"
+    },
+    {
+     "slug": "kobe-hosougu-050",
+     "name": "株式会社NSA",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "06-6910-4521",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府大阪市中央区北浜東２－18 Nビル"
     },
     {
      "slug": "kw-frontier-ph-171",
@@ -14056,9 +14475,10 @@
      "phone": "06-6568-0013",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "yoshiro.kurano@holiday-cs.co.jp",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": null,
      "area_text": null,
@@ -14079,15 +14499,235 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "cities": [],
      "address_text": "大阪府大阪市"
+    },
+    {
+     "slug": "kobe-hosougu-042",
+     "name": "株式会社ユーダ",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "06-6792-2922",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府大阪市平野区加美北７丁目１番19号"
+    },
+    {
+     "slug": "kobe-hosougu-032",
+     "name": "有限会社永野義肢",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "06-6993-7860",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府守口市南寺方東通５丁目23番８号"
+    },
+    {
+     "slug": "kobe-hosougu-046",
+     "name": "OKUDA R&D",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "072-814-5080",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府寝屋川市萱島南町21番１－101号"
+    },
+    {
+     "slug": "kobe-hosougu-041",
+     "name": "福祉支援サービス コミル",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "06-6730-9700",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府東大阪市上小阪３丁目13番３－104号"
+    },
+    {
+     "slug": "kobe-hosougu-052",
+     "name": "福祉用具JUN",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "072-964-8030",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府東大阪市岩田町４－16－13 グレースⅡ203号"
     },
     {
      "slug": "yurinkan-hanazono",
@@ -14096,9 +14736,10 @@
      "phone": "072-964-1179",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "chari2@luck.ocn.ne.jp",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": null,
      "area_text": null,
@@ -14126,15 +14767,141 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "cities": [],
      "address_text": "大阪府東大阪市"
+    },
+    {
+     "slug": "kobe-hosougu-045",
+     "name": "株式会社小豆澤整形器製作所",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "072-332-6072",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府松原市天美東２丁目151番地の４"
+    },
+    {
+     "slug": "kobe-hosougu-037",
+     "name": "有限会社福若",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "072-805-6855",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府枚方市星丘３丁目25番４号"
+    },
+    {
+     "slug": "kobe-hosougu-049",
+     "name": "特定非営利活動法人CLUB CROWD",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "072-396-9030",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府枚方市甲斐田東町28番５号"
     },
     {
      "slug": "kw-aianju-172",
@@ -14179,15 +14946,104 @@
      "address_text": "大阪府柏原市河原町3番34号"
     },
     {
+     "slug": "kobe-hosougu-035",
+     "name": "株式会社ひげ工房",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "0721-56-9696",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府河内長野市上原西町９番３号"
+    },
+    {
+     "slug": "kobe-hosougu-051",
+     "name": "株式会社アシスト",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "0721-60-2833",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府河内長野市加賀田2649番地"
+    },
+    {
      "slug": "smile-kawachinagano",
      "name": "株式会社スマイル工房",
      "website": null,
      "phone": "072-155-3086",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "okamoto.smile.smile@gmail.com",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": null,
      "area_text": null,
@@ -14208,15 +15064,323 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "cities": [],
      "address_text": "大阪府河内長野市"
+    },
+    {
+     "slug": "kobe-hosougu-053",
+     "name": "ダスキンヘルスレント箕面ステーション",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "072-723-6087",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府箕面市牧落３丁目16－４"
+    },
+    {
+     "slug": "kobe-hosougu-047",
+     "name": "西川株式会社 ネーブルハウス箕面事業所",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "072-729-0835",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府箕面市船場西１－14－16"
+    },
+    {
+     "slug": "kobe-hosougu-038",
+     "name": "アトリエ森と木",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "072-635-1358",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府茨木市新和町17番22号"
+    },
+    {
+     "slug": "kobe-hosougu-034",
+     "name": "株式会社ピーエーエス",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "072-646-9411",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府茨木市彩都あかね３番６号"
+    },
+    {
+     "slug": "kobe-hosougu-036",
+     "name": "有限会社フジドライブ",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "06-6862-0710",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府豊中市原田南１丁目19番13号"
+    },
+    {
+     "slug": "kobe-hosougu-054",
+     "name": "株式会社フジモビリティ",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "06-7632-5155",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府豊中市原田南１丁目19番13号"
+    },
+    {
+     "slug": "kobe-hosougu-039",
+     "name": "株式会社冨金原義肢",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "06-6909-6528",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "cities": [],
+     "address_text": "大阪府門真市速見町13－17"
     }
    ]
   },
@@ -14231,9 +15395,10 @@
      "phone": "080-3295-6110",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "srtk@ncv.jp",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": "24時間365日（不定休）。車いす整備は日曜祝日・夜間も可",
      "area_text": "北海道函館市（名簿では渡島・檜山地域が対象）",
@@ -14294,15 +15459,15 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://wtaxi.jimdofree.com/",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       },
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "cities": [
@@ -14317,9 +15482,10 @@
      "phone": "011-774-7722",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "hps-korate@nifty.com",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": null,
      "area_text": "北海道札幌市",
@@ -14366,19 +15532,19 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://korate-co.com/",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       },
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       },
       {
        "url": "https://hps-korate.com/",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "cities": [
@@ -14980,6 +16146,51 @@
   {
    "prefecture": "茨城県",
    "providers": [
+    {
+     "slug": "kobe-hosougu-074",
+     "name": "TBファクトリー株式会社",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "029-886-4602",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "茨城県つくば市高崎1929－２",
+     "cities": []
+    },
     {
      "slug": "kw-frontier-ph-012",
      "name": "株式会社フロンティア つくば営業所",
@@ -16736,6 +17947,51 @@
      "onsite_confirmed": false,
      "address_text": "岐阜県岐阜市六条北2丁目12番8号",
      "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-063",
+     "name": "株式会社松永製作所",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "0584-35-1344",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "岐阜県養老郡養老町大場484番地",
+     "cities": []
     }
    ]
   },
@@ -16749,10 +18005,11 @@
      "phone": "0545-61-3458",
      "form_url": "https://www.ss-site.com/",
      "line_url": null,
-     "email": null,
+     "email": "order@ss-site.com",
      "contact_methods": [
       "phone",
-      "web_form"
+      "web_form",
+      "email"
      ],
      "hours_text": "平日9:00～19:00／土曜9:00～18:00／祝日9:00～17:00（問い合わせ受付）",
      "area_text": null,
@@ -16896,15 +18153,19 @@
       }
      ],
      "credentials": [],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://www.ss-site.com/apps/note/wheelchair/37/",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       },
       {
        "url": "https://www.ss-site.com/",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
+      },
+      {
+       "url": "https://www.ss-site.com/?mode=sk",
+       "retrieved_at": "2026-12-23"
       }
      ],
      "onsite_confirmed": true,
@@ -17502,10 +18763,11 @@
      "phone": "0566-23-5822",
      "form_url": "https://wafca.jp/contact.html",
      "line_url": null,
-     "email": null,
+     "email": "contact@wafca.jp",
      "contact_methods": [
       "phone",
-      "web_form"
+      "web_form",
+      "email"
      ],
      "hours_text": "受付 火曜日～土曜日 9:00～18:00（日曜日・月曜日定休）",
      "area_text": "愛知県",
@@ -17610,15 +18872,15 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://wafca.jp/wheelchair-hospital.html",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       },
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "onsite_confirmed": true,
@@ -17731,9 +18993,10 @@
      "phone": "052-325-2007",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "arinco999@gmail.com",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": null,
      "area_text": null,
@@ -17754,11 +19017,11 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "onsite_confirmed": false,
@@ -17772,9 +19035,10 @@
      "phone": "0800-600-0880",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "hmxjk291@yahoo.co.jp",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": "年中無休",
      "area_text": "愛知県",
@@ -17880,15 +19144,15 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://www.kireiya.co.jp/",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       },
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "onsite_confirmed": true,
@@ -18289,9 +19553,10 @@
      "phone": "070-1610-5963",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "yakira1713@gmail.com",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": null,
      "area_text": null,
@@ -18319,11 +19584,11 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "onsite_confirmed": true,
@@ -18414,6 +19679,51 @@
      ],
      "onsite_confirmed": false,
      "address_text": "愛知県小牧市新町2-34",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-067",
+     "name": "株式会社松本義肢製作所",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "0568-47-1701",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "愛知県小牧市大字林210番地の３",
      "cities": []
     },
     {
@@ -19283,6 +20593,51 @@
    "prefecture": "滋賀県",
    "providers": [
     {
+     "slug": "kobe-hosougu-064",
+     "name": "シーティング工房 かて株式会社",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "077-526-7361",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "滋賀県大津市神出開町260番地の15",
+     "cities": []
+    },
+    {
      "slug": "kw-daisuki-kaigo-159",
      "name": "株式会社ヤサカ 滋賀南支店",
      "website": "https://www.daisuki-kaigo.com/",
@@ -19373,6 +20728,90 @@
      ],
      "onsite_confirmed": false,
      "address_text": "滋賀県彦根市西沼波町256-1",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-071",
+     "name": "株式会社滋賀テクノス",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "077-535-8056",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "滋賀県栗東市御園2635番地の２",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-070",
+     "name": "アトラスブレース有限会社",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "077-563-3530",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "滋賀県草津市笠山３丁目18番21号",
      "cities": []
     },
     {
@@ -19652,9 +21091,10 @@
      "phone": "090-3923-8163",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "reco.enmachi@gmail.com",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": null,
      "area_text": null,
@@ -19675,15 +21115,60 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "onsite_confirmed": false,
      "address_text": "京都府京都市",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-060",
+     "name": "ソーケンメディカル株式会社",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "075-691-8080",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "京都府京都市右京区西院東貝川町４番地５",
      "cities": []
     },
     {
@@ -19735,6 +21220,51 @@
      ]
     },
     {
+     "slug": "kobe-hosougu-056",
+     "name": "有限会社えびす義肢",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "075-573-7757",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "京都府京都市伏見区小栗栖中山田町14番地の１",
+     "cities": []
+    },
+    {
      "slug": "kw-24jinotassya-168",
      "name": "有限会社西陣おたっしゃ本舗",
      "website": "https://24jinotassya.official.ec/",
@@ -19778,6 +21308,90 @@
      "cities": []
     },
     {
+     "slug": "kobe-hosougu-057",
+     "name": "有限会社関西ブレース研究所",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "075-791-4554",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "京都府京都市左京区高野泉町46番地の６",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-059",
+     "name": "株式会社ゆめ工房",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "075-205-5372",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "京都府京都市上京区七本松通一条下る三軒町68番地",
+     "cities": []
+    },
+    {
      "slug": "kw-daisuki-kaigo-170",
      "name": "株式会社ヤサカ 京都支店",
      "website": "https://www.daisuki-kaigo.com/",
@@ -19818,6 +21432,96 @@
      ],
      "onsite_confirmed": false,
      "address_text": "京都府京都市伏見区竹田浄菩提院町110",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-058",
+     "name": "株式会社洛北義肢",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "075-462-0195",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "京都府京都市北区大北山原谷乾町22番地の16",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-055",
+     "name": "有限会社アローワン",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "0774-25-6614",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "京都府宇治市菟道門ノ前９番地の１",
      "cities": []
     },
     {
@@ -19870,9 +21574,10 @@
      "phone": "090-9251-1861",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "takenoko.cycle@hera.eonet.ne.jp",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": "受付 8:30〜19:00（日曜・祝日休み）",
      "area_text": "京都府長岡京市 / 京都府向日市 / 京都府大山崎町 / 京都府京都市西京区 / 京都府京都市南区 / 京都府京都市伏見区",
@@ -19925,15 +21630,19 @@
       }
      ],
      "credentials": [],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://www.takenokocycle.com/blank-3",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       },
       {
        "url": "https://www.takenokocycle.com/blank-2",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
+      },
+      {
+       "url": "https://www.takenokocycle.com/blank-1",
+       "retrieved_at": "2026-12-23"
       }
      ],
      "onsite_confirmed": true,
@@ -19946,6 +21655,48 @@
       "京都市南区",
       "京都市伏見区"
      ]
+    },
+    {
+     "slug": "poppo-nagaokakyo",
+     "name": "株式会社ポッポ",
+     "website": null,
+     "phone": "075-952-4007",
+     "form_url": null,
+     "line_url": null,
+     "email": "npoppo2@nifty.com",
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "京都府長岡京市",
+     "cities": []
     },
     {
      "slug": "daibutsu-nara",
@@ -20123,16 +21874,656 @@
    "prefecture": "兵庫県",
    "providers": [
     {
+     "slug": "kobe-hosougu-011",
+     "name": "有限会社平井義肢製作所",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "0794-86-0431",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県三木市平田489番地の８",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-024",
+     "name": "八千代ケアサポート株式会社",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "0795-72-3888",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県丹波市柏原町柏原1393番地の２",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-003",
+     "name": "株式会社がく",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "072-779-6103",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県伊丹市東有岡３丁目73番地の３",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-015",
+     "name": "株式会社ゆずりは",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "072-780-0520",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県伊丹市南本町１丁目２番10号",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-030",
+     "name": "株式会社Chroma",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "079-441-8842",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県加古川市野口町良野686番地の15",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-013",
+     "name": "関西医療株式会社",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "079-423-0151",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県加古川市加古川町備後394番地",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-010",
+     "name": "アイファクトリー",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "0795-42-3339",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県加東市西古瀬345番地",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-004",
+     "name": "有限会社トータル・アシスタンス・サービス",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "0790-42-4228",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県加西市吉野町137番地の２",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-002",
+     "name": "有限会社きずな工房",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "079-232-8280",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県姫路市船津町5253番地の３",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-001",
+     "name": "有限会社エム・アイ・ケアー",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "079-231-1111",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県姫路市飾磨区上野田２丁目45番地",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-027",
+     "name": "株式会社やよい 物流センター",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "079-253-6644",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県姫路市別所町北宿1025番地の２",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-009",
+     "name": "株式会社ゴトウ・アズ・プランニング",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "079-265-3310",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県姫路市豊富町御蔭500-93",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-025",
+     "name": "株式会社ジョイラボ",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "079-227-7091",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県姫路市西今宿１丁目１番10号",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-018",
+     "name": "株式会社前後前",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "079-283-0203",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県姫路市南条１丁目126番地",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-014",
+     "name": "株式会社ワコーテック 福祉体験館",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "0794-66-7331",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県小野市河合中町49番地の６",
+     "cities": []
+    },
+    {
      "slug": "adcycle-amagasaki",
      "name": "ADサイクル",
      "website": "https://ad-cycle.com/contact",
      "phone": "06-6482-3030",
      "form_url": "https://ad-cycle.com/contact",
      "line_url": null,
-     "email": null,
+     "email": "info@ad-cycle.com",
      "contact_methods": [
       "phone",
-      "web_form"
+      "web_form",
+      "email"
      ],
      "hours_text": "10:00－19:00（日祝休み）PIT作業受付は原則18:00まで",
      "area_text": "兵庫県尼崎市",
@@ -20164,15 +22555,19 @@
      "travel_fee_notes": [],
      "price_items": [],
      "credentials": [],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://ad-cycle.com/user_data/kurumaisu",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       },
       {
        "url": "https://ad-cycle.com/help/about",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
+      },
+      {
+       "url": "https://ad-cycle.com/help/tradelaw",
+       "retrieved_at": "2026-12-23"
       }
      ],
      "onsite_confirmed": false,
@@ -20182,15 +22577,454 @@
      ]
     },
     {
+     "slug": "kobe-hosougu-017",
+     "name": "株式会社タカプラ",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "06-6428-2758",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県尼崎市南塚口町４丁目１番30 サウンドグレースパートⅢ１F",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-020",
+     "name": "とう慈合同会社",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "079-277-7676",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県揖保郡太子町鵤1324番地23",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-021",
+     "name": "パナソニックエイジフリーショップ明石",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "078-942-4787",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県明石市二見町西二見89－７ 兵庫二見プラザ106－B",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-005",
+     "name": "日向義肢製作所",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "078-911-8868",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県明石市港町１番４号",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-023",
+     "name": "株式会社OBTT SASAERUNE",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "078-224-5449",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県明石市魚住町絹が丘一丁目12－９",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-026",
+     "name": "株式会社セレクト 兵庫支店",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "078-929-1288",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県明石市西新町２丁目12番地24",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-008",
+     "name": "株式会社ハートポート",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "078-938-6577",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県明石市大久保町大窪1513番地の１",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-022",
+     "name": "株式会社下村ブレイス",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "078-939-3441",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県明石市魚住町長坂寺724番地の10",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-019",
+     "name": "株式会社安上工務店 セカンドライフ",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "078-946-1294",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県明石市魚住町住吉１丁目11－16",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-007",
+     "name": "株式会社福本義肢製作所",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "0791-23-2155",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県相生市池之内488番地の２",
+     "cities": []
+    },
+    {
      "slug": "tamura-kobe",
      "name": "タムラサイクル",
      "website": "https://www.tamuracycle.com/",
      "phone": "090-9274-1779",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "yukako426hp@docomo.ne.jp",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": "平日9:00〜17:00（修理受付15時まで）、土日祝休み",
      "area_text": "兵庫県神戸市垂水区 / 兵庫県神戸市 / 兵庫県明石市",
@@ -20226,19 +23060,19 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://www.tamuracycle.com/",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       },
       {
        "url": "https://www.tamuracycle.com/area",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       },
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "onsite_confirmed": true,
@@ -20256,9 +23090,10 @@
      "phone": "078-392-1101",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "t.urano@port-rs.co.jp",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": null,
      "area_text": null,
@@ -20279,15 +23114,15 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       },
       {
        "url": "http://www.port-rs.co.jp",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "onsite_confirmed": false,
@@ -20440,6 +23275,213 @@
       "芦屋市",
       "神戸市"
      ]
+    },
+    {
+     "slug": "kobe-hosougu-028",
+     "name": "アビリティーズ・ケアネット株式会社 阪神営業所",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "0798-37-1971",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県西宮市津門大箇町４番10号 安田ビルⅡ号館１Ｆ",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-006",
+     "name": "兵庫リハビリ株式会社",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "0798-22-4801",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県西宮市与古道町６－17",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-029",
+     "name": "松田商店",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "090-6803-0040",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県西宮市津門稲荷町５丁目７番201号",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-016",
+     "name": "株式会社リブズ",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "0798-44-5575",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県西宮市若草町２丁目10番13号",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-012",
+     "name": "内山義肢",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "0791-52-4005",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "兵庫県赤穂郡上郡町竹万386－１",
+     "cities": []
     }
    ]
   },
@@ -20453,9 +23495,10 @@
      "phone": "050-1048-9015",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "yuufuuran_cycle@ybb.ne.jp",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": null,
      "area_text": null,
@@ -20483,11 +23526,11 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "onsite_confirmed": true,
@@ -20672,9 +23715,10 @@
      "phone": "090-2382-0838",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "ankurukoubou@gmail.com",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": null,
      "area_text": null,
@@ -20695,15 +23739,60 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "onsite_confirmed": false,
      "address_text": "奈良県橿原市",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-069",
+     "name": "ヤマト工房",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "0744-34-0578",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "奈良県磯城郡田原本町唐古322番地",
      "cities": []
     }
    ]
@@ -20711,6 +23800,87 @@
   {
    "prefecture": "和歌山県",
    "providers": [
+    {
+     "slug": "appli-wakayama",
+     "name": "アプリ株式会社",
+     "website": null,
+     "phone": "073-428-0567",
+     "form_url": null,
+     "line_url": null,
+     "email": "accomplish.corp@topaz.plala.or.jp",
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "和歌山県和歌山市",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-062",
+     "name": "有限会社ピー・オー・テック",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "073-436-7050",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "和歌山県和歌山市小雑賀720番地の14",
+     "cities": []
+    },
     {
      "slug": "guesthouse-hashimoto",
      "name": "喫茶・軽食 ゲストハウス（車いす修理）",
@@ -20883,8 +24053,145 @@
    ]
   },
   {
+   "prefecture": "鳥取県",
+   "providers": [
+    {
+     "slug": "makita-kurayoshi",
+     "name": "マキタサイクル",
+     "website": null,
+     "phone": "0858-22-6222",
+     "form_url": null,
+     "line_url": null,
+     "email": "zitensha7makita@ybb.ne.jp",
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "鳥取県倉吉市",
+     "cities": []
+    },
+    {
+     "slug": "tottori-iryoki-yonago",
+     "name": "鳥取医療器株式会社 米子営業所",
+     "website": null,
+     "phone": null,
+     "form_url": null,
+     "line_url": null,
+     "email": "e.monto@t-iryoki.co.jp",
+     "contact_methods": [
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "鳥取県米子市",
+     "cities": []
+    }
+   ]
+  },
+  {
    "prefecture": "岡山県",
    "providers": [
+    {
+     "slug": "wondergarden-okayama",
+     "name": "Wonder Garden（ワンダーガーデン）",
+     "website": null,
+     "phone": "080-2890-5621",
+     "form_url": null,
+     "line_url": null,
+     "email": "wondergarden41@yahoo.co.jp",
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": true,
+     "address_text": "岡山県岡山市",
+     "cities": []
+    },
     {
      "slug": "orange-okayama",
      "name": "オレンジサイクル",
@@ -20961,6 +24268,51 @@
      "cities": []
     },
     {
+     "slug": "kobe-hosougu-066",
+     "name": "株式会社岡山車いすサービス",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "086-239-1616",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "岡山県岡山市北区立田52番地の１",
+     "cities": []
+    },
+    {
      "slug": "sharin-okayama",
      "name": "自転車出張修理専門店 しゃりん",
      "website": "https://repair-sharin.com/",
@@ -21024,6 +24376,465 @@
       "備前市",
       "赤磐市"
      ]
+    }
+   ]
+  },
+  {
+   "prefecture": "広島県",
+   "providers": [
+    {
+     "slug": "kobe-hosougu-073",
+     "name": "ナカウィールチェアー",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "082-815-3553",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "広島県広島市安佐北区可部６丁目16番14－102号",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-076",
+     "name": "神広ウィールワークス",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "082-557-7767",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "広島県広島市中区大手町１丁目１番20号 相生橋ビル７階A号室",
+     "cities": []
+    }
+   ]
+  },
+  {
+   "prefecture": "山口県",
+   "providers": [
+    {
+     "slug": "technowish-hikari",
+     "name": "テクノウィッシュ",
+     "website": "http://www.t-wish.com/",
+     "phone": "090-3176-4622",
+     "form_url": null,
+     "line_url": null,
+     "email": "info@t-wish.com",
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-12-23"
+      },
+      {
+       "url": "http://www.t-wish.com/",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "山口県光市",
+     "cities": []
+    }
+   ]
+  },
+  {
+   "prefecture": "徳島県",
+   "providers": [
+    {
+     "slug": "tsubasa-tokushima",
+     "name": "株式会社つばさ",
+     "website": null,
+     "phone": "088-626-7131",
+     "form_url": null,
+     "line_url": null,
+     "email": "mirai_@hotmail.com",
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "徳島県徳島市",
+     "cities": []
+    }
+   ]
+  },
+  {
+   "prefecture": "香川県",
+   "providers": [
+    {
+     "slug": "okubo-mitoyo",
+     "name": "大久保サイクル",
+     "website": null,
+     "phone": "0875-67-2055",
+     "form_url": null,
+     "line_url": null,
+     "email": "puppy-102-tetsu@docomo.ne.jp",
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "香川県三豊市",
+     "cities": []
+    },
+    {
+     "slug": "kobe-hosougu-075",
+     "name": "有限会社ゆうあい車椅子",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "087-865-7539",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "香川県高松市上天神町434",
+     "cities": []
+    }
+   ]
+  },
+  {
+   "prefecture": "愛媛県",
+   "providers": [
+    {
+     "slug": "moe-kobo-kuma",
+     "name": "萌工房",
+     "website": null,
+     "phone": "0892-21-3010",
+     "form_url": null,
+     "line_url": null,
+     "email": "moe-kobo@nifty.com",
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "愛媛県上浮穴郡久万高原町",
+     "cities": []
+    },
+    {
+     "slug": "hiasa-imabari",
+     "name": "日浅自転車",
+     "website": null,
+     "phone": "0898-35-4739",
+     "form_url": null,
+     "line_url": null,
+     "email": "i400ezweb@gmail.com",
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [
+      {
+       "code": "onsite",
+       "label": "出張修理",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": true,
+     "address_text": "愛媛県今治市",
+     "cities": []
+    },
+    {
+     "slug": "toyo-iryoki-imabari",
+     "name": "有限会社東予医療器商会",
+     "website": null,
+     "phone": "0898-23-0650",
+     "form_url": null,
+     "line_url": null,
+     "email": "touyo1@mx.dokidoki.ne.jp",
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "愛媛県今治市",
+     "cities": []
+    },
+    {
+     "slug": "soga-matsuyama",
+     "name": "株式会社曽我商会",
+     "website": null,
+     "phone": "089-968-6206",
+     "form_url": null,
+     "line_url": null,
+     "email": "sogasyoukai@cosmos.ocn.ne.jp",
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "愛媛県松山市",
+     "cities": []
     }
    ]
   },
@@ -21134,9 +24945,10 @@
      "phone": "093-482-6927",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "muratomo.c@krb.biglob.ne.jp",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": null,
      "area_text": null,
@@ -21164,11 +24976,11 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "onsite_confirmed": false,
@@ -21182,9 +24994,10 @@
      "phone": "092-407-1870",
      "form_url": null,
      "line_url": null,
-     "email": null,
+     "email": "meinohama@kaitoshop.jp",
      "contact_methods": [
-      "phone"
+      "phone",
+      "email"
      ],
      "hours_text": null,
      "area_text": null,
@@ -21205,11 +25018,11 @@
      "credentials": [
       "車いす安全整備士"
      ],
-     "last_verified_at": "2026-11-30",
+     "last_verified_at": "2026-12-23",
      "sources": [
       {
        "url": "https://anzen-seibishi.org/information/list",
-       "retrieved_at": "2026-11-30"
+       "retrieved_at": "2026-12-23"
       }
      ],
      "onsite_confirmed": false,
@@ -21328,6 +25141,101 @@
       "那珂川市",
       "糸島市"
      ]
+    },
+    {
+     "slug": "kobe-hosougu-065",
+     "name": "株式会社きさく工房",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "092-932-6320",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "福岡県糟屋郡宇美町障子岳南５丁目10番11号",
+     "cities": []
+    }
+   ]
+  },
+  {
+   "prefecture": "長崎県",
+   "providers": [
+    {
+     "slug": "kobe-hosougu-068",
+     "name": "株式会社シーズ",
+     "website": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+     "phone": "0957-22-6350",
+     "form_url": null,
+     "line_url": null,
+     "email": null,
+     "contact_methods": [
+      "phone"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "electric_wheelchair",
+       "label": "電動車いす",
+       "level": "yes",
+       "evidence": null
+      },
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://www.city.kobe.lg.jp/documents/31283/20260525130904.pdf",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "長崎県諫早市目代町705番地16",
+     "cities": []
     }
    ]
   },
@@ -21422,6 +25330,53 @@
       "合志市",
       "菊陽町"
      ]
+    }
+   ]
+  },
+  {
+   "prefecture": "大分県",
+   "providers": [
+    {
+     "slug": "sunart-taketa",
+     "name": "サンアート",
+     "website": null,
+     "phone": "090-9793-4386",
+     "form_url": null,
+     "line_url": null,
+     "email": "sunart4649@gmail.com",
+     "contact_methods": [
+      "phone",
+      "email"
+     ],
+     "hours_text": null,
+     "area_text": null,
+     "tax_basis": null,
+     "products": [
+      {
+       "code": "manual_wheelchair",
+       "label": "手動車いす",
+       "level": "yes",
+       "evidence": null
+      }
+     ],
+     "repairs": [],
+     "conditions": [],
+     "area_travel_fee": null,
+     "travel_fee_notes": [],
+     "price_items": [],
+     "credentials": [
+      "車いす安全整備士"
+     ],
+     "last_verified_at": "2026-12-23",
+     "sources": [
+      {
+       "url": "https://anzen-seibishi.org/information/list",
+       "retrieved_at": "2026-12-23"
+      }
+     ],
+     "onsite_confirmed": false,
+     "address_text": "大分県竹田市",
+     "cities": []
     }
    ]
   },
