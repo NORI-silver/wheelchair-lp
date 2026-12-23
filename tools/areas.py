@@ -29,8 +29,8 @@ def fee_text(p, local=True):
         t = "無料" if f["min"] == 0 and (f["max"] or 0) == 0 else (yen(f["min"]) if f["min"] == f["max"] else f"{yen(f['min'])}〜{yen(f['max'])}")
         return t + (f"（料金表の区分{E(f['zone'])}）" if f.get("zone") else "")
     if p.get("travel_fee_notes"):
-        return E(p["travel_fee_notes"][0]) + ("（この地域の金額は記載なし）" if local else "")
-    return "公式サイトに記載なし"
+        return E(p["travel_fee_notes"][0])
+    return ""
 
 
 PARTNER_LABEL = "提携事業者（紹介手数料あり）"
@@ -108,27 +108,30 @@ def features(p, local):
 
 
 def card(p, local=True):
-    """各社カード。全社で同じ項目を同じ順に出し（情報がなければ「記載なし」）、強みは上にチップで足す。"""
+    """各社カード。分かっている項目だけを同じ順に出し、強みは上にチップで足す。"""
     prods = [c["label"] for c in p["products"] if c["level"] == "yes"]
     reps = [c["label"] for c in p["repairs"] if c["level"] == "yes"]
-    conds = " ／ ".join(f"{lab}{MARK.get(cap(p, 'conditions', code), '記載なし')}" for code, lab in KEY_COND)
+    conds = " ／ ".join(f"{lab}{MARK[v]}" for code, lab in KEY_COND
+                         if (v := cap(p, 'conditions', code)) in ("yes", "conditional", "no"))
     methods = "・".join(CONTACT.get(m, m) for m in p.get("contact_methods", []))
     prices = "<br>".join(f"{E(x['item'] or '')}：{yen(x['price_jpy'])}{'（出張費込み）' if x.get('includes_travel') else ''}"
                          for x in p.get("price_items", [])[:4] if x.get("price_jpy"))
     src = p["sources"][0]["url"] if p.get("sources") else p.get("website")
     area = (p.get("area_reason") or "").removeprefix("対応地域：")
-    rows = [
-        ("対応地域", E(area) if area else "公式サイトに記載なし"),
-        ("この地域への出張費" if local else "出張費", fee_text(p, local)),
-        ("料金の例", prices or "公式サイトに記載なし（要見積もり）"),
-        ("料金の税表示", E(p.get("tax_basis") or "記載なし")),
-        ("対応する車いす", "、".join(prods) or "公式サイトに記載なし"),
-        ("修理内容（記載あり）", "、".join(reps) or "公式サイトに詳しい記載なし"),
+    fee = fee_text(p, local)
+    rows = [  # 分かっている項目だけ出す（書かれていない項目は表示しない：Nori さん 2026-12-23）
+        ("対応地域", E(area) if area else ""),
+        ("この地域への出張費" if local else "出張費", fee),
+        ("料金の例", prices),
+        ("料金の税表示", E(p.get("tax_basis") or "")),
+        ("対応する車いす", "、".join(prods)),
+        ("修理内容", "、".join(reps)),
         ("対応条件", conds),
-        ("営業時間", E(p.get("hours_text") or "公式サイトに記載なし")),
+        ("営業時間", E(p.get("hours_text") or "")),
         ("問い合わせ方法", methods or "電話・公式サイト"),
-        ("資格・認定", E("、".join(p.get("credentials") or [])) or "記載なし"),
+        ("資格・認定", E("、".join(p.get("credentials") or []))),
     ]
+    rows = [(k, v) for k, v in rows if v]
     body = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in rows)
     feats = features(p, local)
     chips = f'<ul class="chips">{"".join(f"<li>{E(x)}</li>" for x in feats)}</ul>' if feats else ""
@@ -259,13 +262,13 @@ def other_page(data):
             area = ("対応地域：" + E("、".join(cs[:10])) + (f" ほか{len(cs) - 10}か所" if len(cs) > 10 else "")) if cs else (
                 "対応地域：全国（販売店・メーカー窓口経由）" if g["prefecture"] == "全国" else f"所在地：{E(p.get('address_text') or g['prefecture'])}（対応地域は公開されていません）")
             note = "" if p.get("onsite_confirmed") else "。出張の有無は公開されていません"
-            if not p.get("onsite_confirmed"):  # 推定の「出張○」は出さず「記載なし」にする
+            if not p.get("onsite_confirmed"):  # 推定の「出張○」は出さない
                 p = dict(p, conditions=[dict(c, level="unknown") if c["code"] == "onsite" else c for c in p["conditions"]])
             cards += card(dict(p, area_reason=area + note), local=False)
         secs += f'<h2 id="r-{i}">{E(g["prefecture"])}の車いす修理</h2>{cards}'
     body = f'''<div class="answer">
 <p><strong>{E(covered)}以外で、車いすの修理をしている業者を{len(names)}社のせています（{n_pref}道府県）。</strong></p>
-<p>まだ調べ始めたばかりの地域です。公式サイトなどに書かれていないことは「記載なし」と書いています。お近くに業者がない場合は<a href="/guide/broken-wheelchair/">車いすが壊れたときの依頼先</a>や<a href="/guide/bicycle-shop/">自転車屋さんに頼むとき</a>もご覧ください。</p>
+<p>まだ調べ始めたばかりの地域です。各社の欄には、公式サイトなどに書かれていることだけを載せています。お近くに業者がない場合は<a href="/guide/broken-wheelchair/">車いすが壊れたときの依頼先</a>や<a href="/guide/bicycle-shop/">自転車屋さんに頼むとき</a>もご覧ください。</p>
 </div>
 <ul class="tiles">{toc}</ul>
 <p class="note">各社の公式サイトや、車いす安全整備士の有資格者名簿、車いすメーカーが公開している修理窓口の一覧、市の補装具業者一覧（出典の欄）で確認した情報です（最終確認日は各社の欄）。対応できるか、料金、来られる日時は、必ず電話などで直接確かめてください。</p>
@@ -301,7 +304,7 @@ def index_page(data):
 <h2>修理を問い合わせるまでの3ステップ</h2>
 <ol class="steps">
 <li><strong>自宅の地域を選ぶ。</strong>市区町村が一覧になければ、都道府県ページで各社の対応地域を確認してください。</li>
-<li><strong>条件を比べる。</strong>個人宅への出張、手動・電動の対応、修理内容、出張費を各社の欄で確認します。「記載なし」の項目は直接問い合わせてください。</li>
+<li><strong>条件を比べる。</strong>個人宅への出張、手動・電動の対応、修理内容、出張費を各社の欄で確認します。載っていない項目は直接問い合わせてください。</li>
 <li><strong>電話・公式サイトから相談する。</strong>メーカー・機種名、故障の症状、市区町村、希望日時を伝え、対応可否・修理代と出張費の総額・来られる日時を確かめてから依頼してください。</li>
 </ol>
 <p>出張対応地域や料金の条件は各社で異なります。たとえば<a href="https://bfserv.co.jp/area_prices/wheelchair/">バイシクルフィールドサービスの公式料金表</a>と<a href="https://www.ccar.tv/unit_price/index.html">オーデンの公式料金表</a>で、それぞれの条件を確認できます（2026年11月3日確認）。</p>
