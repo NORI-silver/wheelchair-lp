@@ -100,7 +100,7 @@ def build(root):
 
 
 # 修理の依頼の受付（gas/Code.gs を Apps Script のウェブアプリとして公開したURL）。空のあいだは「メールで相談する」を出さない
-REQUEST_API = ""
+REQUEST_API = "https://script.google.com/macros/s/AKfycbwzlylDn2vOkiJG_MG55-gMMoJAz8chWToic-kpK0gy7GFSL-Ev4mqP5KUnQcgQbGG7/exec"
 
 TYPES = [("manual", "手動の車いす"), ("electric", "電動車いす"), ("scooter", "シニアカー（電動カート）"), ("unknown", "わからない")]
 NEEDS = [("puncture", "パンク・空気が抜ける"), ("tire", "タイヤがすり減った・交換したい"), ("brake", "ブレーキが効かない"),
