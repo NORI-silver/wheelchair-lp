@@ -4,12 +4,13 @@
  *
  * 流れ
  *   1. サイトの申し込みフォーム → doPost で「依頼」シートに1行足す。お客さまに「受け付けました」メール
- *   2. 条件に合う業者のうち、メールアドレスを公開している業者へ、最初の3社に一斉にお知らせ
+ *   2. 条件に合う業者のうち、メールアドレスを公開している業者から、お客さまが選んだ業者（最大6社）に一斉にお知らせ
  *      お名前・電話・メール・番地は伏せる（市区町村・車いすの種類・症状・希望の日時だけ）
  *   3. 業者がメールのリンク（サイトの /go/ ページ）を開いて「受ける」を押す（先着1社）
  *      → 受けた業者にだけ、お客さまのお名前・連絡先・住所をメールで送る
  *      → お客さまに「○○が受けてくれました」メール。ほかの業者には「締め切りました」
  *   4. 決まらないとき：急ぎの度合いで決めた時間（営業時間だけ数える）がたったら、次の3社に送る
+ *      （お客さまが「ほかの業者にも送ってよい」にチェックしたときだけ）
  *      → 送り先がなくなったら、お客さまに「見つかりませんでした」と電話での探し方を送って終了
  *   5. 「受ける」はシートの「記録」に残る。紹介の件数はここで数える（業者の自己申告に頼らない）
  *
@@ -31,7 +32,8 @@ var CONFIG = {
   //   2026-12-23 Nori さん「業者に送ってOK」（試しの依頼 R261223-0001 で確認ずみ）→ true
   SEND_TO_PROVIDERS: true,
 
-  BATCH: 3,       // 1回に声をかける業者の数
+  BATCH: 3,       // 2回目から1回に声をかける業者の数（1回目はお客さまが選んだ業者。選ばれなかったときもこの数）
+  MAX_PICK: 6,    // お客さまが1回目にまとめて相談できる業者の数の上限
   MAX_ROUNDS: 3,  // 何回まで次の業者に回すか（3社×3回＝最大9社）
   // 返事を待つ時間（分）。業者の営業時間（OPEN_HOURS）だけ数える。夜の依頼は朝から数え始める
   WAIT_MIN: { today: 60, soon: 120, weekend: 180, anytime: 240 },
@@ -117,12 +119,20 @@ function submit_(p) {
 
   // 候補：サイトが合う順に並べた業者のうち、公開のメールアドレスがあり、その都道府県に対応する業者だけ
   var dir = directory_(), stopped = stoppedSet_(), seen = {};
-  var cands = (Array.isArray(p.cands) ? p.cands : []).filter(function (s) {
+  var picked = Math.floor(Number(p.first)) || 0, first = 0;
+  var cands = (Array.isArray(p.cands) ? p.cands : []).filter(function (s, i) {
     var d = dir[s];
     if (!d || seen[s] || stopped[d.e]) return false;
     seen[s] = 1;
-    return d.a.indexOf(f.pref) >= 0 || d.a.indexOf('全国') >= 0;
-  }).slice(0, CONFIG.BATCH * CONFIG.MAX_ROUNDS);
+    var ok = d.a.indexOf(f.pref) >= 0 || d.a.indexOf('全国') >= 0;
+    if (ok && i < picked) first++;
+    return ok;
+  });
+  // 1回目：お客さまが選んだ業者（候補の先頭 first 社）。選ぶ欄のない古いページから来たときは BATCH 社
+  if (!picked) first = CONFIG.BATCH;
+  if (!first) return { ok: false, error: 'no_candidates' };
+  first = Math.max(1, Math.min(first, CONFIG.MAX_PICK));
+  cands = cands.slice(0, first + CONFIG.BATCH * (CONFIG.MAX_ROUNDS - 1));
   if (!cands.length) return { ok: false, error: 'no_candidates' };
 
   var lock = LockService.getScriptLock(); lock.waitLock(20000);
@@ -144,9 +154,9 @@ function submit_(p) {
   log_(id, '受付', '', f.pref + f.city + ' / 候補' + cands.length + '社');
   mail_(f.email, '【' + CONFIG.SERVICE_NAME + '】修理のご依頼を受け付けました（' + id + '）', receiptText_(id, f));
   var r = findReq_(id);
-  nextRound_(r, f.when);
+  nextRound_(r, f.when, first);
   notifyAdmin_('新しい依頼 ' + id + '（' + f.pref + f.city + '）', adminText_(findReq_(id)));
-  return { ok: true, id: id, sent: Math.min(cands.length, CONFIG.BATCH) };
+  return { ok: true, id: id, sent: Math.min(cands.length, first) };
 }
 
 function tooMany_(f) {
@@ -159,12 +169,12 @@ function tooMany_(f) {
 }
 
 // ───────── 2. 業者に声をかける（次の回）
-function nextRound_(r, whenKey) {
+function nextRound_(r, whenKey, size) {
   var cands = list_(r.v['候補']), sent = list_(r.v['送った業者']);
   var rest = cands.filter(function (s) { return sent.indexOf(s) < 0; });
   var round = Number(r.v['回'] || 0);
   if (!rest.length || round >= CONFIG.MAX_ROUNDS) return giveUp_(r);
-  var batch = rest.slice(0, CONFIG.BATCH), dir = directory_();
+  var batch = rest.slice(0, size || CONFIG.BATCH), dir = directory_();
   batch.forEach(function (s) {
     var d = dir[s]; if (!d) return;
     mail_(providerTo_(d), '【修理のご依頼】' + r.v['都道府県'] + r.v['市区町村'] + '・' + r.v['車いすの種類'] + '（' + r.v['受付番号'] + '）',

@@ -142,4 +142,20 @@ assert(S.post(base).ok, '単独の Apps Script でも受付できる'); assert(S
 const LV = makeEnv(false, true); LV.post(base);
 const live = LV.mails.filter(m => /【修理のご依頼】/.test(m.subject));
 assert.equal(live.length, 3); live.forEach(m => { assert.notEqual(m.to, 'admin@example.com'); assert(!m.subject.startsWith('[テスト')); assert(!m.body.includes('090-1234')); });
-console.log('ok: 依頼の受付の流れ（9項目）');
+// 10. お客さまが選んだ業者にまとめて送る（1回目は選んだ数）。「ほかにも送ってよい」なら時間切れで次の3社へ
+const ofr = X => X.mails.filter(m => m.subject.includes('【修理のご依頼】'));
+assert(tokyo.length >= 7, '東京都でメールのある業者が7社以上');
+let P = makeEnv(); r = P.post(Object.assign({}, base, { cands: tokyo.slice(0, 9), first: 5 }));
+assert(r.ok && r.sent === 5, JSON.stringify(r)); assert.equal(ofr(P).length, 5);
+let ps = P.sheets['依頼']; ps.rows[1][ps.rows[0].indexOf('次へ回す時刻')] = new Date(Date.now() - 1000); P.ctx.tick();
+assert.equal(ofr(P).length, Math.min(8, tokyo.length), '時間切れで次の3社');
+// 選んだ業者だけ（ほかには送らない）→ 時間切れで「見つかりませんでした」
+P = makeEnv(); r = P.post(Object.assign({}, base, { cands: tokyo.slice(0, 2), first: 2 }));
+assert.equal(r.sent, 2);
+ps = P.sheets['依頼']; ps.rows[1][ps.rows[0].indexOf('次へ回す時刻')] = new Date(Date.now() - 1000); P.ctx.tick();
+assert.equal(ofr(P).length, 2, '選ばなかった業者には送らない');
+assert(P.mails.some(m => m.subject.includes('見つかりませんでした')));
+// 上限は6社。選んだ業者がどれも送れないときは、選んでいない業者に送らない
+P = makeEnv(); assert.equal(P.post(Object.assign({}, base, { cands: tokyo.slice(0, 9), first: 9 })).sent, 6);
+P = makeEnv(); assert.equal(P.post(Object.assign({}, base, { cands: ['nope'].concat(tokyo), first: 1 })).error, 'no_candidates');
+console.log('ok: 依頼の受付の流れ（10項目）');
