@@ -152,14 +152,21 @@
   }
 
   // ── メールでまとめて相談する（gas/Code.gs が受け付ける）。連絡先は、受けてくれた1社にだけ伝わる
-  var API = form.dataset.api || "", CANDS = [];
+  // 送る前に、合う業者をカードで見せて選んでもらう（はじめは全部にチェック。最大 PICK 社）
+  var API = form.dataset.api || "", CANDS = [], PICK = 6;
+  function pickCard(m) {
+    var tags = m.j.ok.slice(0, 3).map(function (t) { return "<i>" + esc(t) + "</i>"; }).join("");
+    return '<label class="rq-card"><input type="checkbox" name="pick" value="' + esc(m.x.s) + '" checked>' +
+      '<span class="rq-card-b"><b>' + esc(m.x.n) + "</b>" + (tags ? '<span class="rq-tags">' + tags + "</span>" : "") + "</span></label>";
+  }
   function reqBox(q, list) {
     if (!API) return "";
-    CANDS = list.filter(function (m) { return m.x.e; }).map(function (m) { return m.x.s; }).slice(0, 9);
+    var withMail = list.filter(function (m) { return m.x.e; }).slice(0, 9);
+    CANDS = withMail.map(function (m) { return m.x.s; });
     if (!CANDS.length) return '<p class="f-sum rq-none">この条件では、メールで相談を受け付けられる業者がまだありません。下の業者に電話で直接お問い合わせください。</p>';
-    var n = Math.min(CANDS.length, 3);
+    var shown = withMail.slice(0, PICK), n = shown.length;
     return '<details class="rq" id="rq"><summary><b>電話が苦手なら：まとめてメールで相談する（無料）</b>' +
-      '<span>合う業者' + n + '社に、お名前と連絡先を伏せて相談を送ります。受けてくれた1社だけから連絡が来ます。</span></summary>' +
+      '<span>合う業者を選んで、お名前と連絡先を伏せて一度に相談できます。受けてくれた1社だけから連絡が来ます。</span></summary>' +
       '<form class="rq-form" novalidate>' +
       '<label>お名前<input name="name" autocomplete="name" required maxlength="60"></label>' +
       '<label>電話番号<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="20" placeholder="例：090-1234-5678"></label>' +
@@ -168,17 +175,29 @@
       '<label>来てほしい日時<small>（任意）</small><input name="wish" maxlength="200" placeholder="例：12月3日の午前、平日の夕方ならいつでも"></label>' +
       '<label>車いすのメーカー・機種<small>（任意・わかれば）</small><input name="maker" maxlength="100" placeholder="例：カワムラサイクル KA822"></label>' +
       '<label>症状のくわしい内容<small>（任意）</small><textarea name="detail" rows="3" maxlength="1000" placeholder="例：右の後ろのタイヤが、空気を入れても1日でぺたんこになる"></textarea></label>' +
+      '<div class="rq-pick" role="group" aria-label="相談する業者"><p class="rq-pick-h"><b>この業者にまとめて相談しませんか？</b>' +
+      '<small>チェックした業者に同時に送ります。はずしたい業者はチェックをはずしてください。</small></p>' +
+      shown.map(pickCard).join("") +
+      (CANDS.length > 1 ? '<label class="rq-agree rq-more"><input type="checkbox" name="more" checked> 返事がない・断られたときは、ほかの合う業者にも送ってよい</label>' : "") +
+      "</div>" +
       '<label class="rq-hp" aria-hidden="true">website<input name="website" tabindex="-1" autocomplete="off"></label>' +
       '<label class="rq-agree"><input type="checkbox" name="agree" required> お名前・電話番号・メール・住所は、<b>受けてくれた1社にだけ</b>伝えることに同意します（<a href="/privacy/" target="_blank">個人情報の取り扱い</a>）</label>' +
-      '<button type="submit" class="btn btn-go rq-go">' + n + '社に相談を送る</button>' +
+      '<button type="submit" class="btn btn-go rq-go">チェックした' + n + '社にまとめて相談する</button>' +
       '<p class="f-note">業者に送るのは、地域（市区町村まで）・車いすの種類・困っていること・日時・症状だけです。' +
-      '返事がない業者があれば、時間をおいて次の業者にもお声がけします（最大' + CANDS.length + '社）。料金・来られる日時は業者と直接ご確認ください。</p>' +
+      '料金・来られる日時は業者と直接ご確認ください。</p>' +
       '<p class="rq-msg" role="status"></p></form></details>';
   }
   function bindReq(q) {
     var box = out.querySelector("#rq"); if (!box) return;
     var f = box.querySelector("form"), msg = box.querySelector(".rq-msg"), b = f.querySelector("button");
     box.addEventListener("toggle", function () { if (box.open && window.gtag) gtag("event", "request_open", { pref: q.pref }); });
+    var picks = function () { return [].map.call(f.querySelectorAll('input[name="pick"]:checked'), function (x) { return x.value; }); };
+    f.addEventListener("change", function (e) {
+      if (e.target.name !== "pick") return;
+      var k = picks().length;
+      b.textContent = k ? "チェックした" + k + "社にまとめて相談する" : "相談する業者を1社以上選んでください";
+      b.disabled = !k;
+    });
     f.addEventListener("submit", function (e) {
       e.preventDefault();
       var g = function (k) { return (f.elements[k].value || "").trim(); };
@@ -186,16 +205,22 @@
       if (bad) { f.elements[bad].focus(); msg.textContent = "入力していない項目があります。"; return; }
       if (g("phone").replace(/\D/g, "").length < 10) { f.elements.phone.focus(); msg.textContent = "電話番号を市外局番から入れてください。"; return; }
       if (!f.elements.agree.checked) { f.elements.agree.focus(); msg.textContent = "同意のチェックを入れてください。"; return; }
+      var pk = picks();
+      if (!pk.length) { msg.textContent = "相談する業者を1社以上選んでください。"; return; }
+      var more = f.elements.more && f.elements.more.checked;
+      // チェックをはずした業者には送らない。「ほかにも」は、カードに出していない業者だけ
+      var shownS = [].map.call(f.querySelectorAll('input[name="pick"]'), function (x) { return x.value; });
+      var cands = pk.concat(more ? CANDS.filter(function (s) { return shownS.indexOf(s) < 0; }) : []);
       var u = new URLSearchParams();
       ["pref", "city", "type", "when"].forEach(function (k) { if (q[k]) u.set(k, q[k]); });
       if (q.needs.length) u.set("need", q.needs.join(","));
-      var body = { a: "submit", pref: q.pref, city: q.city, type: q.type, needs: q.needs, when: q.when, cands: CANDS,
+      var body = { a: "submit", pref: q.pref, city: q.city, type: q.type, needs: q.needs, when: q.when, cands: cands, first: pk.length,
         name: g("name"), phone: g("phone"), email: g("email"), address: g("address"), wish: g("wish"), maker: g("maker"),
         detail: g("detail"), website: g("website"), agree: true, query: u.toString() };
       b.disabled = true; msg.textContent = "送っています…";
       fetch(API, { method: "POST", body: JSON.stringify(body) }).then(function (r) { return r.json(); }).then(function (r) {
         if (!r.ok) throw r;
-        if (window.gtag) gtag("event", "request_submit", { pref: q.pref, wc_type: q.type, when: q.when, sent: r.sent });
+        if (window.gtag) gtag("event", "request_submit", { pref: q.pref, wc_type: q.type, when: q.when, sent: r.sent, picked: pk.length, more: more ? 1 : 0 });
         box.innerHTML = '<div class="answer rq-done"><p><strong>受け付けました（受付番号 ' + esc(r.id) + '）</strong></p>' +
           "<p>" + r.sent + "社に、お名前と連絡先を伏せて相談を送りました。受けてくれる業者が決まったら、メールでお知らせします（迷惑メールのフォルダもご確認ください）。</p>" +
           "<p>お急ぎのときは、下の業者に電話で直接たずねてもかまいません。</p></div>";
